@@ -1,6 +1,16 @@
+# Valdoura 29.4.0
+
+Alterações sobre a versão 29.3.0 em a/jogo.fe8944c14a.js, index.html, sw.js e README.md. O formato das partidas e os números dos penteados continuam iguais.
+
+- Em figure, o ajuste de proporções dos adultos é aplicado antes de forma. Ombros, braços, peito masculino e quadril feminino acompanham as roupas. Foram mantidos os portes, as variações individuais, as proporções infantis e as animações.
+- acabamento294 trata bochechas, sobrancelhas, nariz, queixo e posição do bigode. Gente.vesteG e Gente.previa compartilham o acabamento entre personagem, editor e NPCs. Tropel.faz também passa por ele antes de construir os níveis de detalhe das tropas.
+- Cabelos femininos nos estilos 3 (ondas soltas), 4 (trança lateral), 8 (rabo de cavalo) e 12 (coque trançado). Detalhes de mechas no estilo masculino 4. Os fios adicionais usam a cor escolhida. Capacetes, chapéus, capas e xales mantêm os cortes de cabelo anteriores para reduzir sobreposições.
+- cabelos294 guarda a geometria adicional por corte e nível de detalhe. Multidões usam uma versão leve, sem fios individuais. Os detalhes mais finos ficam para a visualização em alta qualidade.
+- Verificação em Chromium com WebGL. Modelos do editor, NPCs próximos e distantes e os três níveis de detalhe das tropas. Falta medir desempenho no iPhone físico.
+
 # Valdoura 29.3.0
 
-Atualização sobre a 29.2.0 em a/jogo.ce8dfd33c5.js, index.html, sw.js e README.md. Sem alterações nos dados de partida ou nos arquivos de textura.
+Atualização sobre a 29.2.0 em a/jogo.fe8944c14a.js, index.html, sw.js e README.md. Sem alterações nos dados de partida ou nos arquivos de textura.
 
 - oficiosCampo procura áreas livres perto das vias. Em acampamentos cheios, canto2 pode usar uma parte dos lugares de tendas comuns. postoDeMarcha29 monta toldo de campanha com mesa, pergaminho e peças, suportes de lanças e escudos, varais e depósitos. São elementos visuais. A distribuição depende do espaço. O piso de chao5 foi preservado.
 - Em fogueiras, abrigos das colunas em marcha recebem lenha, barril e saco.
