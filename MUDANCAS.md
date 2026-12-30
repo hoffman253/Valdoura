@@ -1,3 +1,24 @@
+# Valdoura 29.6.0
+
+Arquivo ativo em a/jogo.3005c32e78.js. A partida continua no formato anterior. As novas informações sociais são opcionais.
+
+## Caderno, mapa e menus
+
+- A abertura, a interface de viagem, as conversas e a ficha do personagem usam verde profundo e dourado. O inventário mostra a capacidade de comida e de carga. Vestir mantém a prova de equipamento no personagem em 3D.
+- Tarefas separa compromissos em curso, reputação local e histórico. Ver ficha abre o morador. O mapa mostra o Diário e permite localizar o povoado pelo compromisso. As dez últimas promessas cumpridas ou reparadas ficam em E.feitas31.
+- Conhecidos reúne retratos, ofícios, níveis de amizade e filtros por lugar e favoritos. Uma promessa ou convite mantém a ficha acessível mesmo antes do primeiro nível de amizade. Posses separa rendimento diário das terras, resultado das oficinas no último dia e acumulado das caravanas.
+- As três gravuras próprias são recursos WebP locais incluídos no cache offline. A pintura e a geografia do mapa continuam as mesmas.
+
+## Palavra dada e vida na taverna
+
+- Até três promessas de trabalho para o dia seguinte. Ajudar leva uma hora. Dá para avisar antes, pedir desculpas depois, reparar a falta ou recusar. As escolhas alteram vínculos e podem mudar a reputação local. Um favor entregue de graça pode render um convite para o dia seguinte. O cônjuge pode comentar os compromissos.
+- Ao ouvir uma conversa especial perto de uma mesa, toque em Entrar na conversa. Com uma dupla disponível, também dá para participar pelo balcão. São seis cenas, três escolhas em cada uma e a opção de sair. Uma resolução por povoado e dia. Moradores podem comentar o desfecho nos dias seguintes.
+- As fichas E.con guardam pal30, mesa30, pausa30, lem30 e eco30 quando necessários. E.rodas32 guarda a última história por local. Nenhuma dessas chaves exige migração. As rotinas ficam no pacote ativo, com as funções acoes30, frente31, contatos31, conversa3 e abreMesa32.
+
+## Verificação
+
+Testes locais em Chromium com toque e WebGL. Abertura com e sem rede após o cache inicial, troca de abas, calendário, comida, filtros, promessa salva, reencontro, falta e reparação, convite, entrada na conversa por dois caminhos e resolução dos seis casos. Falta medir no Safari do aparelho físico.
+
 # Valdoura 29.5.0
 
 Otimização sobre a versão 29.4.1. Arquivo ativo em a/jogo.7d8c945fcc.js. Sem mudança de partida, distâncias, níveis gráficos, animações, mapas, texturas ou densidade de vegetação.
