@@ -1,3 +1,12 @@
+# Valdoura 29.3.0
+
+Atualização sobre a 29.2.0 em a/jogo.ce8dfd33c5.js, index.html, sw.js e README.md. Sem alterações nos dados de partida ou nos arquivos de textura.
+
+- oficiosCampo procura áreas livres perto das vias. Em acampamentos cheios, canto2 pode usar uma parte dos lugares de tendas comuns. postoDeMarcha29 monta toldo de campanha com mesa, pergaminho e peças, suportes de lanças e escudos, varais e depósitos. São elementos visuais. A distribuição depende do espaço. O piso de chao5 foi preservado.
+- Em fogueiras, abrigos das colunas em marcha recebem lenha, barril e saco.
+- Em mesh, áreas próximas com encostas íngremes passam de 20 m para 5 m entre vértices. talheSerra29 escava a superfície conforme declive e altitude, atenuando perto das estradas, da água e das bordas. ground interpola as mesmas diagonais para caminhar. A malha distante permanece simplificada. A altura máxima anterior é o limite superior.
+- Testes locais em Chromium com WebGL por software. Comparação de imagens com câmera fixa e 43.200 amostras em três trechos de serra, com diferença inferior a 0,00002 m entre malha e chão calculado. Conferir fluidez em iPhone físico e transições de distância ao cavalgar.
+
 # Valdoura 29.2.0
 
 Atualização cumulativa sobre a 29.1.2. A 29.1.3 foi um ponto de controle local. O arquivo final a/jogo.7aa2719f9a.js inclui também as mudanças descritas abaixo para a 29.1.3. O HTML, o cache em sw.js e o README apontam para a versão final. O pacote de dados e as texturas permanecem iguais.
