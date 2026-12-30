@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.266b4076e6.js">
-<!-- v29.8.1
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.3856762eb3.js">
+<!-- v29.9.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -844,6 +844,142 @@ body:has(#panel[data-tela=heroi][data-aba31]:not([data-aba31=''])) #tempo[data-m
 #versao38{display:none;position:fixed;z-index:3;right:max(43px,calc(16px + env(safe-area-inset-right,0px)));bottom:max(18px,calc(6px + env(safe-area-inset-bottom,0px)));pointer-events:none;font:400 10.5px/1.15 var(--s);letter-spacing:.035em;color:#f3e7cebb;text-shadow:0 1px 3px #000,0 0 3px #0009;font-variant-numeric:tabular-nums}
 #menu:not([hidden]):has(.mcx.raiz)+#versao38{display:block}
 #menu .mcx.raiz .par .msite,#menu .mcx.raiz .par [data-m="nova"]{grid-column:1/-1}
+</style><style>body:has(#panel[data-tela=feira]:not([hidden])) #tempo{visibility:hidden}
+#panel[data-tela=feira] .folha{background:radial-gradient(ellipse at 12% 0%,#27474790,transparent 59%),linear-gradient(130deg,#12262a,#0b171afb 72%);color:#fff0d2}
+#panel[data-tela=feira] .ptop{align-items:center;border-bottom:1px solid #e8c48263;padding:0 0 6px;margin:0 0 10px}
+#panel[data-tela=feira] .ptop h2{font-size:clamp(20px,3vw,29px);color:#ffebc0}
+#panel[data-tela=feira] button.eco-btn{padding:4px 14px;font-size:15px;font-weight:700;min-height:39px;background:var(--placa);box-shadow:var(--aro);color:#ffe4aa;flex:none;border-radius:5px}
+#panel[data-tela=feira] button.eco-btn:active{color:#121f22;background:#e5bc78}
+#panel .eco37.body{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:12px;overflow:auto;min-height:0;align-content:start;padding:1px 1px 8px;mask-image:none;-webkit-mask-image:none}
+#panel .eco37 .p37,#panel .eco37 .rod37{border:1px solid #ba996055;background:linear-gradient(145deg,#2b4140a3,#0c1c20aa 65%);padding:12px 15px 10px;border-radius:5px;box-shadow:inset 0 0 0 3px #07121654}
+#panel .eco37 h3{display:block;font-size:22px;line-height:1.15;color:#f4d59e;border:0;margin:0 0 6px;padding:0}
+#panel .eco37 h3:after{display:none}
+#panel .eco37 .l37{display:grid;grid-template-columns:1.42fr .85fr .78fr .72fr;align-items:center;min-height:clamp(30px,8vh,42px);border-top:1px solid #e8c48224;font-size:16px;font-variant-numeric:tabular-nums}
+#panel .eco37 .l37>span{display:flex;align-items:center;gap:8px}
+#panel .eco37 .l37>span:last-child{justify-content:flex-end}
+#panel .eco37 .l37 .ic{height:26px;width:26px;flex:none}
+#panel .eco37 .l37 .moeda{color:#f5d487}
+#panel .eco37 .l37>b,#panel .eco37 .l37 small{text-align:center}
+#panel .eco37 .l37 small{font-size:14px;color:#d6d7cc}
+#panel .eco37 .l37 .s37{color:#a3d7ad}
+#panel .eco37 .l37 .f37{color:#ffad8c}
+#panel .eco37 .l37.cab37,#panel .eco37 .cab37 small,#panel .eco37 .cab37 b{font-size:14px;font-weight:500;color:#c9beaa;border-top:0;min-height:25px}
+#panel .eco37 .forno37{display:flex;justify-content:space-around;align-items:center;gap:5px;padding:6px 0 10px;background:linear-gradient(90deg,#0000,#040d104d,#0000)}
+#panel .eco37 .forno37>i{font:26px Georgia;color:#ccac6f}
+#panel .eco37 .forno37 div{display:grid;justify-items:center;line-height:1.1;grid-gap:2px;min-width:54px}
+#panel .eco37 .forno37 .ic,#panel .eco37 .forno37 .sn{width:clamp(31px,9vh,46px);height:clamp(31px,9vh,46px);color:#e6cc9e;stroke-width:1.2}
+#panel .eco37 .forno37 small{font-size:14px;color:#e0d5c3}
+#panel .eco37 .forno37 b{font-size:19px}
+#panel .eco37 .pre37{display:flex;align-items:center;justify-content:space-between;font-weight:700;border-block:1px solid #dfc1924a;padding:5px 0;font-size:16px}
+#panel .eco37 .pre37>b{color:#ffad8c}
+#panel .eco37 .p37 p{font-size:15px;line-height:1.22;color:#ded8c9;margin:8px 0 0}
+#panel .eco37 .p37 p:last-child{color:#eccd93}
+#panel .eco37 .rod37{grid-column:1/-1;display:flex;align-items:center;gap:11px;background:linear-gradient(115deg,#664a274d,#1e302d69);font-size:15px;line-height:1.2;padding:9px 14px}
+#panel .eco37 .rod37 b{color:#f6d294}
+#panel .eco37 .rod37 svg{flex:none;width:30px;height:30px;color:#efc887}
+@media(max-width:770px),(max-height:409px){
+ #panel .eco37.body{gap:7px}
+ #panel .eco37 .p37{padding:8px 10px}
+ #panel .eco37 .l37{font-size:14px;min-height:28px}
+ #panel .eco37 .l37>span{gap:4px}
+ #panel .eco37 .p37 p,#panel .eco37 .rod37{font-size:14px}
+ #panel .eco37 .forno37{padding:3px 0}
+ #panel .eco37 .forno37 .ic,#panel .eco37 .forno37 .sn{width:30px;height:30px}
+ #panel .eco37 h3{font-size:19px}
+ #panel .eco37 .l37 .ic{width:22px;height:22px}
+ #panel[data-tela=feira] .ptop{margin-bottom:6px}
+ #panel[data-tela=feira] button.eco-btn{padding:4px 9px;font-size:14px}
+}
+@media(max-width:640px){
+ #panel .eco37.body{grid-template-columns:minmax(0,1fr)}
+ #panel[data-tela=feira] .ptop{gap:5px}
+ #panel[data-tela=feira] .ptop h2{font-size:18px}
+}
+#panel .eco37 .l37.cab37 small,#panel .eco37 .l37.cab37 b{min-height:0}
+</style><style>#panel .forjadas40 .ln{background:linear-gradient(110deg,#30535085,#1a292d);gap:9px;clip-path:none;border-radius:4px;border:1px solid #d7b57861;padding:9px 11px}
+#panel .forjadas40 .ln p>span{font-size:14px;line-height:1.25}
+#panel .forjadas40 .ln p>b{font-size:16px}
+#panel .vende40{display:flex;flex-flow:column;gap:4px;flex:none}
+#panel .vende40 button{min-height:41px;padding:5px 14px;font-size:15px}
+#panel .vende40 .cancel40{background:#112225;border:1px solid #ecc88277;color:#f9e3b8}
+#panel .aviso40{color:#e8d2aa;font-size:15px;line-height:1.25;padding:0 0 9px}
+#l-f .prova40{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-block:1px solid #edbe7552;font-size:15px;color:#eadfcf}
+#l-f .prova40 b{color:#ffe295}
+#l-f:has(.prova40)::before{background:linear-gradient(150deg,#293c3d,#0c1a20 80%)}
+#l-f:has(.prova40) h2{font-size:29px}
+#panel .diario41{font-size:15px;line-height:1.3;color:#fff1d6;font-variant-numeric:tabular-nums}
+#panel .grupo41{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;border:1px solid #ddb77761;border-radius:5px;padding:9px 0;background:linear-gradient(125deg,#234644,#172d33 70%);box-shadow:inset 0 0 0 3px #0f202552;margin-bottom:10px}
+#panel .grupo41>div{display:flex;flex-direction:column;align-items:center;gap:1px}
+#panel .grupo41>div+div{border-left:1px solid #bca27452}
+#panel .grupo41 small{font-size:14px;color:#ebdfbd}
+#panel .grupo41 strong{font:700 22px/1.2 var(--t);color:#ffda8e}
+#panel .diario41 .vem41{color:#a4e2bf}
+#panel .diario41 .vai41{color:#ffb198}
+#panel .linha41{display:grid;grid-template-columns:1fr 23% 23%;gap:5px;align-items:center;padding:6px 8px;border-bottom:1px solid #cdb06f29}
+#panel .linha41>:nth-child(n+2){text-align:right}
+#panel .cab41,#panel .caixa41,#panel .rodape41{color:#f9d695}
+#panel .cab41 b,#panel .rodape41 b{font:700 17px/1.15 var(--t)}
+#panel .cab41 span{font-size:13px;color:#e6d8bb}
+#panel .caixa41{display:flex;gap:7px;font-weight:700;align-items:center;padding:9px 8px;background:#e7bc6a0d}
+#panel .caixa41 svg{width:21px;height:21px}
+#panel .caixa41 b{margin-left:auto;font-size:18px}
+#panel .rodape41{grid-template-columns:auto 1fr;margin-top:7px}
+#panel .diario41 p{color:#dfdac9;padding:0 8px;margin:6px 0;line-height:1.3;font-size:14px}
+#panel .diario41 .nota41{color:#bdc7c0;font-size:13px}
+</style><style>/* Inventário de furto e do receptador */
+#panel .fundo42{position:absolute;inset:0;pointer-events:auto;background:linear-gradient(90deg,#070e1008,#06131773 40%,#071214b8);display:flex;justify-content:flex-end;align-items:center;padding:calc(10px + var(--st,0px)) var(--d) calc(10px + var(--sb,0px)) var(--e);color:#f8eed4}
+#panel .saque42{position:relative;width:min(71vw,706px);max-width:100%;height:min(100%,450px);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding:19px 23px 22px;background:radial-gradient(ellipse at 16% 0%,#2d4041aa,transparent 70%),repeating-linear-gradient(128deg,#fff1 0,transparent .5px,transparent 6px),#0c181bf7;border:1px solid #d1aa6b;box-shadow:0 8px 50px #0009,inset 0 0 0 4px #0a1214,inset 0 0 0 5px #d3ad6c88,inset 0 0 60px #040c0e}
+#panel .saque42:before,#panel .saque42:after{content:"";width:10px;height:10px;position:absolute;left:50%;top:0;transform:translate(-50%,0) rotate(45deg);background:#d3b37c;box-shadow:0 0 0 2px #0c181b,inset 0 0 0 2px #856538;pointer-events:none}
+#panel .saque42:after{top:auto;bottom:0}
+#panel .cab42{display:flex;align-items:center;gap:16px;border-bottom:1px solid #daba7c75;padding-bottom:11px}
+#panel .cab42>div{flex:1}
+#panel .cab42 strong{display:block;font:700 clamp(22px,5.6vh,33px)/1.12 Georgia,serif;color:#fbe6b6}
+#panel .cab42 small{display:block;color:#ddc598;text-transform:uppercase;font:bold 12px/1.4 var(--s);letter-spacing:1.9px}
+#panel .cab42>span{font-size:17px;white-space:nowrap;color:#dfd6c1}
+#panel .cab42 b{color:#ffe0a1;padding-left:3px}
+#panel button.fecha42{border-radius:50%;border:1px solid #caaa6c;display:grid;place-items:center;width:44px;color:#ffe2b1;background:#0a171be6}
+#panel .grade42{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:max-content;gap:10px;align-content:safe center;justify-content:center;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:4px 3px;scrollbar-color:#be9e64 #09171a;scrollbar-width:thin}
+#panel .grade42:has(>:last-child:nth-child(-n+3)){grid-template-columns:repeat(auto-fit,minmax(0,29%))}
+#panel .obj42{display:flex;align-items:center;flex-flow:column;justify-content:flex-start;gap:5px;font:700 clamp(14px,1.95vw,18px)/1.07 var(--s);min-height:0;position:relative;background:linear-gradient(#180f0a 45%,#2a211b);border:1px solid #ad8b55a6;border-radius:5px;padding:8px 4px;color:#fff2d5;touch-action:pan-y;box-shadow:0 3px 7px #0005}
+#panel .obj42>span:nth-child(2){flex:1;display:grid;place-items:center}
+#panel .obj42[aria-pressed=true]{box-shadow:0 0 0 2px #f3cb80,inset 0 0 0 2px #2d1f0d,inset 0 0 28px #dea43736;background:linear-gradient(#190f09 48%,#50391f);border-color:#64451c}
+#panel .obj42[aria-pressed=true]::before{content:"";position:absolute;top:6px;left:8px;width:8px;height:8px;background:#ffdb87;transform:rotate(45deg);z-index:1;box-shadow:0 0 0 1px #855b2e}
+#panel .trava42{opacity:.65}
+#panel .arte42{display:block;flex:none;width:min(89%,clamp(58px,23vh,119px));aspect-ratio:1;background-size:600% 600%;background-repeat:no-repeat;mix-blend-mode:lighten}
+#panel .a420{background-image:url("a/saque.9e770c5fbb.webp")}
+#panel .a421{background-image:url("a/saque.24dc581ed8.webp")}
+#panel .a422{background-image:url("a/saque.924394a65f.webp")}
+#panel .ouro42{font:700 16px/1 var(--s);color:#ffd488;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;vertical-align:middle}
+#panel .ouro42 i{display:inline-block;width:13px;height:13px;background:radial-gradient(circle at 30% 25%,#fff5a9,#eeb33f 47%,#98571b);border:1px solid #fac578;border-radius:50%;box-shadow:0 1px 2px #0007,inset 0 0 0 1px #ad722a}
+#panel .nota42,#panel .acoes42{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#panel .nota42{font:500 15px/1.1 var(--s);min-height:19px;margin-bottom:9px;color:#d0c7b5}
+#panel .nota42 b{text-align:right;color:#ffdf9f}
+#panel button.acao42{flex:1;font:700 18px/1.1 var(--s);min-height:48px;display:flex;gap:8px;align-items:center;justify-content:center;background:#263638;box-shadow:var(--aro);color:#ffe5ac}
+#panel button.acao42:last-child{color:#332111;background:linear-gradient(110deg,#bb884b,#ffe6ad 48%,#d7a35c)}
+#panel .acao42:last-child .ouro42{color:inherit}
+#panel .acao42:active,#panel .fecha42:active{filter:brightness(1.22)}
+#panel .fim42{display:grid;justify-items:center;align-content:center;gap:8px;overflow:hidden;color:#ebcf93;font-size:20px}
+#panel .saco42{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:7px}
+#panel .saco42>div{display:flex;gap:8px;align-items:center;border:1px solid #c6a46977;padding:6px;background:#140d09d9;color:#f7ebd0}
+#panel .saco42 small{display:block;line-height:1.2;color:#d4c4a6}
+#panel .saco42 .arte42{width:49px}
+@media(max-height:425px){
+ #panel .saque42{padding:12px 17px 15px;gap:5px}
+ #panel .cab42{padding-bottom:5px}
+ #panel .obj42{padding:5px 3px;gap:3px;font-size:15px}
+ #panel .nota42{margin-bottom:4px}
+ #panel button.acao42{min-height:44px}
+}
+@media(max-width:740px) and (orientation:landscape){#panel .saque42{width:min(84vw,620px)}#panel .grade42{gap:6px}}
+@media(orientation:portrait){
+ #panel .saque42{width:100%;height:min(100%,690px);padding:18px 14px;gap:8px}
+ #panel .grade42,#panel .grade42:has(>:last-child:nth-child(-n+3)){grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panel .cab42{gap:7px}
+ #panel .cab42 strong{font-size:21px}
+ #panel .cab42 small{font-size:11px}
+ #panel .obj42,#panel button.acao42{font-size:16px}
+ #panel .nota42{font-size:14px}
+}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -873,7 +1009,7 @@ body:has(#panel[data-tela=heroi][data-aba31]:not([data-aba31=''])) #tempo[data-m
 </div>
 <script>addEventListener('error',()=>{const l=document.getElementById('load');if(l)l.lastElementChild.textContent='Não consegui abrir o 3D neste aparelho. Recarregue a página para tentar de novo.'},true)</script>
 <div id="baixa" style="position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:9;text-align:center;font:600 16px/1.3 'Alegreya Sans',system-ui,sans-serif;color:#fff1dc;pointer-events:none"></div>
-<script>self.VALDOURA_SITE={"v":"v29.8.1","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.266b4076e6.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.45e25bef03.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.9.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.3856762eb3.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.45e25bef03.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};const M=S.peso;let n=0;const pega=async o=>{n=0;const r=await fetch(S.dados,o);if(!r.ok)throw 0;const conta=new TransformStream({transform(c,k){n+=c.length;diz('Baixando o jogo: '+Math.min(99,Math.round(n/M*100))+'%');k.enqueue(c)}});return new Response(r.body.pipeThrough(conta).pipeThrough(new DecompressionStream('gzip'))).json()};self.VALDOURA_DADOS=await pega().catch(()=>pega({cache:'no-store'}));diz('');await new Promise((ok,ruim)=>{const s=document.createElement('script');s.src=S.jogo;s.onload=ok;s.onerror=ruim;document.body.append(s)})})().catch(e=>{console.error('abrir',e);const l=document.getElementById('baixa');if(l)l.textContent='Não consegui baixar o jogo. Veja a internet e abra de novo.'});
 (()=>{const S=self.VALDOURA_SITE;document.getElementById('versao38').textContent=S.v;const muda=e=>{if(S.estado===e||S.estado==='nova')return;S.estado=e;dispatchEvent(new Event('valdoura-site'))},W=navigator.serviceWorker;if(!W){S.estado='';return}const tinha=!!W.controller;S.estado=tinha?'guardado':'baixando';W.addEventListener('message',e=>{if(e.data==='guardado')muda(tinha?'nova':'guardado')});W.register('sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&!r.installing&&!tinha)muda('guardado');if(tinha)r.update().catch(()=>{});let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>6e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>muda(''));navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})})()</script>
 </body></html>

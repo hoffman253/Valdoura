@@ -1,3 +1,24 @@
+# Valdoura 29.9.0
+
+## Sacola e receptador
+
+- O furto abre um inventário ilustrado nos móveis, nos bolsos, nas bancas e na sala do tesouro. Toque em um objeto e confirme para recolher. A sacola comporta 16 objetos. Moedas e gazuas têm contadores próprios.
+- O conteúdo dos móveis depende da sala e do ofício. Objetos deixados no móvel persistem na partida até a reposição. Levantar ou se afastar cancela a tentativa.
+- A taverna tem um comprador com caixa diário por localidade. Vender saque preserva as gazuas. Ele compra cada gazua separadamente por 4 de ouro.
+- A sacola exibe o valor estimado e a origem. O receptador mostra o que paga conforme a procedência e as habilidades.
+
+## Economia e ofícios
+
+- As localidades e os assentamentos mantêm estoques, consomem produtos e fazem pedidos. O preço varia conforme o abastecimento, a época e o volume negociado. A margem de negociação limita ganhos em revendas imediatas.
+- Em Posses, Contas resume receitas e despesas do dia e dos últimos sete dias. Há limites de jornadas por dia, custos de manutenção e risco de prejuízo.
+- A forja permite fabricar e vender peças próprias. O domínio do ofício, o aquecimento, os golpes e a têmpera influenciam a qualidade e as ofertas.
+
+## Mundo e atualização
+
+Correções no feno e nos participantes da festa e na passagem do gabinete da casa do senhor. O programa ativo é `a/jogo.3856762eb3.js`. Os três arquivos `a/saque.*.webp` fazem parte do cache offline. A atualização mantém as partidas locais. Ao publicar outra versão, sincronize o programa, o número e a chave de cache em `index.html` e `sw.js`.
+
+---
+
 # Valdoura 29.8.1
 
 O menu inicial mostra a versão aberta no canto inferior direito. O aviso de atualização ocupa a largura do menu quando há uma partida salva. Ao atualizar o cache offline, o jogo solicita o menu da nova versão e confere se ele aponta para o programa esperado antes de ativá-lo.
