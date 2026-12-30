@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
-<!-- v29.1.2
+<!-- v29.2.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -512,7 +512,19 @@ body:has(#vedado.on) #divisa,body:has(#penumbra:not([hidden])) #divisa{visibilit
 .cia_{display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:center;margin-bottom:9px;padding:11px 20px 12px 12px;background:linear-gradient(100deg,color-mix(in srgb,var(--c) 36%,#2a241d),#1a1613 82%);clip-path:var(--ponta)}.cia_ .rt{position:relative;display:block;width:78px;height:78px}.cia_ .rt canvas{position:absolute;inset:0;width:100%;height:100%}.cia_ h4{margin:0 0 6px;font-size:19px;line-height:1.15;color:#fff1d6}.cia_ h4 small{margin-left:8px;font-size:13.5px;font-weight:400;color:var(--fraco)}.cia_ .lc{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:14px;color:#e9dcc3}.cia_ .lc i{flex:0 0 42%;height:6px;background:linear-gradient(90deg,#ff9d7a,#ffc83a) 0/var(--k) 100% no-repeat,#ffffff1c}.cia_ p{margin:0 0 5px;font-size:15px;line-height:1.35}.cia_>div>small{font-size:13.5px;color:var(--fraco)}
 body:not([data-room]):not([data-luta]) #ouvi{bottom:calc(84px + var(--sb,0px))}
 </style>
-</head><body>
+<style>/* A faixa do mapa e do nome fica livre, inclusive com a tela girada. */
+body[data-mode=mundo] #app :is(#vedado,#penumbra,#fuga){
+ left:calc((100% + var(--sl,0px) - var(--sr,0px))/2);
+ right:auto;transform:translateX(-50%);box-sizing:border-box;
+ max-width:min(430px,calc(100% - var(--sl,0px) - var(--sr,0px) - 24px));
+ top:calc(var(--st,0px) + min(128px,(100% - var(--st,0px) - var(--sb,0px))*.4));
+ transition:opacity .2s;
+}
+body[data-mode=mundo]:has(#vedado.on) #app :is(#penumbra,#fuga),
+body[data-mode=mundo]:has(#penumbra:not([hidden])) #app #fuga{
+ top:auto;bottom:calc(var(--sb,0px) + 28px)
+}
+</style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
 <div id="tags"></div>
@@ -541,7 +553,7 @@ body:not([data-room]):not([data-luta]) #ouvi{bottom:calc(84px + var(--sb,0px))}
 </div>
 <script>addEventListener('error',()=>{const l=document.getElementById('load');if(l)l.lastElementChild.textContent='Não consegui abrir o 3D neste aparelho. Recarregue a página para tentar de novo.'},true)</script>
 <div id="baixa" style="position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:9;text-align:center;font:600 16px/1.3 'Alegreya Sans',system-ui,sans-serif;color:#fff1dc;pointer-events:none"></div>
-<script>self.VALDOURA_SITE={"v":"v29.1.2","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.c8a9e04c88.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.45e25bef03.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.2.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.7aa2719f9a.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.45e25bef03.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e)e.textContent=t};const M=S.peso;let n=0;const pega=async o=>{n=0;const r=await fetch(S.dados,o);if(!r.ok)throw 0;const conta=new TransformStream({transform(c,k){n+=c.length;diz('Baixando o jogo: '+Math.min(99,Math.round(n/M*100))+'%');k.enqueue(c)}});return new Response(r.body.pipeThrough(conta).pipeThrough(new DecompressionStream('gzip'))).json()};self.VALDOURA_DADOS=await pega().catch(()=>pega({cache:'no-store'}));diz('');await new Promise((ok,ruim)=>{const s=document.createElement('script');s.src=S.jogo;s.onload=ok;s.onerror=ruim;document.body.append(s)})})().catch(e=>{console.error('abrir',e);const l=document.getElementById('baixa');if(l)l.textContent='Não consegui baixar o jogo. Veja a internet e abra de novo.'});
 (()=>{const S=self.VALDOURA_SITE,muda=e=>{if(S.estado===e||S.estado==='nova')return;S.estado=e;dispatchEvent(new Event('valdoura-site'))},W=navigator.serviceWorker;if(!W){S.estado='';return}const tinha=!!W.controller;S.estado=tinha?'guardado':'baixando';W.addEventListener('message',e=>{if(e.data==='guardado')muda(tinha?'nova':'guardado')});W.register('sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&!r.installing&&!tinha)muda('guardado');if(tinha)r.update().catch(()=>{});let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>6e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>muda(''));navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})})()</script>
 </body></html>

@@ -1,0 +1,42 @@
+# Valdoura 29.2.0
+
+Atualização cumulativa sobre a 29.1.2. A 29.1.3 foi um ponto de controle local. O arquivo final a/jogo.7aa2719f9a.js inclui também as mudanças descritas abaixo para a 29.1.3. O HTML, o cache em sw.js e o README apontam para a versão final. O pacote de dados e as texturas permanecem iguais.
+
+## Terreno, exército e ringue
+
+- Em bruto e picosNovos, as montanhas recebem ruído fractal de cristas em quatro escalas com distorção de domínio. A altura adicional é atenuada até zerar nas proximidades de estradas e cidades. O material rochoso usa camadas inclinadas com variações de tom. A malha de base continua com células de 20 m.
+- Em chao5, os caminhos do acampamento militar ficaram mais estreitos e misturam a textura de terra já disponível em duas escalas. O piso acompanha o relevo com mais subdivisões. Não há novos downloads de texturas.
+- Em roda13 e anda9, as paradas noturnas procuram clareiras longe do leito da estrada. A formação usa agrupamentos com ângulos, distâncias e posturas variados. Em fogueiras, alguns grupos recebem abrigo. Se a busca falhar totalmente, não se cria fogueira e a coluna fica em posição de marcha. A marcha diurna foi preservada.
+- Em campos, a posição do treino do quartel respeita o ringue nas cinco cidades com conflito detectado. Em Carvalhal, Kesmar e Porto de Seda há busca adicional por espaço para o treino.
+
+## Conferência da versão final
+
+- Chromium local com Playwright. O menu abriu online e após recarga sem rede. Cache com 27 recursos. A prévia do relevo usa a malha do jogo com câmera e iluminação de teste.
+- Os 15 ringues continuaram disponíveis. As cinco sobreposições de áreas foram eliminadas na amostra e a quantidade de campos por cidade foi preservada. Não simulei todas as lutas.
+- Em 12 trechos com 44 soldados por coluna, todos receberam posição e as fogueiras ficaram a mais de 10 m do eixo viário. Verifiquei o material do piso em uma cena de teste e a função de altura em 24.875 amostras. O acréscimo não afetou as amostras de controle próximas às vias ou cidades.
+- Pendências de validação no iPhone real incluem desempenho com tropas, eventuais interseções em terreno íngreme, transição completa dos interiores e inspeção de penteados em movimento. Os scripts originais de teste não estavam no repositório.
+
+# Valdoura 29.1.3
+
+Base pública 41a30ea5de8b04cd33fb3950e5113d12ae161399. O repositório contém a versão empacotada. Transfira as mudanças para os módulos originais antes de gerar outra versão pelo projeto do Claude.
+
+## Arquivos
+
+- a/jogo.8688f206f3.js substitui a/jogo.c8a9e04c88.js. Em figure e weldG, o recorte usa 64 setores da cobertura e rejeita triângulos de cabelo que cruzam o limite. Para portar, procure HIDE e corteDoCabelo em people.js.
+- No mesmo JS, PRESAS em layout.js gira ou desloca as casas 216, 269 e 325 de Almazir, 205 e 240 de Jadin e 251 de Lumiar. Não troca modelos nem IDs.
+- Em porta, escadaJade registra os vãos elevados da capela, templo, guilda e pavilhão. soleiraJade e subidaJade tratam o modo automático e a elevação ao passar pelo vão. Nesses quatro casos o gatilho a pé funciona mesmo com a opção manual padrão. Mantidas as restrições de acesso e a taverna.
+- origemBando usa da ou do em cinco textos relacionados à disputa com o rival. Nomes próprios de chefes permanecem com de.
+- index.html atualiza a versão e o script. O CSS final posiciona #vedado, #penumbra e #fuga abaixo do cabeçalho, com margens seguras. O aviso Muralha é emitido por #vedado.
+- sw.js altera a lista de recursos e o nome do cache. README.md indica a versão.
+
+## Testes locais
+
+Chromium com Playwright. Abertura online e recarga offline até o menu, com 27 itens no cache. Provas instrumentadas sobre as funções do pacote publicado.
+
+- Havia vértices acima do limite em 338 de 414 combinações com filtro. Depois, zero. A soma de verificação das posições e a contagem de índices sem chapéu coincidiram nos 21 casos. Falta a inspeção visual de todos os ângulos.
+- Aviso e nome medidos em 844×390, 667×375, 390×844, 320×568 e 932×430. Sem interseção.
+- Busca em grade de 12 cm com solid, raio de 30 cm, partindo a 52 cm da porta. Sem percurso até a rua nos seis casos originais dentro do orçamento de busca. Depois, percursos de 9,84, 11,76 e 24,72 m em Almazir, 9,36 e 25,56 m em Jadin e 20,88 m em Lumiar. A malha padrão mantém acesso às 892 casas nas três cidades. O teste não equivale a percorrer todas manualmente.
+- Em Jadin, simulei movimento a pé com o interior marcado como carregado e confirmei abertura e início da entrada nos quatro tipos. Exercitei a animação de saída isolada. Falta validar o ciclo completo com o interior carregado no aparelho.
+- Conferi todas as 182 combinações geradas de lugar e alcunha. Exemplo corrigido “bando da Toca da Coruja”.
+
+Os testes originais do PDF não estavam no GitHub. Não testei em iPhone físico. Não alterei PLACES, o esquema das partidas ou a porta da taverna.
