@@ -1,3 +1,7 @@
+# Valdoura 29.4.1
+
+Correção no figurino do Silvio em a/jogo.761b027063.js. O bardo usava "finas" nas pernas, mas o jogo não contém uma peça p_finas_m. Passa a usar "sapatos", com calças e calçado. O restante da roupa e a partida são preservados.
+
 # Valdoura 29.4.0
 
 Alterações sobre a versão 29.3.0 em a/jogo.fe8944c14a.js, index.html, sw.js e README.md. O formato das partidas e os números dos penteados continuam iguais.
@@ -10,7 +14,7 @@ Alterações sobre a versão 29.3.0 em a/jogo.fe8944c14a.js, index.html, sw.js e
 
 # Valdoura 29.3.0
 
-Atualização sobre a 29.2.0 em a/jogo.fe8944c14a.js, index.html, sw.js e README.md. Sem alterações nos dados de partida ou nos arquivos de textura.
+Atualização sobre a 29.2.0 em a/jogo.761b027063.js, index.html, sw.js e README.md. Sem alterações nos dados de partida ou nos arquivos de textura.
 
 - oficiosCampo procura áreas livres perto das vias. Em acampamentos cheios, canto2 pode usar uma parte dos lugares de tendas comuns. postoDeMarcha29 monta toldo de campanha com mesa, pergaminho e peças, suportes de lanças e escudos, varais e depósitos. São elementos visuais. A distribuição depende do espaço. O piso de chao5 foi preservado.
 - Em fogueiras, abrigos das colunas em marcha recebem lenha, barril e saco.
