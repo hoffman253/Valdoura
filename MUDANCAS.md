@@ -1,3 +1,11 @@
+# Valdoura 29.10.0
+
+- Em Bolsa, alterne entre Mochila e Cavalo. Selecione uma peça ou um lote para mover. A carga comercial também pode ser vendida direto na feira. O receptador compra o saque marcado.
+- Capacidade + permite ampliar mochila e alforjes. A sobrecarga a pé reduz o ritmo e aumenta o desgaste. Cada mula transporta 40 kg de mercadorias.
+- O estábulo agora tem nove montarias. Compare preços, ritmo e carga base. O Pangaré passa de 91 para 204 kg depois de percorrer 35 km montado nele.
+- Proporções e pelagens revisadas nas 17 espécies. O cavalo recebeu novas mechas de crina e cauda. Batidas dos cascos acompanham a fase das patas e variam com o piso.
+- Testes locais em Chromium. Falta validar áudio e desempenho no iPhone.
+
 # Valdoura 29.9.0
 
 ## Sacola e receptador
