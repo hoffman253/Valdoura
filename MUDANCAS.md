@@ -1,3 +1,13 @@
+# Valdoura 29.5.0
+
+Otimização sobre a versão 29.4.1. Arquivo ativo em a/jogo.7d8c945fcc.js. Sem mudança de partida, distâncias, níveis gráficos, animações, mapas, texturas ou densidade de vegetação.
+
+- Terreno e estradas. As consultas de costa e de serras usam células de 512 unidades nas coordenadas locais. A margem das serras cobre o deslocamento máximo do ruído. Consultas de estrada descartam trechos fora do alcance antes da distância exata. O relevo reaproveita o clima no mesmo ponto, os pesos das encostas por bloco, os índices por tamanho de malha e a memória temporária das alturas.
+- Capim. A geometria indexada conserva a ordem dos triângulos e os limites de desenho, com 111 posições únicas no lugar de 195 entradas. A seleção de manchas completas é reutilizada na mesma posição até mow, que invalida o resultado. Capim, seixos e sombras de multidões enviam só a parte usada dos buffers nas atualizações.
+- Personagens. weldG, normais, degrausG e acabamento294 evitam vetores temporários e cópias por vértice. O segundo uso de um penteado já reserva memória para seus fios. Os modelos perto e longe mantêm o mesmo conteúdo.
+- Interface e WebGL. place classifica apenas as etiquetas candidatas. A abertura pede o script durante o carregamento dos dados e escreve o progresso só quando muda. O desenho usa a cor já acompanhada pelo WebGLState para restaurar o canal alfa e consulta logs de shaders em caso de erro de ligação.
+- Verificação local em Chromium e WebGL. A comparação cobre malhas de terreno, oito companheiros, editor, tropas e deslocamento sobre o capim. Os tempos das rotinas em laboratório não medem FPS no aparelho.
+
 # Valdoura 29.4.1
 
 Correção no figurino do Silvio em a/jogo.761b027063.js. O bardo usava "finas" nas pernas, mas o jogo não contém uma peça p_finas_m. Passa a usar "sapatos", com calças e calçado. O restante da roupa e a partida são preservados.
