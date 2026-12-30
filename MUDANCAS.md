@@ -1,3 +1,10 @@
+# Valdoura 29.10.1
+
+- Escolha cabelo e barba por miniaturas na criação do personagem e na barbearia. A câmera aproxima o rosto durante a escolha.
+- Nova barba Cheia em degradê. Ajustamos a direção dos bigodes e o espaço ao redor dos lábios.
+- Ajustamos a raiz, a franja e a nuca nos cortes masculinos e femininos. As sobrancelhas ficam independentes do penteado.
+- Corrigimos o encaixe da gola do casaco na nuca.
+
 # Valdoura 29.10.0
 
 - Em Bolsa, alterne entre Mochila e Cavalo. Selecione uma peça ou um lote para mover. A carga comercial também pode ser vendida direto na feira. O receptador compra o saque marcado.
