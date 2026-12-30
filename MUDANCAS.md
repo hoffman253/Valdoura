@@ -1,3 +1,13 @@
+# Valdoura 29.11.0
+
+- O alfaiate tem uma coleção de 20 trajes novos. Toque nas miniaturas para experimentar, comparar elegância e ver o preço. Cada traje aceita duas cores.
+- Em Vestir, a elegância vai de 0 a 100. Traje, calçados, luvas, cobertura da cabeça, capa e acessórios contam. A elegância influencia o comércio, as apresentações e os banquetes.
+- Cada traje guarda suas próprias marcas de viagem e de combate. Ao carregar uma partida antiga, a sujeira passa para a peça que estava vestida. Mata Alta e Casaco do Vau acumulam um terço menos sujeira de estrada.
+- Para abrir os alforjes, aproxime-se a menos de 3,4 metros do cavalo ou monte. Longe dele, as mercadorias compradas e vendidas na feira saem e entram na mochila. A sela e as peças guardadas no cavalo ficam indisponíveis.
+- Sete brasões próprios aparecem nas relações entre reinos e nas insígnias de serviço.
+- O alcance da descoberta subiu 20% de dia, à noite e a bordo. A névoa deixa livre a área urbana já descoberta. Abrir o mapa à noite respeita a visibilidade noturna.
+- Em + Locais, também é possível rolar a lista arrastando pelos ícones dos estabelecimentos.
+
 # Valdoura 29.10.1
 
 - Escolha cabelo e barba por miniaturas na criação do personagem e na barbearia. A câmera aproxima o rosto durante a escolha.
