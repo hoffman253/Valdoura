@@ -1,3 +1,13 @@
+# Valdoura 29.8.1
+
+O menu inicial mostra a versão aberta no canto inferior direito. O aviso de atualização ocupa a largura do menu quando há uma partida salva. Ao atualizar o cache offline, o jogo solicita o menu da nova versão e confere se ele aponta para o programa esperado antes de ativá-lo.
+
+Em Tarvan, a ala transversal da catedral e sua colisão foram recuadas para liberar a rua junto à taverna. O centro do prédio, a porta e os endereços da cidade foram preservados.
+
+O programa ativo está em `a/jogo.266b4076e6.js`. Nas próximas versões, atualize o número em `index.html` e `sw.js` e renove a chave do cache. Partidas salvas permanecem no aparelho.
+
+---
+
 # Valdoura 29.8.0
 
 ## A cavalo
@@ -14,7 +24,7 @@ O botão ignora toques repetidos durante a transição. Viagens automáticas e c
 
 ## Continuidade
 
-O arquivo ativo é `a/jogo.99178cc2c5.js`. A pré-carga e o cache offline apontam para ele. A versão anterior continua disponível para sessões já abertas. A física usa estado temporário, sem alterar o formato da partida. O salvamento registra o destino da montaria ou da descida, sem a pose intermediária.
+O arquivo ativo é `a/jogo.266b4076e6.js`. A pré-carga e o cache offline apontam para ele. A versão anterior continua disponível para sessões já abertas. A física usa estado temporário, sem alterar o formato da partida. O salvamento registra o destino da montaria ou da descida, sem a pose intermediária.
 
 As funções de apoio são `selaInicio34`, `desenhaSela34`, `equilibra34`, `passoReal34`, `peso34`, `contato34` e `marcas34`. Ao editar o programa, renove o nome do arquivo e as referências em `index.html` e `sw.js`.
 
