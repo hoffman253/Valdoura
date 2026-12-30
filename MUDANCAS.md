@@ -1,3 +1,25 @@
+# Valdoura 29.8.0
+
+## A cavalo
+
+Na exploração livre, o personagem se aproxima pelo lado mais próximo, apoia as mãos na sela e o pé no estribo, passa a outra perna sobre a garupa e senta. O cavalo levanta a cabeça se estiver pastando e reage ao peso do cavaleiro. Ao descer, o personagem dobra os joelhos e se afasta para o lado escolhido pelo sistema de colisões.
+
+O botão ignora toques repetidos durante a transição. Viagens automáticas e cenas especiais mantêm seu próprio ritmo. A câmera acompanha a mudança de altura.
+
+## A pé
+
+- A passada acompanha o deslocamento real. Em terceira pessoa, os pés do protagonista se ajustam à inclinação do chão ao ar livre.
+- O tronco reage à aceleração, às curvas e às freadas. As capas acompanham o vento e as mudanças de direção. Moradores próximos também usam os ajustes de tronco e capa durante o deslocamento.
+- Passos e cascos levantam poeira, respingos ou neve conforme o terreno e o clima. O efeito reutiliza até 48 partículas.
+
+## Continuidade
+
+O arquivo ativo é `a/jogo.99178cc2c5.js`. A pré-carga e o cache offline apontam para ele. A versão anterior continua disponível para sessões já abertas. A física usa estado temporário, sem alterar o formato da partida. O salvamento registra o destino da montaria ou da descida, sem a pose intermediária.
+
+As funções de apoio são `selaInicio34`, `desenhaSela34`, `equilibra34`, `passoReal34`, `peso34`, `contato34` e `marcas34`. Ao editar o programa, renove o nome do arquivo e as referências em `index.html` e `sw.js`.
+
+---
+
 # Valdoura 29.7.0
 
 A entrada ativa é `a/jogo.61cfa71fe1.js`. O index e o cache offline em `sw.js` apontam para esse arquivo. A versão anterior foi mantida para quem já tinha o jogo aberto. O formato da partida foi preservado. Os novos dados são opcionais.
