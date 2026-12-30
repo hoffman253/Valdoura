@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.3005c32e78.js">
-<!-- v29.6.0
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.61cfa71fe1.js">
+<!-- v29.7.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -792,6 +792,54 @@ body:has(#panel[data-tela=heroi][data-aba31]:not([data-aba31=''])) #tempo[data-m
 #panel[data-tela=taverna] .mesa32 .vd{background:#112226;border-radius:50%;clip-path:none;box-shadow:var(--aro);color:#fbd79b}
 #panel[data-tela=taverna] .mesa32 .vd:before{display:none}
 @media(max-width:740px){#ouvi.on:has(button){font-size:15px;max-width:43%;padding:10px 12px}#panel[data-tela=taverna] .mesa32{gap:6px}#panel[data-tela=taverna] .mesa32 .vd{display:none}}
+</style><style>#panel[data-aba31=ficha] .tabs button{padding:0 clamp(4px,1vw,12px);font-size:clamp(13px,1.72vw,16px);min-width:0;gap:4px}
+#panel .guias33{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:1px 1px 14px}
+#panel .v33{display:flex;align-items:center;justify-content:flex-start;gap:10px;background:linear-gradient(140deg,#284447,#132628);min-height:59px;padding:7px 10px;text-align:left;clip-path:none;border:1px solid #af935c80;border-radius:4px;color:#ffdda4;min-width:0}
+#panel .v33 .sn{width:26px;height:26px;flex:none}
+#panel .v33 span,#panel .v33 small,#panel .v33 b{display:block;min-width:0}
+#panel .v33 small{font:500 13px/1.2 var(--b,serif);color:#d3d8c7;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;max-width:100%}
+#panel .v33 b{font:700 17px/1.4 var(--t)}
+#panel .v33[aria-pressed=true]{border-color:#f8d88d;background:radial-gradient(ellipse at top left,#77522a,#462c21 85%);box-shadow:0 0 0 3px #402718 inset,0 0 0 4px #dbb16d73 inset;color:#ffdfa0}
+#panel .v33[aria-pressed=true] small{color:#f2dab1}
+.fatos33{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#92764845;border:1px solid #92764855;border-radius:4px;overflow:hidden}
+.rot33{background:linear-gradient(148deg,#1b3336,#142a2e);padding:8px 13px}
+.rot33 span,.rot33 b{display:block}
+.rot33 span{font-size:13px;letter-spacing:1.1px;text-transform:uppercase;color:#e1bd83}
+.rot33 b{font:600 17px/1.5 var(--t);color:#fff1d2}
+.folheto33,.honra33{display:flex;align-items:center;gap:13px;padding:12px 6px;color:#e5ddc9;font-size:16px;line-height:1.3}
+.folheto33 .sn{flex:none;color:#ffd783;width:22px;height:22px}
+.honra33 svg{height:50px;width:44px;flex:none}
+.honra33 div{flex:1}
+.honra33 strong{display:block;font:700 20px/1.4 var(--t);color:#ffdc9c}
+.honra33 b{font-size:15px;color:#f5d096}
+.fitas33{display:flex;gap:6px;margin:0 2px 10px}
+.fitas33 i{flex:1;background:#456163;height:7px;transform:skew(-24deg)}
+.fitas33 .fez{background:linear-gradient(90deg,#be9149,#ffde96)}
+@media (max-width:830px){#panel[data-aba31=ficha] .tabs .sn{display:none}#panel .v33{gap:5px;padding:5px 7px}#panel .v33 .sn{width:20px}#panel .v33 b{font-size:15px}.rot33 b{font-size:15px}.rot33{padding:6px 8px}}
+@media (max-width:690px){#panel .v33 .sn{display:none}#panel .v33 b{font-size:14px}#panel .v33 small{font-size:12px}}
+#map #buscar33{display:flex;position:absolute;z-index:6;top:calc(12px + var(--st,0px));left:var(--e);align-items:center;gap:8px;min-width:103px;min-height:42px;padding:0 15px 0 10px;color:#ffe3ac;background:var(--placa);box-shadow:var(--aro);border-radius:4px;clip-path:none;font:700 17px/1 var(--t)}
+#buscar33 svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;transition:transform .18s}
+#map #buscar33[aria-expanded=true]{background:#ecc986;color:#272319}
+#buscar33[aria-expanded=true] svg{transform:rotate(45deg)}
+#map #mapl:not([hidden]),#map #mapf:not([hidden]){display:block;position:absolute;z-index:6;top:calc(65px + var(--st,0px));left:var(--e);right:auto;width:min(418px,100% - var(--e) - var(--d) - 68px);border-radius:5px;border:1px solid #e1bd79;box-shadow:0 5px 26px #110b0499,0 0 0 3px #132325,inset 0 0 0 3px #142425,inset 0 0 0 4px #b49a634d;background:linear-gradient(125deg,#1f393b,#0a1a1f);padding:10px 12px 12px;max-height:calc(100% - var(--st,0px) - var(--sb,0px) - 84px);overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#e9c68680 transparent}
+#map #mapf:not([hidden]){display:grid;transform:none;bottom:auto;grid-template-columns:1fr;width:min(208px,60vw);gap:5px}
+#map #mapl header{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 3px 9px;color:#c9c9b9;font-size:14px}
+#map #mapl header b{font:700 20px var(--t);color:#ffe2ab}
+#mapl .pontos33{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#map #mapl button,#map #mapf button{min-height:43px;position:relative;touch-action:pan-y;border:1px solid #dcb57a42;border-radius:4px;box-shadow:none;padding:5px 6px;background:#f8ddaa09;color:#fcecd1;font-size:15px;text-align:left;white-space:normal;line-height:1.05;justify-content:flex-start}
+#map #mapl button[aria-pressed=true],#map #mapl button:active,#map #mapf button[aria-pressed=true]{background:#efd196;color:#271d13}
+#map #mapl button small{margin-left:auto;opacity:.86}
+#map #mapl canvas{width:28px;height:28px;flex:none}
+#map:has(#buscar33[data-modo=cidade],#buscar33[aria-expanded=true]) :is(.brasao30,.rosa30){display:none}
+#map:has(#buscar33[aria-expanded=true]) #mapcard{visibility:hidden}
+#map:has(#buscar33[aria-expanded=true])~#tempo{visibility:hidden}
+@media(max-width:640px){#map #maplg{padding:0 8px;width:72px}#map #diario30{right:calc(var(--d) + 134px);padding:0 8px}#map #buscar33{min-width:0;gap:4px;font-size:15px;padding:0 8px}}
+@media(max-width:435px){#mapl .pontos33{grid-template-columns:1fr}#map #buscar33 span{display:none}#map #buscar33{min-width:41px}}
+#map .brasao30{left:calc(var(--e) + 125px);top:calc(12px + var(--st,0px));padding:0 40px 0 14px;height:43px}
+#map .brasao30 b{font-size:17px}
+#map .brasao30 small{font-size:10px;margin:0}
+@media(max-width:755px){#map .brasao30{display:none}}
+#map #mapf button{padding:6px 15px;min-height:44px;gap:11px}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -807,7 +855,7 @@ body:has(#panel[data-tela=heroi][data-aba31]:not([data-aba31=''])) #tempo[data-m
 <button id="lt-cav" aria-label="Montar ou descer"><svg viewBox="0 0 24 24"><path d="M8 21c-.3-3.800.8-6.300 3.300-8.200-1.800.9-3.300 1.200-4.800 1.200L4.500 11.500 9.500 6.500 11 3l1.800 2c4.300.8 7 4.200 7 9.500V21M10.700 8.500h.01"/></svg></button><button id="lt-ordem" aria-label="Ordem para a tropa"><svg viewBox="0 0 24 24"><path class="o1" d="M4 20 18 6M14 5l5-1-1 5M20 20 6 6M10 5 5 4l1 5"/><path class="o2" d="M12 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM5 20c.5-4 3-6 7-6s6.500 2 7 6"/><path class="o3" d="M8 12V6a1.500 1.500 0 0 1 3 0v5M11 11V4.500a1.500 1.500 0 0 1 3 0V11M14 11V6a1.500 1.500 0 0 1 3 0v8c0 4-2 7-6 7-3 0-4.500-1.500-6-4.500L3.500 13c1-1 2.500-.8 3.500.5L8 15"/></svg></button><button id="lt-troca" aria-label="Trocar de alvo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg></button>
 <button id="lt-arco" aria-label="Trocar entre arco e arma de mão"><svg class="fl" viewBox="0 0 24 24"><path d="M6 3c9 2 13 6 15 15M6 3l15 15M3 21 14 10M10 9l5-.5-.5 5M3 21l1-4M3 21l4-1"/></svg><svg class="ma" viewBox="0 0 24 24"><path d="M20 4 9.500 14.500M20 4l-4 .5L7.500 13M20 4l-.5 4L11 16.500M6 12l6 6M8 16l-4 4"/></svg><i id="lt-n"></i></button><button id="lt-chute" aria-label="Empurrar com o pé ou com o escudo"><svg class="ar" viewBox="0 0 24 24"><path d="M8 3h6v9c0 1.500 1 2.300 3 2.800 2.300.6 4 1.700 4 3.700V20H8zM8 17h13M3 7h2.500M2 11h3.500M3 15h2.500"/></svg><svg class="es" viewBox="0 0 24 24"><path d="M14 4c2 1 4 1.300 6 1.300 0 6.500-2 10.700-6 13.200-4-2.500-6-6.700-6-13.200 2 0 4-.3 6-1.300zM2.500 8H5M2 12h4M3 16h3.500"/></svg></button><button id="lt-esq" aria-label="Esquivar"><svg viewBox="0 0 24 24"><path d="M13 5l7 7-7 7M4 6c2.500 1.500 4 3.500 4 6s-1.500 4.500-4 6M10 8c1 1 1.500 2.500 1.500 4s-.5 3-1.500 4"/></svg></button><button id="lt-def" aria-label="Defender"><svg class="es" viewBox="0 0 24 24"><path d="M12 3c3 1.500 5.500 2 8 2 0 8-2.500 13-8 16-5.500-3-8-8-8-16 2.500 0 5-.5 8-2zM12 3v18M4.500 10h15"/></svg><svg class="ar" viewBox="0 0 24 24"><path d="M19 3 8.500 13.500M19 3l-3.500.5L7 12M19 3l-.5 3.500L10 15M5 11l6 6M7 15l-4 4M3 5l5 5M16 16l5 5"/></svg></button></div>
 <div id="stick"><i></i></div>
-<div id="map" hidden><canvas id="mapg"></canvas><canvas id="mapc"></canvas><div class="brasao30"><div><b>Atlas de Valdoura</b><small>Os sete reinos</small></div></div><div class="rosa30" aria-hidden="true"></div><button id="mapx" class="xis" aria-label="Fechar o mapa"><svg class="sn" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="mz"><button id="mapme" aria-label="Onde estou"><svg viewBox="0 0 24 24"><path d="M12 3 18.500 20 12 16.500 5.500 20z"/></svg></button><button id="mapin" aria-label="Aproximar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="mapout" aria-label="Afastar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div><div id="mapl" hidden></div><div id="mapf"><button data-f="cidade" aria-pressed="true">Cidades</button><button data-f="castelo" aria-pressed="true">Castelos</button><button data-f="aldeia" aria-pressed="true">Vilas</button><button data-f="parada" aria-pressed="true">Paradas</button><button data-f="reinos" aria-pressed="false">Terras</button></div><button id="diario30" aria-controls="lista30" aria-expanded="false">Diário</button><section id="lista30" hidden></section><button id="maplg">Legenda</button><div id="ruler"></div><div id="legend" hidden></div><div id="mapcard" hidden></div></div>
+<div id="map" hidden><canvas id="mapg"></canvas><canvas id="mapc"></canvas><div class="brasao30"><div><b>Atlas de Valdoura</b><small>Os sete reinos</small></div></div><div class="rosa30" aria-hidden="true"></div><button id="mapx" class="xis" aria-label="Fechar o mapa"><svg class="sn" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="mz"><button id="mapme" aria-label="Onde estou"><svg viewBox="0 0 24 24"><path d="M12 3 18.500 20 12 16.500 5.500 20z"/></svg></button><button id="mapin" aria-label="Aproximar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="mapout" aria-label="Afastar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div><button id="buscar33" aria-expanded="false" aria-controls="mapl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><span>Locais</span></button><div id="mapl" role="region" aria-label="Locais do povoado" hidden></div><div id="mapf" hidden><button data-f="cidade" aria-pressed="true">Cidades</button><button data-f="castelo" aria-pressed="true">Castelos</button><button data-f="aldeia" aria-pressed="true">Vilas</button><button data-f="parada" aria-pressed="true">Paradas</button><button data-f="reinos" aria-pressed="false">Terras</button></div><button id="diario30" aria-controls="lista30" aria-expanded="false">Diário</button><section id="lista30" hidden></section><button id="maplg">Legenda</button><div id="ruler"></div><div id="legend" hidden></div><div id="mapcard" hidden></div></div>
 <div id="fade"></div>
 <div id="tempo" hidden></div>
 <div id="subiu" role="status" hidden></div><div id="toast" role="status"></div>
@@ -821,7 +869,7 @@ body:has(#panel[data-tela=heroi][data-aba31]:not([data-aba31=''])) #tempo[data-m
 </div>
 <script>addEventListener('error',()=>{const l=document.getElementById('load');if(l)l.lastElementChild.textContent='Não consegui abrir o 3D neste aparelho. Recarregue a página para tentar de novo.'},true)</script>
 <div id="baixa" style="position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:9;text-align:center;font:600 16px/1.3 'Alegreya Sans',system-ui,sans-serif;color:#fff1dc;pointer-events:none"></div>
-<script>self.VALDOURA_SITE={"v":"v29.6.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.3005c32e78.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.45e25bef03.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.7.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.61cfa71fe1.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.45e25bef03.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};const M=S.peso;let n=0;const pega=async o=>{n=0;const r=await fetch(S.dados,o);if(!r.ok)throw 0;const conta=new TransformStream({transform(c,k){n+=c.length;diz('Baixando o jogo: '+Math.min(99,Math.round(n/M*100))+'%');k.enqueue(c)}});return new Response(r.body.pipeThrough(conta).pipeThrough(new DecompressionStream('gzip'))).json()};self.VALDOURA_DADOS=await pega().catch(()=>pega({cache:'no-store'}));diz('');await new Promise((ok,ruim)=>{const s=document.createElement('script');s.src=S.jogo;s.onload=ok;s.onerror=ruim;document.body.append(s)})})().catch(e=>{console.error('abrir',e);const l=document.getElementById('baixa');if(l)l.textContent='Não consegui baixar o jogo. Veja a internet e abra de novo.'});
 (()=>{const S=self.VALDOURA_SITE,muda=e=>{if(S.estado===e||S.estado==='nova')return;S.estado=e;dispatchEvent(new Event('valdoura-site'))},W=navigator.serviceWorker;if(!W){S.estado='';return}const tinha=!!W.controller;S.estado=tinha?'guardado':'baixando';W.addEventListener('message',e=>{if(e.data==='guardado')muda(tinha?'nova':'guardado')});W.register('sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&!r.installing&&!tinha)muda('guardado');if(tinha)r.update().catch(()=>{});let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>6e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>muda(''));navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})})()</script>
 </body></html>

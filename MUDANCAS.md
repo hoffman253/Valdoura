@@ -1,3 +1,30 @@
+# Valdoura 29.7.0
+
+A entrada ativa é `a/jogo.61cfa71fe1.js`. O index e o cache offline em `sw.js` apontam para esse arquivo. A versão anterior foi mantida para quem já tinha o jogo aberto. O formato da partida foi preservado. Os novos dados são opcionais.
+
+## Mapa
+
+- Na planta de um povoado, + Locais abre um índice de duas colunas com a quantidade de cada tipo de destino. Escolher um lugar recolhe a lista e mostra a ficha com as ações de viagem e marcação. Para percorrer tavernas diferentes, abra o índice e repita a escolha.
+- Ao afastar o mapa, o botão vira + Filtros. Diário, centralização e zoom continuam separados. O índice só monta os ícones quando é aberto.
+
+## Vida e interpretação
+
+Os dois primeiros itens, memória e tavernas, estão na versão 29.6.0. Os itens 3 a 7 são desta versão. A ficha Você → Vida reúne os três primeiros painéis novos.
+
+3. **Prestígio**. Os moradores reagem às roupas, ao dinheiro, ao renome, à reputação local e ao passado militar. Sangue e lama podem impedir a participação no banquete do salão. A entrada segue as condições da corte de cada reino.
+4. **Família**. Na conversa com o cônjuge, Nossa família reúne jantar das 17h às 23h, visitas, reconciliação, ajuda doméstica e filhos. A casa aceita até dois filhos. Um bebê chega em 21 dias. A adoção começa aos 6 ou 15 anos. Um aniversário leva 84 dias e os filhos entram na população a partir dos 5 anos. Dá para responder a cartas e guardar ouro. Aos 18 anos, a opção de sucessão cria outra partida em um espaço livre. A geração anterior continua jogável. Carreira e relações pessoais recomeçam.
+5. **Serviço**. Após o alistamento, procure o capitão com a coluna parada. Patrulha, guarda e cozinha usam cenas com escolhas. O mérito aumenta no máximo uma vez por dia, incluindo a ronda do quartel do mesmo reino. Cabo exige 3 pontos e sargento, 6. O soldo das 19h inclui o adicional. Um companheiro próximo pode cobrir uma falta por campanha. Com juramento, 6 pontos de mérito e relação de pelo menos 15, peça o título na capital do reino.
+6. **Diálogos**. Conversar um pouco oferece respostas que afetam a amizade. À noite, ao falar com a guarda com uma arma equipada, há cinco maneiras de se explicar. A ronda também fica disponível pelo diálogo da sentinela no portão fechado. O controle de entrada do castelo é separado. A abordagem ocorre no máximo uma vez por povoado por noite.
+7. **Interações**. Ao fechar o menu depois de consumir comida ou bebida, o personagem faz o gesto. Na vista em primeira pessoa há modelos de pão e caneca. Tire ou recoloque o elmo na taverna. Com a roupa suja, procure uma margem ou a casa de banhos. Aproxime-se de portas de residências ocupadas e paredes livres para ver as novas ações. Sentar e dormir continuam disponíveis.
+
+## Para continuar o desenvolvimento
+
+- A lógica nova está agrupada nas funções com sufixo 33. Os campos principais ficam em `E3.costumes33`, `E3.lar33`, `E3.linhagem33`, `E3.servico33` e `E3.elmo33`. A família entra na geração dos moradores, e a sucessão usa os espaços normais de salvamento do aparelho.
+- Banquetes, jantares com visitas e turnos no exército são cenas narradas com consequências. A composição dos ambientes 3D continua a cargo do sistema de interiores e acampamentos. O número de filhos e a idade de sucessão são escolhas desta versão.
+- Ao alterar o programa, gere outro nome para o arquivo ativo, atualize a pré-carga e o script em `index.html`, e renove a chave e a lista de recursos em `sw.js`. O repositório contém o programa empacotado.
+
+---
+
 # Valdoura 29.6.0
 
 Arquivo ativo em a/jogo.3005c32e78.js. A partida continua no formato anterior. As novas informações sociais são opcionais.
