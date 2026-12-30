@@ -1,10 +1,12 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.11.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.12.0. O número no canto inferior direito do menu indica a versão aberta.
 
 No iPhone, abra o endereço no Safari, toque em Compartilhar e em Adicionar à Tela de Início. Abra pelo ícone com internet e espere o aviso de que já pode jogar sem conexão.
 
 Na criação do personagem e na barbearia, toque em uma miniatura para ver o corte de cabelo ou a barba. Arraste o personagem para conferir o perfil e a nuca.
+
+As sete capitais têm plantas próprias. Nas cidades, procure o castelo dentro da muralha externa. Nos castelos independentes, as casas e a feira ficam ao longo das estradas de acesso. Em partidas antigas, feudos que você já administra conservam o traçado anterior.
 
 No Alfaiate, abra Coleção. Experimente a peça, compare a elegância e toque em Comprar para vestir. Na aba Vestir, toque no traje para ver se está limpo. Para lavar, aproxime-se da margem de um rio ou vá à casa de banhos.
 

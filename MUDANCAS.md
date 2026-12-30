@@ -1,3 +1,10 @@
+# Valdoura 29.12.0
+
+- Cada uma das sete capitais tem uma planta própria. As muralhas externas agora incluem a cidadela e acompanham os bairros nas capitais e nas outras 21 cidades.
+- Os 27 castelos independentes têm pequenos povoados junto aos acessos. Nas 81 aldeias, as casas acompanham as estradas.
+- Ajustamos as passagens dos portões, os ringues e as pistas de justa para dar espaço às ruas.
+- Partidas anteriores mantêm moradores, casas compradas, baús e o traçado dos feudos já administrados. Na primeira entrada, o jogo atualiza os marcadores vinculados às construções e procura uma posição livre se uma obra bloqueou o lugar onde você salvou.
+
 # Valdoura 29.11.0
 
 - O alfaiate tem uma coleção de 20 trajes novos. Toque nas miniaturas para experimentar, comparar elegância e ver o preço. Cada traje aceita duas cores.
