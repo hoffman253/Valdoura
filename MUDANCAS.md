@@ -1,3 +1,99 @@
+# Valdoura 29.19.1
+
+Esta atualização reúne as mudanças desde a 29.15.0. Para participar da guerra na campanha, procure o capitão e escolha **Lutar com vocês**. O treino citado abaixo é uma demonstração independente da campanha.
+
+A instalação offline e a retomada após interrupções simuladas foram verificadas no Chromium. Ainda falta validar no iPhone físico o desempenho e o retorno após uma captura de tela durante o cerco.
+
+## Exércitos no mapa
+
+O escudo mostra a cor do reino. A tenda identifica um acampamento. O cavalo e a seta indicam marcha e direção. As espadas cruzadas marcam a frente de guerra. Um elmo indica os soldados da estrada. O número perto do exército mostra o efetivo, e o nome do comandante aparece quando há espaço e a aproximação permite.
+
+O capuz marca bandidos. Uma placa aponta as paradas, uma âncora indica o cais e uma vela identifica o barco do jogador. Os desenhos de capital, cidade, castelo e vila foram preservados, assim como a névoa e o terreno.
+
+## Alas de defesa
+
+Você começa o ataque a cerca de 90 m do portão, atrás da primeira linha. O aríete parte da marca dos 72 m nas cidades e castelos. A equipe faz as curvas entre as casas. Nas aldeias mais estreitas, os soldados vão a pé até o carro montado no último trecho livre. Na defesa, você continua dentro do portão.
+
+O treino abre 28 cidades e 27 castelos. No cerco, três escadas de mão dão acesso direto aos vãos da muralha. A infantaria tem espaço para combater atrás dos arqueiros. As alas avançam para o lado do campo onde a planta permite. As escadarias de pedra levam ao pátio ou à rua. Elas podem correr ao longo da parede ou virar para dentro.
+
+Nos castelos isolados, duas alas de tiro protegem o portão. Cada uma tem sua própria descida para o pátio. Quem passa pela muralha pode tomar o pátio mesmo com o portão intacto. Soldados no alto e do lado de fora não contam para essa captura. As aldeias de paliçada conservam a entrada pelo portão.
+
+O ataque leva as escadas só na cena de cerco. Fora de combate, a arquitetura da campanha continua a mesma. A passagem, os impactos das flechas e a posição dos defensores usam as dimensões das novas ameias. A reserva continua entrando em ondas.
+
+## Combate e retomada do cerco
+
+A queda de soldados diferencia o chão, a passagem da muralha e a escadaria interna. O corpo pode cair da escada de assalto sem receber impulso da parte alta da muralha. A mudança preserva o número de tropas e o dano de combate.
+
+Se o jogo for interrompido durante o cerco, a campanha conserva a posição e o dia de antes da luta. A retomada permite tentar de novo com o capitão. O progresso dentro do combate é temporário.
+
+No salão, os últimos combatentes podem se aproximar ao empatar na disputa do trono. A ordem de manter posição continua valendo. Um soldado que tenha ficado dentro de uma coluna pode sair para um trecho livre do mesmo salão. Nas cidades, a praça e os outros três objetivos precedem o castelo. Em fortalezas menores, o mapa indica o pátio dentro do portão.
+
+## Livro da família
+
+Em Você → Vida → Lar, abra o livro. É possível designar um herdeiro e pagar até três aulas para cada filho a partir dos dez anos, uma por dia. Há ferraria, marcenaria e padaria. As aulas custam 10, 15 e 20 moedas e dão 6, 14 ou 25 pontos acumulados. O selo pode ser trocado. Sem selo vale a escolha livre. A sucessão a partir de 18 anos cria uma partida separada com o patrimônio e um quarto do renome. A crônica registra os antepassados e as heranças.
+
+## Reforma da moradia
+
+Dentro da casa comprada, abra Sua casa → Reformar. Cada acabamento pertence a essa propriedade. O original é gratuito. Refúgio de caça custa 36 moedas, Casa do porto custa 54 e Solar de outono custa 82. Cortinas e passadeira são opcionais. As reformas mantêm a mobília e o conteúdo do baú.
+
+## Acesso às cidades
+
+Em Valdoura, a igreja do oeste foi recuada até o novo largo. Três casas mudaram de lote mantendo seus identificadores. Os quintais respeitam o campo de tiro, o ringue de espada e as entradas das cidades muradas. Novas escadas em caracol aproveitam trechos livres das muralhas, com sinalização no mapa. Santa Brisa tem mais onze moradias com famílias.
+
+## Comandos da tela
+
+O olho ao lado do relógio troca a câmera. O botão no lugar da roda agacha ou levanta. Acima da montaria, a espada abre uma lista com a arma equipada, o arco e a tocha quando disponíveis. As opções de gestos e câmera aérea saíram da roda.
+
+## Reforços em marcha
+
+Ao se aproximar da frente de uma coluna, veja o posto, nome completo, origem e efetivo. Toque em Falar junto ao oficial. Os reforços podem informar quem os espera, onde pretendem se reunir e quantos são. Procure o comandante do exército para se alistar. Soldados no meio da coluna identificam seu superior. A infantaria é acompanhada por arqueiros e cavaleiros em proporção ao efetivo e à origem. A quantidade visível varia com a qualidade gráfica.
+
+No atlas, aproxime o mapa de uma área explorada para ver os nomes das colunas. Na prévia portátil, a opção Conversar com um comandante na estrada abre um encontro com os reforços. O treino usa uma partida temporária e pode antecipar a saída de uma coluna para facilitar o encontro.
+
+## Batalhas e ordens
+
+Em Configurações → Jogo, escolha o limite de soldados dos dois lados. O modo automático usa 20 no Leve, 60 no Médio, 100 no Alto e 150 no Ultra. É possível escolher até 200. O personagem do jogador entra à parte. A quantidade disponível na campanha também depende dos efetivos dos dois exércitos.
+
+Fale com o capitão durante o dia e escolha Lutar com vocês. Selecione uma formação em campo aberto ou o assalto ou defesa do alvo da guerra.
+
+O cenário de combate tem floresta, acampamentos, estandartes e terreno próprios. Na abertura, toque em uma tropa e escolha uma ordem ou um destino no mapa. A seta dourada indica sua posição e direção. Toque na miniatura para dar ordens. Durante a luta, Ordens pausa a ação e reabre o mapa. A retirada pede confirmação e afeta a campanha. O placar de cada reino inclui as reservas. A linha abaixo separa quem está em campo de quem pode entrar como reforço.
+
+## Efetivos e reforços
+
+O cerco da campanha usa os efetivos disponíveis, incluindo os homens da escolta. O limite de soldados simultâneos vale para os dois lados juntos. Se as duas forças forem grandes, as passagens estreitas limitam a frente dos atacantes a 55% das vagas, com arredondamento para cima. Se a guarnição não preencher as suas vagas, o ataque aproveita as restantes. As baixas da guarnição e do exército são descontadas do grupo de origem, separadamente da escolta.
+
+Com 700 atacantes e 400 defensores e limite de 100, entram 55 e 45. Os outros 645 e 355 ficam na reserva. A guarda pode repor fileiras em intervalos de 4,6 segundos. No exterior o intervalo é de 9,4 segundos. A vitória por captura ou retirada pode encerrar o assalto com gente na reserva. Após a queda do portão, até três invasores isolados em grande desvantagem podem abandonar a luta por falta de apoio.
+
+## Cerco à cidade
+
+A batalha usa a planta inteira da cidade. Casas fechadas representam moradores abrigados. A praça e os três bairros podem ser conquistados em qualquer ordem. Cada um pede 20 segundos de vantagem dentro do círculo. Empates pausam o avanço. Os defensores conseguem reverter progresso parcial. Com quatro bandeiras, a grade abre. Entre pelo pátio e mantenha a superioridade por 30 segundos junto ao trono. O minimapa e as ordens acompanham a cidade e o salão.
+
+A linha da muralha começa com 45% dos defensores, incluindo os acessos. Outros 45% guardam as ruas e 10% ficam no salão, contando o lorde. A composição é arredondada conforme o efetivo. Os arqueiros atacam quando alcançam o alvo e têm visão. A guarnição tenta recuar e se reunir para contra-atacar. O aríete usa de dois a seis operadores, com substituição por combatentes disponíveis. Há três escadas de madeira erguidas a partir do chão, com filas independentes.
+
+## Tropas e proteção
+
+Recruta, soldado, veterano e elite começam em 0, 20, 60 e 120 XP. É possível contratar qualquer posto com ouro, renome, espaço e voluntários. A promoção é manual. Um miliciano pode seguir para lança, arco ou espada. A linha de lança também pode passar à espada. Um homem de armas com experiência pode virar cavaleiro. A classe de cavaleiro combate a pé na cena de cerco. A tropa pessoal pode chegar a 50 conforme o renome e o comando. O limite de combatentes visíveis na estrada continua ligado à qualidade gráfica. Nas batalhas, excedentes da tropa entram em ondas. O treino avulso permite confrontar dois exércitos de níveis escolhidos.
+
+O personagem mantém 100 de vida máxima. A armadura reduz o dano antes da aplicação de feridas. Flechas na cabeça consideram o elmo. Peças do corpo protegem o restante. Armas perfurantes e pesadas conservam vantagem contra a proteção. O painel Vestir permite comparar a redução estimada.
+
+## Atlas e terreno
+
+A névoa de exploração cobre áreas desconhecidas nos dois modos do atlas. O terreno de combate mistura terra e relva, com trilhas, cascalho, vegetação baixa, marcas de rodas e sombras de contato. O mapa do salão mostra o tapete, os pilares, o objetivo e a saída.
+
+## Quartel
+
+A nova fachada do quartel tem uma torre de guarda, telhados de duas alas, portão com ferragens, brasão, bandeiras e lanternas. A posição da entrada e os postos de treino foram preservados.
+
+## Recuperação da partida
+
+Ao ocultar ou interromper o jogo, a campanha registra um ponto de retomada. Uma recarga em até cinco minutos pode recuperar o último estado salvo. Após falhas gráficas seguidas, a recuperação automática é limitada para evitar um ciclo de recargas. O retorno voluntário ao menu continua disponível. Durante uma batalha isolada, vale o ponto anterior à entrada. O treino independente não salva.
+
+## Taverna, conversas e encontros
+
+A cozinha e a adega ficam no salão da taverna. O preparo do caldo acontece junto ao fogo, e a compra de provisões no balcão. A nova conversa com moradores pode retomar um conselho no dia seguinte. Em Santa Brisa, comerciantes ganharam pontos de atendimento. A oficina de velas inclui o trabalho de enrolar pavios.
+
+Nas estradas, é possível ajudar Cristóvão, o apicultor, e reencontrá-lo outro dia. Um guia suspeito também pode levar a uma emboscada. A economia familiar dos NPCs foi retirada do escopo.
+
 # Valdoura 29.15.0
 
 Esta publicação inclui as mudanças da 29.14.0, listadas abaixo.
