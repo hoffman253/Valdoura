@@ -1,6 +1,6 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.12.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.13.0. O número no canto inferior direito do menu indica a versão aberta.
 
 No iPhone, abra o endereço no Safari, toque em Compartilhar e em Adicionar à Tela de Início. Abra pelo ícone com internet e espere o aviso de que já pode jogar sem conexão.
 
@@ -15,6 +15,12 @@ Em Bolsa, a aba Cavalo fica disponível enquanto você está montado ou ao lado 
 Para montar, aproxime-se de um dos lados do cavalo e toque no botão de montaria. Toque de novo para descer. Em terceira pessoa, você vê a subida, o apoio na sela e a descida.
 
 Abra Você → Vida para consultar Prestígio, Família e Serviço. No mapa de uma cidade, toque em + Locais. No mapa geral, o mesmo botão abre os filtros.
+
+Para conversar com alguém sentado à mesa, fique em pé e olhe para a pessoa. Para mexer no baú, guarde a arma e agache-se.
+
+Abra a roda de ações para sacar a arma ou o arco. No campo, segure à direita para puxar a corda e solte para atirar. O botão × guarda a arma. Dentro de uma casa, use o botão de ação e selecione Guardar na roda para voltar a interagir. Testemunhas podem denunciar golpes e disparos em áreas povoadas.
+
+Depois de caçar, desmonte, aproxime-se e toque em Limpar. Escolha o que levar. Peles e troféus pesam e podem viajar nos alforjes. A guilda e o sapateiro curtem peles de veado, corça, javali, cabra e ovelha. Quanto melhor a pele, menos peças o curtume exige. Leve o couro à feira e a carne ao açougue ou à taverna.
 
 Na feira, consulte o abastecimento e os preços locais. Veja seu saldo em Você → Posses → Contas. Na forja, a qualidade da peça influencia o preço que o ferreiro oferece.
 

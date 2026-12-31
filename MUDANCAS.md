@@ -1,3 +1,12 @@
+# Valdoura 29.13.0
+
+- Os 32 tipos de interior receberam novos acabamentos. Casas, tavernas, oficinas e salões têm iluminação, tecidos e objetos de acordo com o lugar. À mesa, os moradores se olham e alternam gestos.
+- Corrigimos a conversa com moradores sentados. Um móvel que pode ser furtado já não assume o lugar do morador no diálogo.
+- Novas casas, hortas, varais, pomares e abrigos ocupam terrenos livres. O mapa reflete as ruas e muralhas atuais. Em partidas existentes, a expansão preserva a identificação das moradias e dos feudos.
+- A roda de ações permite sacar a arma e o arco em campo aberto, nas ruas e nos interiores. Golpes e disparos presenciados podem render multa. Sacar a arma por si só não gera multa.
+- Ao limpar uma caça, escolha entre carne, pele, troféus e flechas recuperadas, conforme o animal e o abate. Peles e troféus têm peso e podem passar para os alforjes. O sapateiro e a guilda curtem peles por 12 moedas o lote. Golpes e flechas adicionais prejudicam a pele.
+- A opção de abrir uma atualização fica à parte da lista de partidas para caber em telas baixas.
+
 # Valdoura 29.12.0
 
 - Cada uma das sete capitais tem uma planta própria. As muralhas externas agora incluem a cidadela e acompanham os bairros nas capitais e nas outras 21 cidades.
