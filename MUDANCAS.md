@@ -1,3 +1,44 @@
+# Valdoura 29.15.0
+
+Esta publicação inclui as mudanças da 29.14.0, listadas abaixo.
+
+## Na clareira
+
+Pergunte na taverna como chegar ao herbolário. A folha só aparece no mapa depois da descoberta. A oficina tem uma nascente, um varal, canteiros de flores e um tacho sobre as brasas. A receita no varal ensina a preparar um unguento. A botica continua na cidade.
+
+## Água e cuidados
+
+Desmonte ao lado de um balde de água em tavernas e estábulos. A lavagem rápida remove a lama e o sangue, dura seis minutos e melhora a higiene até 75%. Na beira do rio, vale a mesma regra. A lavanderia cuida da roupa. O banho quente custa seis moedas, limpa a roupa vestida e recupera a higiene completa. Consulte a higiene em Você → Vida.
+
+Golpes fortes podem causar ferimentos, limitar o fôlego e provocar sangramento. Use uma atadura da botica ou prepare um unguento. As cicatrizes graves ficam registradas em Vida.
+
+## Dentro das muralhas
+
+Os interiores ganharam novos acabamentos e detalhes. Nas tavernas, visite a cozinha e a adega. A cozinha tem trabalho de preparo do caldo. O grande salão dá acesso à masmorra.
+
+# Valdoura 29.14.0
+
+## Pelas estradas e nas cidades
+
+- A viagem começa no ponto do personagem. A entrada na cidade considera a muralha e os portões. Revistos os limites de colisão dos quintais, das torres e dos trechos longos de muro.
+- Casas ganham combinações de toldos, alpendres e detalhes de fachada. O lote e a porta conservam a posição.
+- A montaria pode terminar a animação antes de seguir viagem. Quem vai na garupa chega por um lado, apoia as mãos e se acomoda.
+- O mapa conta com desenho alternativo quando a camada gráfica falha. O personagem repousa com movimentos discretos na tela de equipamento.
+- A feira mostra o peso por unidade, a carga prevista e o excesso antes de negociar.
+
+## Trabalho e vizinhança
+
+- A guilda, a ferraria, o quartel e a taverna oferecem seis turnos de meia hora com pagamento por desempenho. O mesmo turno tem limite diário em cada cidade.
+- Moradores pedem ajuda por profissão e horário. Dá para começar na hora, inclusive adiantar um compromisso antigo. Consertar o banco, rachar lenha, recolocar a roda, ajudar feridos e extrair prata exigem ações. O canteiro de nabos acompanha o solo e só solta os nabos colhidos.
+- Os sete reinos ganharam nomes de moradores. Novos assuntos dependem da ocupação, das notícias e de escolhas anteriores. A taverna tem novas histórias, trabalho e pistas de caça.
+- O prestígio local contribui para a fama no reino. Com seis pontos locais e sem multa em aberto, dá para pedir uma audiência. A guarda se lembra de antigos procurados por um tempo. Nas ruas movimentadas, há uma chance pequena de furto.
+
+## Na mata e em campanha
+
+- A taverna pode indicar clareiras com pistas da espécie local. A erveira cultiva hortelã e sálvia fora das muralhas. Um ramo de cada dá um bálsamo ou uma infusão. A botica da cidade continua aberta.
+- O atlas identifica colunas já avistadas com estandarte e contingente. Ao aproximar o mapa, aparece o comandante. Na estrada, os grupos maiores têm batedor montado.
+- Nas batalhas campais, é possível começar em linha, avançar em cunha ou cobrir os arqueiros. Há reforços pelos flancos na cunha. Distância, ângulo e altura influem nos golpes. Errar com arma pesada aumenta a recuperação. Mantidas a defesa e a trajetória das flechas.
+
 # Valdoura 29.13.0
 
 - Os 32 tipos de interior receberam novos acabamentos. Casas, tavernas, oficinas e salões têm iluminação, tecidos e objetos de acordo com o lugar. À mesa, os moradores se olham e alternam gestos.
