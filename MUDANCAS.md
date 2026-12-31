@@ -1,3 +1,39 @@
+# Valdoura 29.22.0
+
+## A rua da catedral
+
+A largura das alas laterais agora leva em conta a rua mais próxima. A parede visível e a área que bloqueia o jogador usam a mesma medida. As casas continuam nos seus lotes.
+
+## Casas e ofícios
+
+Os funcionários dos anexos chegam às 6h e saem às 19h com o personagem na sala. A marcenaria doméstica usa duas madeiras por móvel. O preço das ampliações cabe nos botões. A forja recebeu arco de tijolos, carvão, ferramentas, ferro em brasa e novos estandartes.
+
+Na **Guilda**, compre uma oficina em uma das cidades que oferecem o negócio. Se já for sua, abra **Posses → Gerir oficinas**. Há dez tipos ao todo. É possível gerenciar à distância. Para entrar no salão da oficina, vá a pé à cidade, à guilda ou à ferraria e toque em **Entrar em 3D**.
+
+- O contrato de 70 de ouro cobre sete diárias sem renovação automática. Escolha um morador e compre o material no mercado da cidade.
+- A primeira entrega é na manhã seguinte. A produção para se faltar material ou espaço. O prazo continua correndo.
+- Cada material gera uma unidade. A capacidade é de duas por dia ou quatro com a ampliação. A matéria-prima e os produtos têm limites separados de 32 unidades.
+- Venda o que estiver no estoque ou ligue a venda automática dos próximos lotes. Em **Contas**, confira o resultado do turno. A renda que a guilda já pagava fica separada.
+
+## Casas nobres
+
+Em **Reinos → Casas nobres e conselho**, resolva disputas e investigue as cartas. A aprovação de dois dos três votos decide o resultado de cada sessão. Dá para patrocinar a união de representantes de duas casas ou vincular seu próprio casamento ou noivado ao pacto. A tensão chega ao limite em 75. Uma revolta dá sete dias para negociar ou lutar.
+
+Em **Meu reino**, use um feudo próprio, renome 20, apoio de pelo menos 55 em duas casas e 480 de ouro. A coroação encerra o juramento anterior. Escolha a política do tesouro e negocie reconhecimento. Seus feudos são a base do reino. O mapa militar continua com as sete facções originais.
+
+## Companhia
+
+Em **Tropa → Tropa e acampamento**, gerencie os soldados. A intendência passa a controlar as provisões ao abrir esse painel. Uma ração alimenta até quatro soldados por dia. Escolha um general, treine a companhia, acompanhe o moral e decida os resgates. Em terreno aberto, desmonte e use **Armar acampamento**. Entre em campo aberto para comandar a cavalaria. Os cercos mantêm os combatentes a pé.
+
+
+
+## Arquitetura e propriedades da série 29.20
+
+- Os castelos mantêm suas obras de pedra durante a campanha. A guarnição controla o acesso pelo pátio.
+- Dentro da sua casa, escolha **Casa e construções → Construir**. Os lotes oeste, norte e leste recebem um depósito, um estábulo e uma oficina. Escolha entre marcenaria e olaria.
+- Visite os anexos pela galeria ou pelo botão da planta. A casa e os anexos podem ser ampliados. O baú atende a todas as alas.
+- Use o trigo para tratar a montaria. A marcenaria usa madeira e a olaria usa barro. Contratar ajuda é opcional. O pagamento cobre sete diárias sem renovação automática.
+
 # Valdoura 29.19.2
 
 ## Seu nome

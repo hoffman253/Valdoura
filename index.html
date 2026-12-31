@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.a2d958781a.js">
-<!-- v29.19.2
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.084c26c188.js">
+<!-- v29.22.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1315,6 +1315,110 @@ body[data-campal] #comando72,body[data-panel] #comando72,body[data-menu] #comand
 [data-fim92=sim]::after{content:"Carregue o golpe";position:absolute;top:-27px;left:50%;transform:translateX(-50%);padding:4px 10px;background:#211405df;color:#ffdf91;border:1px solid #ad8c48;font:600 14px var(--s);border-radius:5px;white-space:nowrap;pointer-events:none}
 
 #pre59 #repetir92{display:block;width:100%;font:700 16px var(--s);min-height:42px;margin-top:9px;border:1px solid #edc47e;background:#29413e;color:#ffe8aa}
+
+#panel .planta20{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+#panel .piso20{display:grid;grid-template-areas:". norte ." "oeste casa leste";grid-template-columns:1fr 1fr 1fr;gap:5px;position:relative;border:1px solid #cbb18088;border-radius:8px;padding:10px 5px;background:radial-gradient(ellipse,#40554780,transparent 78%),repeating-linear-gradient(90deg,#cfb78710 0 1px,transparent 1px 18px),repeating-linear-gradient(0deg,#cfb78710 0 1px,transparent 1px 18px),#112526}
+#panel .piso20:before{content:"";position:absolute;left:7%;right:7%;top:8%;bottom:8%;border:1px dashed #bfa87560;border-radius:5px;pointer-events:none}
+#panel .planta20 button{box-sizing:border-box;color:#faedce;background:linear-gradient(115deg,#213c3c,#13272b);margin:0;min-width:0;min-height:44px;border:1px solid #bfaa765e;border-radius:5px;box-shadow:none;text-shadow:none;text-align:left;line-height:1.22;letter-spacing:normal;white-space:normal;max-width:100%;height:auto}
+#panel .piso20 button.lote20{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px 1px;gap:4px;font:600 clamp(11px,1.35vw,15px)/1.15 system-ui;overflow-wrap:anywhere;min-height:77px;position:relative}
+#panel .piso20 button.lote20 svg{color:#f0ce83;width:27px;height:27px}
+#panel .piso20 button[aria-pressed=true]{background:linear-gradient(#ffe2a4,#d5a557);color:#33210e;border-color:#ffe9bf;box-shadow:inset 0 0 0 2px #ac7c46}
+#panel .piso20 button[aria-pressed=true] svg{color:inherit}
+#panel .p20-0{grid-area:casa}#panel .p20-1{grid-area:oeste}#panel .p20-2{grid-area:norte}#panel .p20-3{grid-area:leste}
+#panel .planta20 h3{font:700 17px/1.2 Georgia,serif;color:#f4d89e;margin:0 0 8px;text-transform:none;letter-spacing:normal}
+#panel .planta20 button.linha20{display:flex;align-items:center;justify-content:space-between;gap:5px;width:100%;padding:9px 10px;margin-bottom:6px;font-size:15px}
+#panel .linha20 strong{font-size:14px;color:#ffdc8d;white-space:nowrap}
+#panel .linha20 small,#panel .planta20 p{display:block;color:#c9dbd6;font:400 13px/1.28 system-ui;margin:3px 0 0}
+#panel .planta20 button:disabled{opacity:.73}#panel .planta20 button:not(:disabled):active{border-color:#ffdc8d}
+#panel .base20{display:flex;align-items:center;justify-content:space-between;margin:12px 0 4px;color:#d3c49f;font-size:14px}
+@container (max-width:450px){#panel .planta20{grid-template-columns:1fr}}
+@media(max-width:740px){#panel .planta20{grid-template-columns:1fr;gap:8px}#panel .piso20{grid-template-areas:"casa oeste norte leste";grid-template-columns:repeat(4,1fr)}#panel .piso20 button.lote20{min-height:55px}}
+#panel .planta20{grid-template-columns:repeat(auto-fit,minmax(min(100%,207px),1fr))}
+
+
+#panel .piso20 .portico20{grid-column:1/-1;text-align:center;position:relative;color:#f3ce87;font-weight:600;background:#142526;font-size:14px}
+#panel .planta20 button.linha20>span{min-width:0;flex:1;overflow-wrap:anywhere}
+#panel .planta20 button.linha20>strong{flex:none;font-size:13px}
+#ordens59.campo22 .esq59{grid-template-columns:repeat(3,minmax(0,1fr))}
+#ordens59.campo22 .esq59 button{font-size:12px;padding:4px 5px}
+@media(max-width:760px){#ordens59.campo22 .esq59 button{font-size:11px;letter-spacing:-.15px}}
+#panel button.entrada22{margin:3px 0 10px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(113deg,#274940,#132c2c);border:1px solid #b99a64;padding:6px 14px;color:#ffe3a1;font:700 17px/1.16 Georgia,serif;min-height:46px;width:100%;text-align:left;border-radius:6px}
+#panel button.entrada22 svg{height:32px;width:32px;flex:none}
+#panel button.entrada22 span{flex:1}
+body[data-panel] #panel[data-tela="livro22"]{z-index:80!important;position:fixed!important;inset:0!important;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;transform:none!important;display:flex;justify-content:center;align-items:center;padding:max(9px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));box-sizing:border-box;background:rgba(8,16,18,.64);border:none;box-shadow:none;pointer-events:auto}
+#panel[data-tela="livro22"][hidden]{display:none!important}
+#panel .liv22{--linha:#9b865746;--luz:#edd199;--tinta:#e5e5d9;--musgo:#152e2b;display:flex;flex-direction:column;width:100%;height:100%;max-width:1090px;max-height:658px;background:radial-gradient(ellipse at 80% 0%,#25433b,#102626 76%);border-radius:10px;border:1px solid #ae935b;overflow:hidden;box-shadow:0 8px 40px #0008;color:var(--tinta);font:500 14px/1.32 system-ui,sans-serif;letter-spacing:0;text-align:left;text-shadow:none}
+#panel .liv22 *{box-sizing:border-box}
+#panel .liv22 button{display:flex;align-items:center;justify-content:center;position:static;min-width:0;min-height:42px;height:auto;line-height:1.14;padding:7px 10px;border-radius:5px;white-space:normal;overflow-wrap:anywhere;text-transform:none;text-shadow:none;font:600 14px/1.2 system-ui,sans-serif;box-shadow:none;color:var(--luz);margin:0;letter-spacing:0;touch-action:manipulation;cursor:pointer}
+#panel .liv22 button:active{filter:brightness(1.35)}
+#panel .liv22 button:disabled{opacity:.53;cursor:default}
+#panel .liv22 .top22{display:flex;align-items:center;gap:13px;padding:9px 16px;background:linear-gradient(99deg,#0c2222,#172c2a);border-bottom:1px solid #988054;flex:none}
+#panel .liv22 .top22 svg{width:42px;height:45px;flex:none}
+#panel .liv22 .cab22{flex:1;min-width:0}
+#panel .liv22 .cab22 strong{display:block;font:700 26px/1.02 Georgia,serif;color:#f7edd5}
+#panel .liv22 small{font:650 10px/1.35 system-ui,sans-serif;margin:0 0 3px;letter-spacing:1.2px;text-transform:uppercase;color:var(--luz);white-space:nowrap;text-overflow:ellipsis;overflow:hidden;display:block}
+#panel .liv22 .fechar22{border-radius:50%;padding:0;width:42px;flex:none;background:#233b36;border:1px solid #8c7951;font:400 27px/1 Georgia,serif}
+#panel .liv22 .resumo22{display:flex;gap:0;justify-content:space-around;margin:0}
+#panel .liv22 .rubrica22{padding:0 15px;border-left:1px solid var(--linha);font-variant-numeric:tabular-nums}
+#panel .liv22 .rubrica22 strong{font:600 19px/1.1 Georgia,serif;color:#f6ead0}
+#panel .liv22 .folhas22{display:flex;flex:1;overflow:hidden;min-height:0}
+#panel .liv22 nav{display:flex;flex-direction:column;position:relative;align-items:stretch;gap:3px;padding:10px 8px;flex:none;width:19%;min-width:139px;max-width:188px;overflow:auto;background:#0b1d1dc9;border-right:1px solid var(--linha);touch-action:pan-y;scrollbar-width:thin}
+#panel .liv22 nav button{justify-content:flex-start;text-align:left;width:100%;gap:4px;min-height:42px;flex:none;border:1px solid transparent;background:none;color:#c5d5ce}
+#panel .liv22 nav button[aria-pressed=true]{color:#ffdda0;border:1px solid #a38a55;background:linear-gradient(97deg,#67502a80,#4c452929);box-shadow:inset 3px 0 #d7b672}
+#panel .liv22 nav b{font-size:10px;color:#d8a368}
+#panel .liv22 .body.corpo22{display:block;position:relative;flex:1;min-width:0;min-height:0;max-height:none;height:auto;width:auto;overflow-y:auto;overflow-x:hidden;padding:14px 16px 32px;margin:0;background:none;touch-action:pan-y;overscroll-behavior:contain;scrollbar-color:#918362 #122927;scrollbar-width:thin}
+#panel .liv22 .grade22{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 10px}
+#panel .liv22 .grade22.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#panel .liv22 article.carta22{position:static;margin:0 0 10px;width:auto;max-width:none;min-width:0;height:auto;display:flex;flex-direction:column;justify-content:flex-start;padding:14px;border:1px solid #7e99804f;background:linear-gradient(135deg,#2a433daa,#172e2d);box-shadow:inset 0 1px #d4dbb50a;border-radius:7px}
+#panel .liv22 .grade22>article.carta22{margin:0}
+#panel .liv22 article.carta22.quente22{border-color:#b69861a1;background:linear-gradient(120deg,#4539247a,#2d3229)}
+#panel .liv22 .carta22 .resumo22{margin:10px 0}
+#panel .liv22 .nome22{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+#panel .liv22 .nome22 svg{width:35px;height:38px;flex:none}
+#panel .liv22 h3{font:bold 19px/1.12 Georgia,serif;letter-spacing:0;margin:0 0 4px;color:#ffedca;white-space:normal;text-transform:none;overflow-wrap:anywhere;text-align:left}
+#panel .liv22 p{font:450 13px/1.35 system-ui,sans-serif;color:#c1d2c8;margin:0 0 8px;white-space:normal;overflow-wrap:anywhere;text-align:left}
+#panel .liv22 .nome22 p{margin:0}
+#panel .liv22 .duo22{display:flex;gap:8px;justify-content:space-between;align-items:center;color:#d4ddd2;border-top:1px solid #8ea98d30;padding:6px 0;min-width:0;font-size:13px}
+#panel .liv22 .duo22>div:first-child{flex-shrink:0;max-width:70%}
+#panel .liv22 .duo22>div:last-child{color:#f4d794;text-align:right;overflow-wrap:anywhere}
+#panel .liv22 .trilho22{margin:3px 0 9px;height:5px;background:#071818b3;overflow:hidden;border-radius:2px}
+#panel .liv22 .trilho22 i{display:block;height:100%}
+#panel .liv22 button.btn22{margin:5px 0 0;background:#325147;color:#f9e8c7;border:1px solid #829679a8;width:100%}
+#panel .liv22 button.btn22.sol22{background:linear-gradient(110deg,#eacf91,#c7a467);color:#192a23;border-color:#f4dba3}
+#panel .liv22 .carta22>.grade22:last-child{margin-bottom:0}
+#panel .liv22 .friso22,#panel .liv22 .aviso22{padding:8px 12px;font-size:13px;line-height:1.35;border-left:2px solid #b79652;background:#0717184a;color:#cbdbd0;margin-bottom:10px}
+#panel .liv22 .aviso22{background:#264e44;color:#f5e0b4;border-left-color:#83ceaa}
+#panel .liv22 input{display:block;width:100%;margin:6px 0;padding:12px 10px;font-size:16px;color:#ffe4aa;background:#0f2422;border-radius:5px;border:1px solid #978156;user-select:text;-webkit-user-select:text;pointer-events:auto}
+@media(max-height:460px){
+ #panel .liv22 .top22{padding:6px 12px;gap:9px}
+ #panel .liv22 .cab22 strong{font-size:23px}
+ #panel .liv22 nav{padding:6px;gap:1px}
+ #panel .liv22 nav button{min-height:39px;padding:6px 8px;font-size:13px}
+ #panel .liv22 .body.corpo22{padding:10px 12px 22px}
+ #panel .liv22 article.carta22{padding:10px}
+ #panel .liv22 .grade22{gap:7px}
+ #panel .liv22 h3{font-size:17px}
+ #panel .liv22 .nome22{gap:7px;margin-bottom:7px}
+ #panel .liv22 .nome22 svg{width:30px;height:33px}
+ #panel .liv22 button.btn22{font-size:13px;padding:6px;min-height:40px}
+ #panel .liv22 .rubrica22{padding:0 10px}
+}
+@media(max-width:750px){
+ #panel .liv22 .rubrica22{padding:0 6px}
+ #panel .liv22 .cab22 strong{font-size:20px}
+ #panel .liv22 small{letter-spacing:.55px;font-size:9px}
+ #panel .liv22 nav{min-width:129px}
+ #panel .liv22 .grade22.g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panel .liv22 .grade22.g3>:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-width:555px){
+ #panel .liv22 .top22{flex-wrap:wrap;padding:8px;gap:7px}
+ #panel .liv22 .top22 .resumo22{order:3;width:100%}
+ #panel .liv22 .folhas22{flex-direction:column}
+ #panel .liv22 nav{width:100%;min-width:0;max-width:none;overflow-x:auto;flex-direction:row;padding:5px;touch-action:pan-x}
+ #panel .liv22 nav button{width:auto;font-size:13px}
+ #panel .liv22 .grade22,#panel .liv22 .grade22.g3{grid-template-columns:1fr}
+}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1344,7 +1448,7 @@ body[data-campal] #comando72,body[data-panel] #comando72,body[data-menu] #comand
 </div>
 <script>addEventListener('error',()=>{const l=document.getElementById('load');if(l)l.lastElementChild.textContent='Não consegui abrir o 3D neste aparelho. Recarregue a página para tentar de novo.'},true)</script>
 <div id="baixa" style="position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:9;text-align:center;font:600 16px/1.3 'Alegreya Sans',system-ui,sans-serif;color:#fff1dc;pointer-events:none"></div>
-<script>self.VALDOURA_SITE={"v":"v29.19.2","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.a2d958781a.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.22.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.084c26c188.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};const M=S.peso;let n=0;const pega=async o=>{n=0;const r=await fetch(S.dados,o);if(!r.ok)throw 0;const conta=new TransformStream({transform(c,k){n+=c.length;diz('Baixando o jogo: '+Math.min(99,Math.round(n/M*100))+'%');k.enqueue(c)}});return new Response(r.body.pipeThrough(conta).pipeThrough(new DecompressionStream('gzip'))).json()};self.VALDOURA_DADOS=await pega().catch(()=>pega({cache:'no-store'}));diz('');await new Promise((ok,ruim)=>{const s=document.createElement('script');s.src=S.jogo;s.onload=ok;s.onerror=ruim;document.body.append(s)})})().catch(e=>{console.error('abrir',e);const l=document.getElementById('baixa');if(l)l.textContent='Não consegui baixar o jogo. Veja a internet e abra de novo.'});
 (()=>{const S=self.VALDOURA_SITE;document.getElementById('versao38').textContent=S.v;const muda=e=>{if(S.estado===e||S.estado==='nova')return;S.estado=e;dispatchEvent(new Event('valdoura-site'))},W=navigator.serviceWorker;if(!W){S.estado='';return}const tinha=!!W.controller;S.estado=tinha?'guardado':'baixando';W.addEventListener('message',e=>{if(e.data==='guardado')muda(tinha?'nova':'guardado')});W.register('sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&!r.installing&&!tinha)muda('guardado');if(tinha)r.update().catch(()=>{});let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>6e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>muda(''));navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})})()</script>
 </body></html>

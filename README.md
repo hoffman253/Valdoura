@@ -1,6 +1,12 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.19.2. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.22.0. O número no canto inferior direito do menu indica a versão aberta.
+
+Para atualizar, abra o jogo com internet. Se aparecer **Abrir a versão nova**, toque no botão. Depois de ver **v29.22.0** no menu, escolha **Continuar** para carregar a partida neste navegador.
+
+A nova gestão das oficinas fica em **Posses** e na **Guilda**. A política fica em **Reinos** e o acampamento em **Tropa**. Consulte MUDANCAS.md para ver preços e condições.
+
+Dentro da casa própria, escolha **Casa e construções → Construir** para escolher as alas e ampliar a casa.
 
 No iPhone, abra o endereço no Safari, toque em Compartilhar e em Adicionar à Tela de Início. Abra pelo ícone com internet e espere o aviso de que já pode jogar sem conexão.
 
