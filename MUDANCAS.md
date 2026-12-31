@@ -1,3 +1,36 @@
+# Valdoura 29.19.2
+
+## Seu nome
+
+Em **Novo jogo**, toque em **Nome do personagem**. Digite até 30 caracteres ou toque em **Sortear**. Trocar de rosto, corpo, cabelo ou cor mantém o nome que você escreveu. O nome escolhido aparece na opção **Continuar**. Partidas anteriores preservam o nome de criação.
+
+## Personagens e combate
+
+- Um novo molde define as proporções e a postura do jogador e dos moradores, inclusive nos grupos de soldados. A mão de apoio acompanha o cabo de armas de duas mãos. Braços, mãos e pernas acompanham o porte e o volume da roupa. A espada equipada fica na bainha, que continua no cinto durante o saque.
+- O enquadramento da conversa acompanha a altura do rosto, inclusive quando o morador está sentado. A câmera de exploração mantém o personagem em quadro ao olhar para baixo perto das casas.
+- No ringue e nos duelos de espada, cada adversário começa com 100 de vida. O dano considera arma e proteção. A zero há rendição e a campanha continua com a própria vida. O treino de fundamentos e as provas de tiro continuam com seus objetivos específicos.
+- O arauto aceita inscrições de 9h até antes das 19h. Quem se inscreveu pode continuar naquele dia, inclusive depois das 19h. O cavalo fica fora da pista e os adversários usam peças existentes para as pernas.
+- Segurar a defesa mantém a guarda. Deslizar sobre o botão para o lado do ataque aumenta a janela de aparo em 95 milissegundos se a direção corresponder. Para fingir o ataque, segure o golpe e use a defesa antes de soltar. Cortes e estocadas têm transferência de peso diferente.
+- A trajetória do golpe alcança cabeça, braços, tronco ou perna, conforme a posição de quem ataca e de quem recebe o golpe. A proteção de cada peça pesa mais na região que ela cobre.
+- A barra no botão de defesa mostra a resistência do escudo. Ao quebrar, o escudo fica fora do combate até a próxima luta. Os escudos dos rivais também se desgastam.
+- Ferimentos nas pernas reduzem o passo. Nos braços, deixam o ataque mais lento. No tronco ou na cabeça, aumentam o gasto de fôlego. O curativo atenua o efeito.
+- Um veterano pode fingir o ataque e trocar de direção. Quando aparecer **Carregue o golpe**, mantenha o ataque e solte perto do inimigo vulnerável. Um contra-ataque também pode encerrar o combate com esse adversário. As lutas amistosas continuam com rendição.
+- Os defensores dos castelos isolados usam a cobertura dos postos e dos escudos próximos. Essa vantagem vale no corpo a corpo entre soldados. O jogador continua podendo explorar uma abertura na guarda.
+
+## Exploração e treino
+
+- Histórias pessoais ocasionais, com retorno em outro dia, amizade e experiência em Conversa. Até uma nova por vila e duas por cidade em dois de cada três dias. Uma carta em andamento continua disponível.
+- As lavadeiras têm espaço na frente da tina. O mapa mantém a feira acessível perto da seta. Espigal começa no nível 1 e continua sem oficina.
+- Zoom com referência geográfica fixa, posição da patrulha calculada pela distância real na rota e correção de grupos próximos que ficavam invisíveis. Patrulhas comuns seguem de noite. Reforços militares descansam entre 21h e 5h.
+- O menu oferece treino de batalha em memória, separado da gravação da campanha.
+- Se o aplicativo ficar em segundo plano, os comandos de toque são soltos e o relógio do combate pausa. Se a página precisar ser recarregada após uma falha gráfica, a campanha pode retornar ao ponto anterior à batalha. No treino, **Repetir treino** inicia outra luta com os mesmos ajustes na mesma aba.
+
+## Estabilidade no iPhone
+
+A retomada após uma captura de tela durante um cerco ainda precisa de confirmação no aparelho. Se o jogo recarregar, procure o capitão para recomeçar a luta.
+
+---
+
 # Valdoura 29.19.1
 
 Esta atualização reúne as mudanças desde a 29.15.0. Para participar da guerra na campanha, procure o capitão e escolha **Lutar com vocês**. O treino citado abaixo é uma demonstração independente da campanha.

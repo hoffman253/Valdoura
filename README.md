@@ -1,8 +1,10 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.19.1. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.19.2. O número no canto inferior direito do menu indica a versão aberta.
 
 No iPhone, abra o endereço no Safari, toque em Compartilhar e em Adicionar à Tela de Início. Abra pelo ícone com internet e espere o aviso de que já pode jogar sem conexão.
+
+Em **Novo jogo**, escreva o **Nome do personagem** ou toque em **Sortear**. Para experimentar o combate com uma partida temporária, toque em **Treinar batalha** no menu principal.
 
 Na criação do personagem e na barbearia, toque em uma miniatura para ver o corte de cabelo ou a barba. Arraste o personagem para conferir o perfil e a nuca.
 
