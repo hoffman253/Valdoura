@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
-<!-- v29.29.0
+<!-- v29.30.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1499,6 +1499,21 @@ body[data-panel] #panel[data-tela="livro22"]{padding:max(9px,calc(var(--st,0px) 
 #panel .liv22 .folha30>div{min-width:0}
 #panel .liv22 .lombada30 h3:after{display:none}
 #panel .liv22 #marca30{width:100%;padding:8px 12px;font-size:16px}
+/* O Safari usa o eixo físico em certas versões ao girar a tela por CSS. */
+#app.giro31 #panel .liv22 :is(nav,.corpo22),
+#app.giro31 #panel .liv22 :is(nav,.corpo22) button{touch-action:none!important}
+#panel .liv22 :is(nav,.corpo22) button:disabled{pointer-events:none}
+#panel .liv22 nav{overscroll-behavior:contain}
+#panel .liv22 .body.corpo22{scroll-padding-bottom:20px;-webkit-overflow-scrolling:touch}
+@media(orientation:portrait) and (min-height:730px){
+ #app.giro31 #panel .liv22 .grade22:not(.g3){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #app.giro31 #panel .liv22 .top22{padding:6px 12px;gap:8px;flex-wrap:nowrap}
+ #app.giro31 #panel .liv22 .top22 .resumo22{order:0;width:auto}
+ #app.giro31 #panel .liv22 nav{padding:4px 7px}
+ #app.giro31 #panel .liv22 .body.corpo22{padding:9px 12px 26px}
+ #app.giro31 #panel .liv22 article.carta22{padding:10px}
+ #app.giro31 #panel .liv22 nav button{min-height:40px}
+}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1544,7 +1559,7 @@ self.VD29=(()=>{
 // Rastro local. Não guarda personagem, posição exata, mensagem de erro ou identificador do aparelho.
  const trilha="valdoura-estado30"+(treino?"-treino":""),queda=trilha+"-ultimo",antigo=le(trilha);
  function registra(ch,v){try{localStorage.setItem(ch,JSON.stringify(v))}catch{}}
- let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.29.0"};
+ let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.30.0"};
  let manual=false;
  const tipo=performance.getEntriesByType("navigation")[0]?.type||"início";
  if(antigo&&recente(antigo,43200000)&&!["sair","troca"].includes(antigo.motivo)&&
@@ -1640,7 +1655,7 @@ self.VD29=(()=>{
  return {ios,seguro,marca,comeca,falha,sinal,relatorio,mudar30,get parado(){return fim},get estado(){return estado}}
 })();
 </script>
-<script>self.VALDOURA_SITE={"v":"v29.29.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.ddc496dd4d.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.30.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.cba364f4fa.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};await (self.VD29.liberado=self.VD29.comeca());if(!self.VD29.seguro){
    const link=document.createElement("link");
    link.rel="preload";link.as="script";link.href=S.jogo;document.head.appendChild(link)

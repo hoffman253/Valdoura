@@ -1,3 +1,21 @@
+# Valdoura 29.30.0
+
+## O caminho até a coroa
+
+Para fundar um reino, junte **200 de renome**, um feudo, duas casas com pelo menos 55 de apoio cada e 480 de ouro. Resolva qualquer revolta antes da cerimônia. A tela de coroação mostra o que falta. Quem já reina mantém a coroa, o renome e a campanha.
+
+O juramento segue em 20, a aldeia em 60 e a cidade em 160. A justa da Coroa pede 60 de renome ou uma vitória anterior em torneio. Grandes feitos como vencer torneios e conquistar feudos agora pesam mais. Entregas à guarnição e vitórias contra corsários também rendem mais. Os pequenos favores somam frações e rendem menos para quem já é famoso. As penalidades e os bônus da companhia continuam valendo.
+
+## Portas, pedras e luz
+
+As cores do céu, da luz e da névoa acompanham a hora, as estações e o tempo. Na cidade, as fachadas fazem sombra junto ao chão, os lampiões iluminam a rua e a chuva deixa reflexos nas pedras. A câmera lida melhor com a fonte. Os efeitos locais ficam fora do modo leve e do modo seguro.
+
+## Livro de Posses
+
+Com o jogo girado na tela, deslize a lista de Negócios mesmo sobre um botão de compra. A fileira de abas se move de lado. Em telas com espaço, os cartões aparecem em duas colunas. A ficha de quem já usa a coroa volta a mostrar o progresso de renome.
+
+---
+
 # Valdoura 29.29.0
 
 ## Campanha e estabilidade
