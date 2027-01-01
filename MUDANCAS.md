@@ -1,4 +1,70 @@
-# Valdoura 29.22.0
+# Valdoura 29.28.1
+
+## Abertura no iPhone
+
+A cidade da partida é preparada em etapas. O minimapa só carrega ao jogar. O mapa grande usa a carta ilustrada existente e carrega as camadas extras no primeiro acesso, sem abrir um segundo contexto 3D. O jogo limita a resolução das telas de personagem a 2× e reduz o uso de memória dos efeitos de luz no iPhone.
+
+Se a abertura for interrompida, o jogo pode entrar em [modo seguro](https://hoffman253.github.io/Valdoura/?seguro=1) automaticamente. Nesse modo, os gráficos ficam em Leve durante a sessão. O menu aguarda sua escolha antes de desenhar o mundo. Abra o endereço habitual para voltar às configurações anteriores.
+
+Se a falha se repetir, **Recuperar o jogo** permite copiar o código da partida antes de tentar novamente. Guarde o código em Notas. Use **Trazer partida** para importar uma cópia em outro navegador. O jogo não envia a partida para um servidor.
+
+## Onde encontrar cada mudança
+
+| Lugar | O que fazer |
+| --- | --- |
+| Ferraria | Faça uma ferradura. A câmera mostra a peça móvel e o alvo do golpe. O ferro da decoração fica na oficina de exposição. |
+| Quartel | Observe o treino em dupla, com quatro sequências de ataque, aparo e recuperação. |
+| Posses → Cidade e propriedades | Leia a agenda da praça, compre negócios, consulte imóveis ou acompanhe uma encomenda. |
+| Guilda → Gerir caravanas | Consulte a frota já comprada. Pause uma caravana na chegada e selecione uma carga quando estiver no mesmo local. |
+| Posses → Gerir oficinas | Escolha a oficina e veja Produção, Funcionários e Encomendas. |
+| Casa e construções | Abra a planta personalizada no terreno da sua casa. As três alas anteriores continuam disponíveis. |
+| Tropa → Guarda pessoal e torneios | Designe soldados da escolta, patrocine a competição da guarnição ou consulte a vida pessoal. |
+| Salão do lorde | Converse à mesa, visite os aposentos, a cozinha, a masmorra e a tesouraria. |
+| Reinos | Use a coroação da corte, escolha seu brasão e consulte diplomacia e conquista. |
+| Configurações | Ative a margem extra se ainda precisar de folga. O horário do jogo vai no cabeçalho dos painéis. |
+
+## 5. Vida nas cidades
+
+O calendário mantém os festejos locais e mensais e aceita convites de casamento, torneio e banquete. As despedidas e os casamentos de figurantes são cerimônias encenadas. Elas não removem moradores da campanha. Há brincadeiras por volta das 14h, rendição dos vigias e reuniões a partir das 17h. Na conversa, pergunte pelas novidades do reino.
+
+A equipe usa a rotina das casas e a entrada de um estabelecimento próximo. Quando não há uma fachada do ramo, o destino pode ser a guilda ou outra porta disponível. A oficina permanece acessível pelo livro. O deslocamento começa antes das 6h. Entre 6h e 19h o funcionário ocupa o posto. Ao final do expediente, volta para casa.
+
+## 6. Comércio
+
+Compre uma taverna, fazenda, mina de ferro ou estalagem em Negócios. As propriedades interagem com o estoque local. Acompanhe o caixa e recolha o saldo. Se o custo de um insumo atingir o valor de venda, a atividade que depende dele aguarda. A guerra afeta o custo e a disponibilidade de insumos.
+
+A Guilda mantém o limite de três caravanas. A compra continua em 2.200 moedas por equipe. O contrato de oito volumes usa uma caravana sua, o mapa e o registro de lucros de Posses. Escolha o destino, o tipo de mercadoria e até dois guardas de viagem. A venda acontece na chegada. A cotação pode mudar e uma emboscada pode reduzir a carga. O comércio automático continua disponível.
+
+O contrato de trabalho da oficina dura sete diárias. Com equipe contratada, a produção gerida substitui a renda passiva da oficina e a manutenção continua. A equipe ganha uma unidade de capacidade diária no quinto turno produtivo e outra no décimo. Os lotes militares reservam 8, 20 ou 40 peças e vêm antes da venda automática. O pagamento é único, na entrega completa. Um pedido grande pode exigir renovação e reposição de insumos.
+
+## 7. Construção
+
+Quem já tem casa pode desenhar uma ala no mesmo terreno, sem pagar por outro lote. A ala acompanha a venda da casa e o ouro guardado nela volta à bolsa. Sem casa, compre um terreno separado por 290. O editor tem 9 × 7 módulos e uma entrada protegida. Escolha uma planta de mansão ou fortaleza, ou comece livre. Toque em uma peça antes de tocar no desenho. Use Livre para apagar. Preserve uma passagem da entrada a todos os ambientes. As portas formam arcos abertos.
+
+A obra ocupa de três a quatro dias com pedreiros ou um dia com arquiteto. A tela mostra o custo final antes do pagamento. Reformar altera o interior em 3D e mantém as ruas da cidade.
+
+## 8. Coroa e conquista
+
+A fundação usa a coroação de Meu reino. A oitava coroa é controlada pelo jogador. O mundo mantém as sete cortes autônomas. O nome, a sede, o tesouro, os feudos e a queda da coroa são os mesmos da política anterior. Escolha uma cor, um motivo para o brasão e a farda da guarda. Conceda a administração de um feudo a um lorde ou retome-a. Cada lorde contribui com quatro moedas por dia.
+
+Há pactos, tributos, declarações de guerra e vassalagem. Para exigir vassalagem, conquiste um território daquela coroa, tenha dois feudos e 16 de influência. Chegue a pé com três soldados em território inimigo. As capitais são protegidas. Para cercar uma cidade ou castelo é necessário um aríete. A catapulta aplica seu bombardeio ao abrir o cerco, retirando 31 pontos do portão. Não há mira manual da catapulta.
+
+## 9. Companhia
+
+O cônjuge acompanha a viagem a partir do local onde mora. As conversas e os favores atualizam Conhecidos. Uma provocação conta uma vez por dia e três podem criar uma rivalidade. É possível fazer as pazes. Um soldado da sua escolta pode integrar a guarda sem novo pagamento. Há até três vagas. O custo diário está na folha da tropa.
+
+A mesa da corte e o banquete em 3D compartilham o registro do dia. O torneio usa os três duelos e a espera de sete dias da guarnição. Patrocinar custa 90 moedas. A vitória final vale 135 no total. Para lutar, alcance nível 14 com uma arma e mantenha a fome e o descanso em ordem.
+
+## 10. Visual e celular
+
+O treino em dupla sincroniza os golpes e reposiciona os pés. A bigorna usa a peça do serviço. As dez oficinas têm gestos ligados ao trabalho. As fachadas receberam trepadeiras e arandelas e determinados trajes armados ganharam fechos de cinto. A geometria das ruas continua livre. As quatro alas do castelo têm ações ligadas à corte e à companhia.
+
+No iPhone, o menu respeita a margem lateral quando o jogo gira dentro da tela. A Ilha Dinâmica é física e permanece visível. Para trocar de navegador ou de instalação, antes guarde o código completo em Levar a partida. Se precisar, use Trazer partida no destino e confira o personagem antes de continuar.
+
+
+## Histórico de versões anteriores
+
+## Valdoura 29.22.0 • Versão publicada
 
 ## A rua da catedral
 
@@ -27,7 +93,7 @@ Em **Tropa → Tropa e acampamento**, gerencie os soldados. A intendência passa
 
 
 
-## Arquitetura e propriedades da série 29.20
+# Valdoura 29.20.0 • Arquitetura e propriedades
 
 - Os castelos mantêm suas obras de pedra durante a campanha. A guarnição controla o acesso pelo pátio.
 - Dentro da sua casa, escolha **Casa e construções → Construir**. Os lotes oeste, norte e leste recebem um depósito, um estábulo e uma oficina. Escolha entre marcenaria e olaria.

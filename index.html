@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title><link rel="preload" as="script" href="a/jogo.084c26c188.js">
-<!-- v29.22.0
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
+<!-- v29.28.1
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1419,6 +1419,46 @@ body[data-panel] #panel[data-tela="livro22"]{z-index:80!important;position:fixed
  #panel .liv22 nav button{width:auto;font-size:13px}
  #panel .liv22 .grade22,#panel .liv22 .grade22.g3{grid-template-columns:1fr}
 }
+body[data-panel] #app #tempo[data-m],body:has(#panel:not([hidden])) #tempo[data-m]{display:none!important}
+#panel time.hora28{display:block;color:#f1d392;font:650 12px/1.22 var(--s);letter-spacing:.012em;white-space:normal;margin:2px 0 0;font-variant-numeric:tabular-nums;text-transform:none}
+#panel .cab22 small .hora28{display:inline;margin-left:.8em;font-size:inherit}
+#panel .ptop:has(.hora28)>div:first-child{min-width:0}
+#panel .ptop:has(.hora28)>div:first-child h2{overflow-wrap:anywhere}
+@media(max-height:420px){#panel time.hora28{font-size:11px;margin-top:0}#panel .ptop:has(.hora28)>div:first-child p{display:inline;margin-right:.65em}#panel .ptop time.hora28{display:inline-block}}
+body[data-panel] #panel[data-tela="livro22"]{padding:max(9px,calc(var(--st,0px) + 4px)) max(14px,calc(var(--sr,0px) + 8px)) max(10px,calc(var(--sb,0px) + 4px)) max(14px,calc(var(--sl,0px) + 8px))!important}
+#menu>.atualiza56{max-width:calc(var(--w) - var(--sl) - var(--sr) - 34px)!important}
+#panel .cab22 small{overflow-wrap:anywhere}
+#panel .cab22 small time{white-space:nowrap}
+#panel .cab22 strong{overflow-wrap:anywhere}
+#panel .liv22 .arq28{display:grid;grid-template-columns:minmax(217px,1.12fr) minmax(170px,1fr);align-items:center;gap:14px}
+#panel .liv22 .pl28{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));background:#203b3e;border:1px solid #8b9b83;padding:4px;gap:2px;border-radius:4px}
+#panel .liv22 .pl28 button{font:700 19px/1 Georgia,serif;border:1px solid #addce42b;border-radius:1px;background:#1a343c;min-height:29px;padding:0;color:#7badb3;text-align:center}
+#panel .liv22 .pl28 button:is(.t1,.t2){color:#f0e5ca;background:#726047}
+#panel .liv22 .pl28 button:is(.t3,.t4){background:#bd8744;color:#fff9df}
+#panel .liv22 .pl28 button:is(.t5,.t6,.t7,.t8,.t9){color:#f3cc79;background:#2b5352}
+#panel .liv22 .arq28 .grade22{gap:3px}
+#panel .liv22 .arq28 .btn22{font-size:12px;min-height:34px;margin:1px 0;padding:5px}
+#panel .liv22 .bandeira28{float:left;width:78px;height:90px;margin:0 15px 12px 0}
+#panel .liv22 .tintas28{display:flex;gap:10px;justify-content:flex-start;flex-wrap:wrap;margin:13px 0}
+#panel .liv22 .tintas28 button{background:var(--t);width:40px;min-height:36px;border:2px solid #fbdf9766;border-radius:6px;color:#fff7de;font:bold 20px/1 var(--s)}
+#panel .liv22 article:has(.bandeira28){display:flow-root}
+@media(max-width:680px){#panel .liv22 .arq28{gap:6px;grid-template-columns:minmax(0,1fr) minmax(0,.82fr)}#panel .liv22 .arq28 button.btn22{font-size:11px}#panel .liv22 .pl28 button{font-size:15px;min-height:26px}}
+@media(max-width:550px){#panel .liv22 .arq28{display:block}}
+#socorro29{position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;padding: max(14px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));background:radial-gradient(ellipse at 50% 100%,#193f41,#061418);color:#f4ebd3;pointer-events:auto;font:16px/1.4 system-ui;touch-action:pan-y}
+#socorro29 article{max-height:100%;width:min(570px,100%);overflow:auto;border:1px solid #947641;border-radius:12px;padding:clamp(14px,4vh,35px);background:#0c2225;box-shadow:inset 0 0 0 4px #061719;touch-action:pan-y}
+#socorro29 small{font-weight:700;color:#d4b578;font-size:12px;letter-spacing:2px}
+#socorro29 h2{font:normal 30px/1.2 Georgia;color:#ffe3ad;margin:5px 0 10px}
+#socorro29 p{margin:10px 0;line-height:1.4}
+#socorro29 button{pointer-events:auto;min-height:45px;background:#f1cd86;color:#1b221e;border:1px solid #b49761;border-radius:6px;font:700 15px system-ui;padding:9px 13px;margin:3px 6px 3px 0;touch-action:manipulation}
+#socorro29 #copia29{background:#1c3939;color:#fae2ab}
+#socorro29 p[aria-live]{font-size:14px;color:#cbdbd4}
+#socorro29 textarea{width:100%;height:78px;opacity:1;pointer-events:auto;color:#fff;background:#071416;border:1px solid #a98b51;border-radius:5px;font:16px system-ui;user-select:text;-webkit-user-select:text;touch-action:auto}
+#socorro29 [hidden]{display:none!important}
+#menu .modo29{font:600 14px/1.24 var(--s);color:#f1d998;padding:5px 2px}
+#menu .niveis button:disabled{opacity:.46}
+
+.abrirLeve29 body[data-menu=inicio] #menu{background:linear-gradient(90deg,#091516 4%,#091516f5 38%,#0c2024a8 72%,#0b1c2266),url("a/gravura.7723e19f02.webp") center right / auto 135% no-repeat,#0b1c21}
+#menu .nome+.modo29{padding-block:2px;font-size:13px}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1448,7 +1488,87 @@ body[data-panel] #panel[data-tela="livro22"]{z-index:80!important;position:fixed
 </div>
 <script>addEventListener('error',()=>{const l=document.getElementById('load');if(l)l.lastElementChild.textContent='Não consegui abrir o 3D neste aparelho. Recarregue a página para tentar de novo.'},true)</script>
 <div id="baixa" style="position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:9;text-align:center;font:600 16px/1.3 'Alegreya Sans',system-ui,sans-serif;color:#fff1dc;pointer-events:none"></div>
-<script>self.VALDOURA_SITE={"v":"v29.22.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.084c26c188.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
-<script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};const M=S.peso;let n=0;const pega=async o=>{n=0;const r=await fetch(S.dados,o);if(!r.ok)throw 0;const conta=new TransformStream({transform(c,k){n+=c.length;diz('Baixando o jogo: '+Math.min(99,Math.round(n/M*100))+'%');k.enqueue(c)}});return new Response(r.body.pipeThrough(conta).pipeThrough(new DecompressionStream('gzip'))).json()};self.VALDOURA_DADOS=await pega().catch(()=>pega({cache:'no-store'}));diz('');await new Promise((ok,ruim)=>{const s=document.createElement('script');s.src=S.jogo;s.onload=ok;s.onerror=ruim;document.body.append(s)})})().catch(e=>{console.error('abrir',e);const l=document.getElementById('baixa');if(l)l.textContent='Não consegui baixar o jogo. Veja a internet e abra de novo.'});
-(()=>{const S=self.VALDOURA_SITE;document.getElementById('versao38').textContent=S.v;const muda=e=>{if(S.estado===e||S.estado==='nova')return;S.estado=e;dispatchEvent(new Event('valdoura-site'))},W=navigator.serviceWorker;if(!W){S.estado='';return}const tinha=!!W.controller;S.estado=tinha?'guardado':'baixando';W.addEventListener('message',e=>{if(e.data==='guardado')muda(tinha?'nova':'guardado')});W.register('sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&!r.installing&&!tinha)muda('guardado');if(tinha)r.update().catch(()=>{});let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>6e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>muda(''));navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})})()</script>
+<script>// Esta tela não usa texturas nem depende da criação do WebGL.
+self.VD29=(()=>{
+ const args=new URLSearchParams(location.search),forcado=args.get("seguro")==="1",treino=args.get("treino")==="1",
+   ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1,
+   chave="valdoura-entrada29"+(treino?"-treino":""),id=Date.now()+"."+Math.random();
+ function le(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
+ const antes=le(chave),viva=treino?null:le("valdoura-viva");
+ const recente=(s,ms)=>!!s&&Date.now()>=s.t&&Date.now()-s.t<ms;
+ const repetiu=recente(antes,600000)&&(antes.estado==="abrindo"||antes.estado==="falha"||antes.estado==="jogando"&&recente(antes,40000));
+ let armouMenu=0;
+ let seguro=forcado||!!repetiu||!!(viva?.falha&&recente(viva,300000)),
+    ativo=ios||seguro,estado="abrindo",fim=false;
+ const voltando=!!repetiu&&antes.seguro;
+ function marca(e){
+  if(e==="menu"&&ativo&&!armouMenu)armouMenu=Date.now();
+  estado=e;
+  if(!ativo||fim)return;
+  try{
+   if(e==="pausa"||e==="menu"&&Date.now()-armouMenu>18000){
+    if(le(chave)?.id===id)localStorage.removeItem(chave);
+   }else localStorage.setItem(chave,JSON.stringify({id,t:Date.now(),estado:e==="menu"?"abrindo":e,seguro}))
+  }catch{}
+ }
+ function muda(acao){
+  const url=new URL(location.href);url.searchParams.delete("treino");
+  url.searchParams.set("seguro","1");
+  if(acao==="tentar"){try{localStorage.removeItem(chave)}catch{}}
+  location.replace(url.href)
+ }
+ async function copiar(el,nota){
+  try{
+   const valor=localStorage.getItem("aventura-v1");
+   if(!valor||!JSON.parse(valor)?.E?.made)throw Error("vazio");
+   const r=await new Response(new Blob([valor]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
+   let bytes=new Uint8Array(r),s="";
+   for(let at=0;at<bytes.length;at+=8192)s+=String.fromCharCode(...bytes.subarray(at,at+8192));
+   let codigo="VALDOURA1."+btoa(s)+".fim";
+   el.hidden=false;el.value=codigo;el.focus();el.select();el.setSelectionRange(0,codigo.length);
+   nota.textContent="Copie todo o código e guarde em Notas. Para restaurar, use Trazer partida.";
+   try{await navigator.clipboard.writeText(codigo);nota.textContent="Código copiado. Cole em Notas para guardar uma cópia da partida."}catch{}
+  }catch(e){nota.textContent=e.message==="vazio"?"Não encontrei uma partida atual neste navegador.":"Não consegui gerar o código aqui. Tente pelo menu Levar a partida."}
+ }
+ function painel(texto,retomar){
+  if(document.getElementById("socorro29"))return;
+  const div=document.createElement("section");
+  div.id="socorro29";div.setAttribute("role","alertdialog");div.setAttribute("aria-labelledby","titulo29");
+  div.innerHTML='<article><small>V A L D O U R A</small><h2 id="titulo29">Recuperar o jogo</h2><p></p><button id="tentar29" type="button">Abrir em modo seguro</button><button id="copia29" type="button">Copiar código da partida</button><p aria-live="polite"></p><textarea readonly hidden aria-label="Código da partida"></textarea></article>';
+  const [motivo,nota]=div.querySelectorAll("p"),[tenta,copia]=div.querySelectorAll("button");
+  motivo.textContent=texto;nota.textContent="O modo seguro reduz os gráficos nesta sessão e abre o menu. Seus dados ficam no aparelho.";
+  try{copia.hidden=!localStorage.getItem("aventura-v1")}catch{copia.hidden=true}
+  copia.onclick=()=>copiar(div.querySelector("textarea"),nota);
+  tenta.onclick=()=>{tenta.disabled=true;if(retomar){div.remove();retomar()}else muda("tentar")};
+  document.body.appendChild(div);tenta.focus()
+ }
+ function falha(texto){
+  if(fim)return;
+  ativo=true;marca("falha");fim=true;
+  painel(texto||"A imagem foi interrompida. Você pode voltar pelo último salvamento.")
+ }
+ function comeca(){
+  if(!voltando){marca("abrindo");return Promise.resolve()}
+  return new Promise(ok=>painel("O jogo fechou durante a última tentativa. A abertura automática foi pausada.",()=>{marca("abrindo");ok()}))
+ }
+ const pausa=()=>{if(!fim&&ativo){let anterior=estado;marca("pausa");estado=anterior}};
+ addEventListener("pagehide",pausa);
+ document.addEventListener("visibilitychange",()=>{if(document.hidden)pausa();else if(!fim&&ativo)marca(estado)});
+ addEventListener("pageshow",e=>{if(e.persisted&&ativo&&!fim)marca(estado)});
+ addEventListener("error",e=>{if(e.error&&estado==="abrindo"&&document.getElementById("load"))falha("O jogo não conseguiu iniciar a imagem neste navegador.")});
+ addEventListener("webglcontextlost",e=>{
+  if(e.target?.id==="c"&&document.getElementById("load")){e.preventDefault();falha("A imagem foi interrompida ao preparar o jogo.")}
+ },true);
+ addEventListener("webglcontextcreationerror",e=>{if(e.target?.id==="c")falha("O navegador não conseguiu abrir o 3D. Feche outras abas antes de tentar de novo.")},true);
+ if(seguro)document.documentElement.classList.add("abrirLeve29");
+ return {ios,seguro,marca,comeca,falha,get parado(){return fim},get estado(){return estado}}
+})();
+</script>
+<script>self.VALDOURA_SITE={"v":"v29.28.1","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.40067fe078.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};await (self.VD29.liberado=self.VD29.comeca());if(!self.VD29.seguro){
+   const link=document.createElement("link");
+   link.rel="preload";link.as="script";link.href=S.jogo;document.head.appendChild(link)
+  }
+  const M=S.peso;let n=0;const pega=async o=>{n=0;const r=await fetch(S.dados,o);if(!r.ok)throw 0;const conta=new TransformStream({transform(c,k){n+=c.length;diz('Baixando o jogo: '+Math.min(99,Math.round(n/M*100))+'%');k.enqueue(c)}});return new Response(r.body.pipeThrough(conta).pipeThrough(new DecompressionStream('gzip'))).json()};self.VALDOURA_DADOS=await pega().catch(()=>pega({cache:'no-store'}));diz('');await new Promise((ok,ruim)=>{const s=document.createElement('script');s.src=S.jogo;s.onload=ok;s.onerror=ruim;document.body.append(s)})})().catch(e=>{console.error('abrir',e);self.VD29.falha('Não consegui abrir os arquivos do jogo. Verifique a conexão antes de tentar de novo.');const l=document.getElementById('baixa');if(l)l.textContent='Não consegui baixar o jogo. Veja a internet e abra de novo.'});
+(async()=>{await self.VD29.liberado;const S=self.VALDOURA_SITE;document.getElementById('versao38').textContent=S.v;const muda=e=>{if(S.estado===e||S.estado==='nova')return;S.estado=e;dispatchEvent(new Event('valdoura-site'))},W=navigator.serviceWorker;if(!W){S.estado='';return}const tinha=!!W.controller;S.estado=tinha?'guardado':'baixando';W.addEventListener('message',e=>{if(e.data==='guardado')muda(tinha?'nova':'guardado')});W.register('sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&!r.installing&&!tinha)muda('guardado');if(tinha)r.update().catch(()=>{});let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>6e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>muda(''));navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})})()</script>
 </body></html>

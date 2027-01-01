@@ -1,10 +1,12 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.22.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.28.1. O número no canto inferior direito do menu indica a versão aberta.
 
-Para atualizar, abra o jogo com internet. Se aparecer **Abrir a versão nova**, toque no botão. Depois de ver **v29.22.0** no menu, escolha **Continuar** para carregar a partida neste navegador.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.28.1** no menu e use **Continuar** no navegador onde a partida está salva.
 
-A nova gestão das oficinas fica em **Posses** e na **Guilda**. A política fica em **Reinos** e o acampamento em **Tropa**. Consulte MUDANCAS.md para ver preços e condições.
+Se o Safari fechar, abra o [modo seguro](https://hoffman253.github.io/Valdoura/?seguro=1) no mesmo navegador. Ele usa gráficos leves durante essa sessão e mantém a preferência anterior. Se aparecer **Recuperar o jogo**, guarde o código em Notas antes de tocar em **Abrir em modo seguro**. Não limpe os dados do site, pois isso pode apagar a partida.
+
+Em **Posses → Cidade e propriedades**, consulte as novidades da praça e da construção. Em **Guilda**, use Gerir caravanas ou Gerir oficinas. A política fica em **Reinos** e o acampamento em **Tropa**. Consulte MUDANCAS.md para ver preços e condições.
 
 Dentro da casa própria, escolha **Casa e construções → Construir** para escolher as alas e ampliar a casa.
 
