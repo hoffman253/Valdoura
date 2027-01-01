@@ -1,3 +1,10 @@
+# Valdoura 29.34.0 · Da estrada ao claustro
+
+- As três abadias ficam em solo da campanha, a cerca de 200 m da estrada. Siga as torres e o estandarte. A igreja tem uma saída lateral para o jardim.
+- O caderno marca o caminho. A oração, a colheita, o trabalho, as refeições e o descanso acontecem nos setores correspondentes. Selos e entregas continuam no mesmo registro da campanha.
+- O atlas identifica áreas de caça descobertas por silhuetas de cada espécie. Toque nelas para marcar o destino real. A opção Animais está em Filtros.
+- A lista Estradas lembra a posição e tem atalhos por categoria. O gesto de rolagem leva em conta o giro da tela. As visitas aos demais locais separam o controle de andar do controle de olhar.
+
 # Valdoura 29.33.0 · As três abadias
 
 - Em **Mapa → Estradas** há três abadias, cinco carvoarias, quatro moinhos, quatro pedreiras, quatro madeireiras e cinco hospedarias. O relevo, a costa e as rotas existentes foram preservados.
