@@ -1,10 +1,18 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.36.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.37.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.36.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.37.0** no menu e use **Continuar** no navegador onde a partida está salva.
 
-**Rua das Amoras.** Saia pelo portão sul da capital de Valdoura, vire à esquerda e siga pelo desvio calçado. Desmonte para abrir as portas. Visite a casa de Leonor, o sobrado de Gaspar e o solar de Dona Alda. A câmera muda para primeira pessoa ao entrar e retoma a vista anterior na saída. Para ver a renda e os gastos da família, fale com um morador durante o dia e abra o livro de contas. Para trabalhar ou arrendar um lote, procure a guilda da capital.
+## Visitas, conversas e colheita
+
+- De dia, procure um adulto conhecido em casa e bata à porta. Na Rua das Amoras, peça licença na entrada da frente das 7h às 20h e abra a porta depois da resposta. Ao sair, peça licença de novo para voltar.
+- O primeiro assunto varia com o morador e as conversas anteriores. Toque em **Queria falar de outra coisa** para chegar a outros temas.
+- Nas lojas, fique do lado de fora do balcão. Na taverna, a cozinha continua acessível.
+- Em **Estradas**, escolha a **Quinta das Espigas**. Corte o trigo em três pontos, amarre o feixe e leve ao celeiro. A entrega paga 13 de ouro e um lote de grão uma vez por dia.
+- Na ala leste das três abadias, procure o refeitório e a sala capitular no térreo. Suba pela escada interna para chegar ao dormitório.
+
+**Rua das Amoras.** Saia pelo portão sul da capital de Valdoura, vire à esquerda e siga pelo desvio calçado. Desmonte para pedir licença. Visite a casa de Leonor, o sobrado de Gaspar e o solar de Dona Alda. A câmera muda para primeira pessoa ao entrar e retoma a vista anterior na saída. Para ver a renda e os gastos da família, fale com um morador durante o dia e abra o livro de contas. Para trabalhar ou arrendar um lote, procure a guilda da capital.
 
 Entre na campanha, toque no minimapa e escolha **Estradas**. São 49 lugares. Deslize a lista ou pule para uma categoria com **Ir para…**. Selecione um destino e toque em **Ir até lá**. Para uma distância curta, siga a indicação a pé.
 

@@ -1,3 +1,12 @@
+# Valdoura 29.37.0 · Visitas, conversas e colheita
+
+- Até três opções abrem a conversa comum. Profissão, encontros recentes e assuntos pendentes influenciam as falas.
+- As famílias recebem visitas. Peça licença antes de entrar. Os lojistas reservam o espaço atrás do balcão para o serviço.
+- Os apoios dos artesãos permanecem no lugar quando eles se viram. O movimento do cutelo acompanha a altura do açougueiro.
+- Na bifurcação de Valdoura, três fachadas deram espaço ao largo. Nas três abadias, a escada da ala leste leva ao dormitório, acima do refeitório e da sala capitular.
+- Nas quatro fazendas, corte trigo em três pontos, amarre e entregue o feixe no celeiro para receber o pagamento.
+- Os personagens e espaços de salvamento da campanha são mantidos.
+
 # Valdoura 29.36.0 · Rua das Amoras
 
 - Três famílias vivem ao sul da muralha de Valdoura. Abra as portas a pé e visite a casa de Leonor, o sobrado de Gaspar e o solar de Dona Alda.
