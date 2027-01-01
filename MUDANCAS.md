@@ -1,3 +1,11 @@
+# Valdoura 29.35.0 · Vida nas estradas
+
+- Os 49 destinos de Estradas fazem parte do terreno. As três abadias e os 22 ofícios antigos recebem 24 novos lugares. São quatro de cada tipo entre acampamentos de caça, minas, fazendas, pontes com pedágio, cemitérios com cripta e acampamentos militares.
+- Desmonte e use Orientação para encontrar o serviço. A produção manual tem três gestos de precisão. A bagagem aponta o próximo comprador.
+- As conversas guardam lembranças. A taverna oferece encomendas com duas saídas. A feira semanal e as cerimônias da praça têm ações locais.
+- Os guardas percorrem o acesso. Um plantão amplia a proteção da estrada. Há tratamento de feridas, negociação com bandidos e rendição por isolamento. Nas casas, os moradores levam a iluminação em conta depois de checar a linha de visão.
+- Os sulcos de carroça respondem à chuva. Capim, fumaça, iluminação, postura e gestos acompanham a região e a atividade. A lista Estradas mantém o salto de categoria e a posição de leitura.
+
 # Valdoura 29.34.0 · Da estrada ao claustro
 
 - As três abadias ficam em solo da campanha, a cerca de 200 m da estrada. Siga as torres e o estandarte. A igreja tem uma saída lateral para o jardim.

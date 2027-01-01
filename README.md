@@ -1,16 +1,21 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.34.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.35.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.34.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.35.0** no menu e use **Continuar** no navegador onde a partida está salva.
 
-Entre na campanha, toque no minimapa e escolha **Estradas**. São 25 lugares. Deslize a lista ou pule para uma categoria com **Ir para…**. Selecione um destino e toque em **Ir até lá**. Para uma distância curta, siga a indicação a pé.
+Entre na campanha, toque no minimapa e escolha **Estradas**. São 49 lugares. Deslize a lista ou pule para uma categoria com **Ir para…**. Selecione um destino e toque em **Ir até lá**. Para uma distância curta, siga a indicação a pé.
 
 **Nas três abadias**, procure o estandarte perto da estrada. Siga o caminho de terra por cerca de 200 metros, desmonte e cruze o portão. O tapete leva ao altar. Na nave, vire à direita na passagem entre os bancos para chegar ao jardim. No claustro, a ala do fundo dá acesso ao trabalho. À direita da fonte ficam o refeitório e o dormitório. Toque em **Caderno** no pátio para marcar uma direção e caminhe até o local. O botão de ação muda conforme o setor.
 
 Entre 6h e 20h, ajude no scriptorium de **São Telmo**, na enfermaria de **Santa Íria** e no posto de vigia de **São Brás**. O primeiro turno em cada casa concede um selo. Os três juntos rendem 90 de ouro e dão direito a refeições gratuitas nas três abadias. Os selos de peregrino são separados das distinções para fundar reino.
 
-**Nos outros 22 destinos** use **Visitar** na chegada. Controle o personagem com o polegar esquerdo e olhe ao redor com o direito. **Explorar** dá acesso aos espaços da visita e **Sair** retorna à estrada.
+**Na estrada**, as carvoarias, moinhos, pedreiras, madeireiras e estalagens ficam no terreno. Ao se aproximar, desmonte e toque em **Orientação**. Marcar um posto aponta o caminho na bússola. Caminhe até ele para agir. As casas dos moradores mantêm a entrada pela porta.
+
+- Na **Mina do Olho de Ferro**, siga os trilhos até a bifurcação. À esquerda há ferro, à direita há cobre. Para o bônus, acerte a faixa verde três vezes.
+- Na **Quinta das Espigas**, entre no trigal. No **Rancho dos Corços**, fale com o caçador e procure o varal. No **Campo Santo das Velas**, atravesse os arcos até o altar.
+- Na **Ponte da Vigia**, pague 5 moedas ou ajude no reparo. Na **Vigília das Lanças**, a ronda reduz o risco de emboscada e o cirurgião trata feridas.
+- Nas tavernas das cidades, abra **Mesa dos viajantes** e aceite uma encomenda. Escolha entre levar a carga ou trabalhar no posto. A aba **Praça** informa a feira semanal, os casamentos e os cortejos.
 
 **No atlas**, em Filtros, escolha se quer ver os animais. Toque na silhueta de uma espécie para marcar sua clareira. Se vários símbolos disputarem espaço, aproxime o mapa.
 
