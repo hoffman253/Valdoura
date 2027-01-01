@@ -1,3 +1,15 @@
+# Valdoura 29.32.0
+
+## Casas, mares e Enciclopédia de Valdoura
+
+Abra a **Enciclopédia** na tela inicial ou na pausa. O livro oferece 55 guias organizados por assunto, busca sem acentos e um índice das 136 localidades. Experimente procurar “dormir”, “baú”, “frete” e “fundar um reino”.
+
+Nas casas à venda e nas suas propriedades, a cozinha, a sala e o quarto têm espaços separados. Nos sobrados, a despensa fica embaixo e o gabinete e o quarto ficam em cima. Para dormir, aproxime-se da cama, toque em **Dormir** e escolha o horário. A disposição acompanha as ampliações e preserva seus móveis e o conteúdo do baú.
+
+Os telhados e as fachadas das ruas variam dentro de cada tradição regional. Quem comprar um acabamento da casa também verá um detalhe novo na entrada. Nas casas de família, os moradores presentes vão dormir entre 22h e 6h, inclusive durante visitas comuns.
+
+O atlas agora enquadra o continente inteiro. A costa tem novas enseadas, um mar interior e um estreito mais largo perto de Jadânia. O tamanho do mundo e a posição das localidades permanecem. Há 173 rotas terrestres e 15 marítimas. Ao carregar uma partida antiga salva em terra que agora ficou submersa, o jogo procura um ponto seco próximo para o personagem e o cavalo.
+
 # Valdoura 29.31.0
 
 ## Livro do renome

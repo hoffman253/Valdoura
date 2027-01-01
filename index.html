@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
-<!-- v29.31.0
+<!-- v29.32.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1547,6 +1547,45 @@ body[data-panel] #panel[data-tela="livro22"]{padding:max(9px,calc(var(--st,0px) 
 @media(max-height:460px){#panel .progresso32{padding:9px;gap:9px;grid-template-columns:35px minmax(0,1fr)}#panel .ficha32 .titulo32 strong{font-size:17px}}
 
 #panel .obtida32 .trilho22 i{background:#e7bc73!important}
+#menu #lerGuia33{position:absolute;top:calc(var(--st,0px) + 14px);right:calc(var(--sr,0px) + 17px);display:flex;align-items:center;justify-content:center;gap:9px;min-height:43px;padding:8px 15px;background:#12292ef2;color:#ffedc6;border:1px solid #b89554;border-radius:24px;font:700 16px var(--s);box-shadow:0 3px 8px #0008;z-index:3}
+#menu #lerGuia33 svg,#guia33 svg{width:23px;height:23px;fill:currentColor;color:#dfb96c}
+#menu #guia33{position:absolute;inset:0;display:grid;z-index:12;background:#051113ed;place-items:center;padding:calc(var(--st,0px) + 8px) calc(var(--sr,0px) + 11px) calc(var(--sb,0px) + 8px) calc(var(--sl,0px) + 11px);color:#f5e7c8;font:16px var(--s);grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+#guia33 *{box-sizing:border-box;text-shadow:none;letter-spacing:normal;text-transform:none}
+#guia33 .mold33{width:min(100%,1060px);height:min(100%,690px);display:flex;flex-direction:column;overflow:hidden;border:1px solid #aa8953;border-radius:14px;background:linear-gradient(112deg,#132c2b,#0e2327)}
+#guia33 header{background:#0b2123;display:flex;flex-shrink:0;justify-content:space-between;align-items:center;border-bottom:1px solid #8e764c;padding:10px 16px;gap:12px}
+#guia33 header>div{display:flex;align-items:center;gap:12px}
+#guia33 header svg{width:34px;height:34px}
+#guia33 small{display:block;font:bold 10px var(--s);color:#d7b475;letter-spacing:.14em;white-space:nowrap}
+#guia33 strong{font:700 26px/1.08 var(--t),Georgia,serif}
+#guia33 header label{margin-left:auto;max-width:360px;flex:1;min-width:0}
+#guia33 input{padding:9px 12px;width:100%;height:42px;min-width:0;display:block;color:#fff5dc;background:#07181ae3;border:1px solid #93815a;border-radius:9px;touch-action:manipulation;font:16px var(--s);user-select:text!important;-webkit-user-select:text!important}
+#guia33 input::placeholder{color:#bccfc8;opacity:1}
+#guia33 button{font:600 16px var(--s);border:0;background:none;color:#e6eada}
+#guia33 header button.sair33{width:43px;height:43px;padding:0;border:1px solid #b4904d;font:28px/1 Georgia;border-radius:50%;color:#ffe2a9;flex-shrink:0}
+#guia33 .leitura33{flex:1;display:grid;grid-template-columns:clamp(174px,27%,265px) minmax(0,1fr);min-height:0;grid-template-rows:minmax(0,1fr)}
+#guia33 .rolaGuia33{position:relative;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#ae9058 #0b191a;padding:10px;touch-action:pan-y;min-height:0;-webkit-overflow-scrolling:touch;overflow-anchor:none}
+#guia33 aside{background:#0a1e20b8;border-right:1px solid #a3855255}
+#guia33 aside button{min-height:46px;padding:9px 6px;width:100%;display:flex;align-items:center;justify-content:flex-start;gap:9px;text-align:left;border-radius:6px;border:1px solid transparent;white-space:normal;line-height:1.22}
+#guia33 aside i{color:#b99d6c;font:14px Georgia}
+#guia33 aside button[aria-pressed=true]{background:#254441;border-color:#ae9058;color:#ffe1a3}
+#guia33 .res33{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:2px 5px 10px;color:#ecd29b}
+#guia33 .res33 h2{margin:0;padding:0;font:700 23px/1.16 var(--t),Georgia,serif;color:#ffe4a9}
+#guia33 .res33 span{color:#b9cec8;font:14px var(--s);flex-shrink:0}
+#guia33 main.rolaGuia33{padding:14px 19px 36px}
+#guia33 details{margin-bottom:8px;border:1px solid #b692555c;border-radius:9px;background:#122d2d}
+#guia33 details[open]{border-color:#b4935b;background:#213c38}
+#guia33 summary{display:block;cursor:pointer;position:relative;padding:12px 36px 12px 15px;min-height:50px;list-style:none}
+#guia33 summary::-webkit-details-marker{display:none}
+#guia33 summary b{display:block;color:#fff0d0;font:700 19px/1.23 var(--t),Georgia,serif}
+#guia33 summary span{display:block;margin-top:4px;color:#ecc989;font:600 14px/1.3 var(--s)}
+#guia33 summary:after{content:"+";position:absolute;right:13px;top:12px;font:23px Georgia;color:#cda557}
+#guia33 details[open] summary:after{content:"−"}
+#guia33 p{padding:0 16px 13px;margin:0;color:#edf0e6;font:16px/1.4 var(--s);white-space:normal}
+#guia33 p+p{color:#c9ddd3}
+#guia33 .rolaGuia33 :is(summary,button){touch-action:pan-y}
+#app.giro31 #guia33 .rolaGuia33,#app.giro31 #guia33 .rolaGuia33 *{touch-action:none!important}
+@container (max-height:380px){#guia33 header{padding:5px 10px}#guia33 strong{font-size:22px}#guia33 small{font-size:9px}#guia33 main.rolaGuia33{padding:9px 12px 25px}#guia33 aside button{font-size:15px}}
+@container (max-width:610px){#menu #lerGuia33 span,#guia33 header svg,#guia33 header small{display:none}#menu #lerGuia33{padding:8px}#guia33 header{gap:6px;padding:6px}#guia33 strong{font-size:19px}#guia33 .leitura33{display:flex;flex-direction:column}#guia33 aside.rolaGuia33{display:flex;max-height:57px;overflow-x:auto;overflow-y:hidden;padding:4px;flex-shrink:0;touch-action:pan-x}#guia33 aside button{flex-shrink:0;width:auto}#guia33 main.rolaGuia33{flex:1;padding:11px 10px 35px}#guia33 .res33 h2{font-size:20px}}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1592,7 +1631,7 @@ self.VD29=(()=>{
 // Rastro local. Não guarda personagem, posição exata, mensagem de erro ou identificador do aparelho.
  const trilha="valdoura-estado30"+(treino?"-treino":""),queda=trilha+"-ultimo",antigo=le(trilha);
  function registra(ch,v){try{localStorage.setItem(ch,JSON.stringify(v))}catch{}}
- let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.31.0"};
+ let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.32.0"};
  let manual=false;
  const tipo=performance.getEntriesByType("navigation")[0]?.type||"início";
  if(antigo&&recente(antigo,43200000)&&!["sair","troca"].includes(antigo.motivo)&&
@@ -1688,7 +1727,7 @@ self.VD29=(()=>{
  return {ios,seguro,marca,comeca,falha,sinal,relatorio,mudar30,get parado(){return fim},get estado(){return estado}}
 })();
 </script>
-<script>self.VALDOURA_SITE={"v":"v29.31.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.b67838b6b3.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.32.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.2cb90dd48b.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.b4fe4a72a1.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.56ac3dd8e9.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};await (self.VD29.liberado=self.VD29.comeca());if(!self.VD29.seguro){
    const link=document.createElement("link");
    link.rel="preload";link.as="script";link.href=S.jogo;document.head.appendChild(link)
