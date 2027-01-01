@@ -1,3 +1,13 @@
+# Valdoura 29.39.0 · A casa e a rua
+
+- A família tem camas de madeira antes mesmo de anoitecer. O lugar de quem está fora fica reservado. Quem ouve barulho se senta na beira da cama, levanta e pode investigar o ruído.
+- Na rua, outros guardas próximos podem ver a fuga ou atender ao chamado da ronda. Quando a busca acaba, voltam ao posto.
+- Cercas, casinhas de madeira, barris e caixas dos quintais têm limites próprios. Os acessos livres continuam abertos.
+- Na taverna, um guerreiro próximo da sua guarda pessoal pode acompanhar você e esperar do lado de fora a seu pedido. O nome, o rosto e os equipamentos continuam os mesmos.
+- A entrega de farinha liga a feira, a padaria e a casa de uma família. O que você presenciou muda as perguntas que pode fazer.
+- O livro recebeu títulos com uma nova fonte e textos com tamanho uniforme no celular.
+- O modo de celular libera dados de interiores mais cedo. Um histórico local ajuda a identificar em qual transição o jogo parou.
+
 # Valdoura 29.38.1 · Conversas e vida nas cidades
 
 - As conversas usam a mesma lista de respostas. Assuntos sobre uma atividade podem dar origem a outra pergunta. O forasteiro da taverna oferece gazuas logo na primeira tela.
