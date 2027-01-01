@@ -1,3 +1,10 @@
+# Valdoura 29.38.0 · Casas dos sete reinos
+
+- A cultura e a renda familiar influenciam as fachadas e os interiores de moradias ocupadas. Os lotes, endereços e andares continuam no mesmo lugar.
+- A vizinhança influencia o padrão das casas. O acabamento da porta, a cobertura, a distribuição dos cômodos e os móveis variam entre famílias.
+- Converse com um adulto conhecido e procure **Como vão as contas da casa?** nas perguntas pessoais. As contas estimam a renda e os gastos conforme os moradores e seus ofícios. Incluem a feira semanal e registram as moedas recebidas de presente.
+- Lojas, casas à venda, a casa do jogador e as três moradias da Rua das Amoras preservam as regras próprias. A campanha usa os mesmos espaços de salvamento da 29.37.0.
+
 # Valdoura 29.37.0 · Visitas, conversas e colheita
 
 - Até três opções abrem a conversa comum. Profissão, encontros recentes e assuntos pendentes influenciam as falas.

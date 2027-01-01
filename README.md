@@ -1,8 +1,14 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.37.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.38.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.37.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.38.0** no menu e use **Continuar** no navegador onde a partida está salva.
+
+## Casas dos sete reinos
+
+Nas cidades, castelos e aldeias, repare nos materiais e na marcenaria das portas. A cultura local e a renda habitual de cada família influenciam o tamanho dos cômodos, a planta e os móveis. Casas vizinhas podem ter rendas diferentes.
+
+Converse com um adulto que já conheça você e more em uma casa de família. Selecione **Queria falar de outra coisa → Posso fazer uma pergunta pessoal? → Como vão as contas da casa?**. A família conta quanto recebe por dia e na feira semanal, quanto gasta e se tem dinheiro guardado ou contas em atraso. Um presente de cinco moedas entra nas contas da família quando o morador aceita. A Rua das Amoras preserva os três livros de contas próprios.
 
 ## Visitas, conversas e colheita
 
