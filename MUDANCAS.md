@@ -1,3 +1,11 @@
+# Valdoura 29.32.1
+
+## Furtividade nas casas
+
+As divisórias e as portas fechadas bloqueiam a visão dos moradores. Uma porta em movimento bloqueia a parte que a madeira ocupa. Ninguém identifica o jogador do outro lado do piso. Para vasculhar um móvel, fique do mesmo lado da parede.
+
+Nas casas de família, o barulho perde força atrás de uma barreira. Um adulto que acordar com o som pode olhar em direção ao ruído. Para reconhecer o invasor, precisa vê-lo. A Enciclopédia tem dois novos guias sobre furto e gazuas, totalizando 57.
+
 # Valdoura 29.32.0
 
 ## Casas, mares e Enciclopédia de Valdoura
