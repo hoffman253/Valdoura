@@ -1,3 +1,23 @@
+# Valdoura 29.29.0
+
+## Campanha e estabilidade
+
+O atalho de treino saiu do menu. Os combates da campanha continuam disponíveis. O minimapa, a faixa do assalto, o botão do aríete e as ordens acompanham a rotação do jogo. O toque marca um ponto. A tropa só recebe a ordem de movimento ao confirmar em **Mover aqui**.
+
+Em iPhone e iPad, os adornos distantes são carregados por quadra. As vias fora da região e as camadas grandes do atlas são liberadas quando deixam de ser usadas. A preferência gráfica permanece. O jogo registra a última cena e os sinais de interrupção no navegador. A caminhada recebe pontos de salvamento adicionais. A partida continua usando a mesma chave local. O combate em andamento continua sem salvamento intermediário.
+
+## Posses → Crônicas de Valdoura
+
+- **Cerco** usa a guerra e as máquinas do seu reino. Feche a estrada, acompanhe os víveres e o desgaste do portão, distribua as alas e escolha entre rendição e assalto. O acordo exige ao menos três dias de cerco e no máximo 25% de víveres na cidade.
+- **Governo** mostra a planta existente, os impostos, os governadores e a recuperação dos danos. A partir do nível 5, o feudo pode receber a corte.
+- **Mercado** liga as marcas e a qualidade aos preços das oficinas. Funcionários experientes podem pedir participação e abrir um negócio concorrente. Os bloqueios atrasam as entregas.
+- **Lealdades** reúne feridos, disputas de terras e rivalidades. O general pode desertar quando a tropa perde o moral.
+- **Porto** usa as 15 passagens marítimas. Compre uma nau, escolha as velas, recrute marinheiros e transporte sua tropa. O combate por turnos permite aproximar, disparar, abordar e romper contato.
+- **Imersão** traz câmera panorâmica opcional, estandarte com a guarda a pé, pegadas, abrigo na chuva e ajustes nos gestos dos moradores.
+- **Crônicas e Atlas histórico** preservam até 220 relatos e 28 divisões territoriais. As notas antigas entram no livro. O mapa começa na primeira divisão conhecida, sem inventar territórios anteriores.
+
+---
+
 # Valdoura 29.28.1
 
 ## Abertura no iPhone

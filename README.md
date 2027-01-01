@@ -1,10 +1,14 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.28.1. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.29.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.28.1** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.29.0** no menu e use **Continuar** no navegador onde a partida está salva.
 
 Se o Safari fechar, abra o [modo seguro](https://hoffman253.github.io/Valdoura/?seguro=1) no mesmo navegador. Ele usa gráficos leves durante essa sessão e mantém a preferência anterior. Se aparecer **Recuperar o jogo**, guarde o código em Notas antes de tocar em **Abrir em modo seguro**. Não limpe os dados do site, pois isso pode apagar a partida.
+
+Em **Posses → Crônicas de Valdoura**, consulte batalhas, família, ofícios e o atlas histórico. Nesse livro ficam também Cerco, Governo, Mercado, Lealdades, Porto e Imersão. Experimente uma viagem a partir de Ilha das Palmas até Enseada. É preciso chegar ao porto a pé.
+
+Se o jogo voltar sozinho ao menu, consulte **Configurações → Estabilidade · última interrupção**. O registro fica neste navegador, sem envio ao servidor. Ele ajuda a identificar a cena anterior e interrupções do 3D. Só o sistema do aparelho pode confirmar se encerrou a página por falta de memória.
 
 Em **Posses → Cidade e propriedades**, consulte as novidades da praça e da construção. Em **Guilda**, use Gerir caravanas ou Gerir oficinas. A política fica em **Reinos** e o acampamento em **Tropa**. Consulte MUDANCAS.md para ver preços e condições.
 
@@ -12,7 +16,7 @@ Dentro da casa própria, escolha **Casa e construções → Construir** para esc
 
 No iPhone, abra o endereço no Safari, toque em Compartilhar e em Adicionar à Tela de Início. Abra pelo ícone com internet e espere o aviso de que já pode jogar sem conexão.
 
-Em **Novo jogo**, escreva o **Nome do personagem** ou toque em **Sortear**. Para experimentar o combate com uma partida temporária, toque em **Treinar batalha** no menu principal.
+Em **Novo jogo**, escreva o **Nome do personagem** ou toque em **Sortear**.
 
 Na criação do personagem e na barbearia, toque em uma miniatura para ver o corte de cabelo ou a barba. Arraste o personagem para conferir o perfil e a nuca.
 
@@ -36,7 +40,7 @@ Na feira, consulte o abastecimento e os preços locais. Veja seu saldo em Você 
 
 Para furtar de um móvel, agache-se e chegue perto. Selecione o que quer levar ou use Pegar tudo. Veja os objetos na mochila e procure o receptador na taverna à noite. Ele paga menos pelos objetos furtados na região. Gazuas são vendidas separadamente.
 
-Para participar de uma batalha, procure o capitão do exército durante o dia e escolha **Lutar com vocês**. Toque em **Ordens** durante a luta para pausar e organizar as tropas. Em **Configurações → Jogo**, o limite de soldados em campo soma os dois lados. As reservas entram em ondas.
+Para participar de uma batalha, procure o capitão do exército durante o dia e escolha **Lutar com vocês**. Toque em **Ordens** durante a luta para pausar e organizar as tropas. Toque dentro do mapa e confirme em **Mover aqui** para enviar uma ala ao destino. Use **Atacar** para voltar ao avanço. Em **Configurações → Jogo**, o limite de soldados em campo soma os dois lados. As reservas entram em ondas.
 
 Se uma interrupção recarregar o jogo durante o cerco, retome a campanha no ponto anterior à luta e fale novamente com o capitão. A batalha em andamento não é salva.
 
