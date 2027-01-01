@@ -1,3 +1,14 @@
+# Valdoura 29.33.0 · As três abadias
+
+- Em **Mapa → Estradas** há três abadias, cinco carvoarias, quatro moinhos, quatro pedreiras, quatro madeireiras e cinco hospedarias. O relevo, a costa e as rotas existentes foram preservados.
+- **Explorar** abre os setores do destino. **Caderno** reúne as tarefas, os lotes para entrega e a rota das abadias. Os turnos alteram o tempo, o ouro e a oferta da feira. Receba os três selos em qualquer ordem.
+- A Enciclopédia ganhou guias das estradas e atalhos por **?** nas telas com ajuda. Em **Como ser rei → Distinções**, veja quantos dias faltam e toque numa área para saber como avançar.
+- De 320 a 700 de renome, os ganhos de guerra e torneios passam a ter um desconto gradual de até 22%. Nenhum ponto existente é removido. Os requisitos do trono permanecem.
+- A caminho da cama, moradores usam uma passagem livre no mesmo piso quando disponível. Ruídos podem levar alguém a procurar a origem. O flagrante continua dependendo de visão.
+- Oficinas refletem turno e estoque. Pedestres podem parar em coberturas na chuva e se reunir em dias de festa. Há objetos individuais na mesa de família.
+- A nau desembarca no cais do destino. O diário registra o efeito das entregas e dos bloqueios. Danos de cerco nos feudos caem com reparos diários, além da restauração paga.
+- Ajustes no apoio dos pés em esquivas urbanas, na transição entre armas e na liberação de recursos do atlas, da cidade e das visitas em celulares.
+
 # Valdoura 29.32.2
 
 ## De volta ao mapa anterior

@@ -1,8 +1,12 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.32.2. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.33.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.32.2** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.33.0** no menu e use **Continuar** no navegador onde a partida está salva.
+
+Entre na campanha, toque no minimapa e escolha **Estradas**. Há 25 locais novos. Selecione um deles, toque em **Ir até lá** e use **Visitar** ao chegar. Em distâncias curtas, siga a placa a pé. Durante a visita, mova-se com o controle e arraste para olhar. **Explorar** leva a outros espaços. O botão redondo oculta os controles para fotos. **Sair** devolve você à estrada.
+
+Para obter os três selos, faça um turno em **São Telmo** perto de Valdoura, **Santa Íria** perto de Cerro Verde e **São Brás** perto de Tarvan. Acesse o scriptorium, a enfermaria ou a torre de vigia por **Explorar**. Confira o trabalho no **Caderno** entre 6h e 20h. O turno pode ser direto ou com uma decisão que vale até seis moedas extras. As três abadias juntas pagam mais 90 e passam a oferecer comida gratuita. Os selos de peregrino são separados das distinções para fundar reino.
 
 O botão **Enciclopédia** na tela inicial e na pausa abre os guias e o índice de localidades. Digite uma palavra como “baú”, “furto” ou “renome”. Na casa térrea, a cozinha fica à esquerda e o quarto dá para o corredor. No sobrado, o quarto fica no andar de cima.
 
