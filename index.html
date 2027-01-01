@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
-<!-- v29.30.0
+<!-- v29.31.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1514,6 +1514,39 @@ body[data-panel] #panel[data-tela="livro22"]{padding:max(9px,calc(var(--st,0px) 
  #app.giro31 #panel .liv22 article.carta22{padding:10px}
  #app.giro31 #panel .liv22 nav button{min-height:40px}
 }
+#panel :is(.folha32,.ficha32){min-width:0;color:#f5ebd0}
+#panel .progresso32{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;border:1px solid #c4a46980;border-radius:8px;padding:12px;background:linear-gradient(115deg,#57472d80,#253c3855)}
+#panel .selo32 svg{width:100%;height:auto}
+#panel .titulo32,#panel .teto32{display:flex;justify-content:space-between;align-items:center;gap:7px;flex-wrap:wrap}
+#panel .titulo32 strong,#panel .teto32 h3{font:700 19px/1.1 Georgia,serif;letter-spacing:.1px;color:#ffe3a6;margin:0}
+#panel .titulo32 b,#panel .teto32 b{font-size:15px;color:#ffe8b6;font-variant-numeric:tabular-nums}
+#panel .progresso32 span,#panel .folha32 p{font-size:14px;line-height:1.35;color:#ccdbd4}
+#panel .folha32 p{margin:6px 0 10px}
+#panel .progresso32 .trilho22,#panel .ordem32 .trilho22{margin:7px 0;height:5px;overflow:hidden;border-radius:4px;background:#061716a6}
+#panel .progresso32 .trilho22 i,#panel .ordem32 .trilho22 i{display:block;height:100%;border-radius:4px}
+#panel .abrir32{display:flex;width:100%;align-items:center;gap:9px;padding:9px 11px;margin:7px 0;min-height:45px;border-radius:7px;border:1px solid #76baa295;background:#204a44;color:#fff1cb;flex-wrap:wrap;font-size:14px}
+#panel .abrir32 span{color:#cde1d9}
+#panel .abrir32 b{margin-left:auto;color:#ffd991}
+#panel .ordens32,#panel .escada32{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(233px,100%),1fr))}
+#panel .ordem32,#panel .escada32>div{padding:11px 13px;border:1px solid #c2d7c838;background:#b9e3cc0f;border-radius:8px;min-width:0}
+#panel .ordem32 .teto32{justify-content:flex-start}
+#panel .teto32 svg{width:22px;height:22px;color:#ffd589;flex-shrink:0}
+#panel .teto32 b{margin-left:auto}
+#panel .ordem32 small,#panel .escada32 span,#panel .anotacao32 small{font-size:13px;color:#d7cdae}
+#panel .ordem32.obtida32,#panel .escada32 .atual32{border-color:#d8af65;background:linear-gradient(120deg,#8866295c,#84622315)}
+#panel .obtida32 small,#panel .anotacao32 b,#panel .vence32 span{color:#96e3bf}
+#panel .escada32>div,#panel .anotacao32{display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:8px}
+#panel .escada32 p,#panel .anotacao32 p{margin:3px 0 0;font-size:13px}
+#panel .escada32 b{color:#fbd894}
+#panel .anotacao32{grid-template-columns:63px minmax(0,1fr) auto;border-bottom:1px solid #abc5b63d;padding:10px 6px}
+#panel .anotacao32 b.perda32{color:#ff9d87}
+#panel .ficha32{margin:10px 0 18px}
+#panel .folha32 .friso22{margin:0 0 8px}
+#panel .folha32 .ordem32{display:flex;flex-direction:column}
+#panel .folha32 .ordem32 small{margin-top:auto}
+@media(max-height:460px){#panel .progresso32{padding:9px;gap:9px;grid-template-columns:35px minmax(0,1fr)}#panel .ficha32 .titulo32 strong{font-size:17px}}
+
+#panel .obtida32 .trilho22 i{background:#e7bc73!important}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1559,7 +1592,7 @@ self.VD29=(()=>{
 // Rastro local. Não guarda personagem, posição exata, mensagem de erro ou identificador do aparelho.
  const trilha="valdoura-estado30"+(treino?"-treino":""),queda=trilha+"-ultimo",antigo=le(trilha);
  function registra(ch,v){try{localStorage.setItem(ch,JSON.stringify(v))}catch{}}
- let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.30.0"};
+ let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.31.0"};
  let manual=false;
  const tipo=performance.getEntriesByType("navigation")[0]?.type||"início";
  if(antigo&&recente(antigo,43200000)&&!["sair","troca"].includes(antigo.motivo)&&
@@ -1655,7 +1688,7 @@ self.VD29=(()=>{
  return {ios,seguro,marca,comeca,falha,sinal,relatorio,mudar30,get parado(){return fim},get estado(){return estado}}
 })();
 </script>
-<script>self.VALDOURA_SITE={"v":"v29.30.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.cba364f4fa.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.31.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.b67838b6b3.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};await (self.VD29.liberado=self.VD29.comeca());if(!self.VD29.seguro){
    const link=document.createElement("link");
    link.rel="preload";link.as="script";link.href=S.jogo;document.head.appendChild(link)

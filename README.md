@@ -1,10 +1,10 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.30.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.31.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.30.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.31.0** no menu e use **Continuar** no navegador onde a partida está salva.
 
-Em **Posses**, arraste a lista de **Negócios** para cima para ver o restante. Para fundar um reino, é preciso chegar a 200 de renome. A tela da coroa mostra os demais requisitos. Reinos já fundados continuam na campanha.
+Em **Posses**, arraste a lista de **Negócios** para cima para ver o restante. Em **Você → Renome → Ver feitos e títulos**, acompanhe as cinco distinções, os dez títulos e o histórico de ganhos e perdas. O renome máximo é 2.000. Para fundar um reino, alcance 1.000 e conquiste três distinções. A tela da coroa mostra os demais requisitos. Quem já reina mantém a coroa.
 
 Se o Safari fechar, abra o [modo seguro](https://hoffman253.github.io/Valdoura/?seguro=1) no mesmo navegador. Ele usa gráficos leves durante essa sessão e mantém a preferência anterior. Se aparecer **Recuperar o jogo**, guarde o código em Notas antes de tocar em **Abrir em modo seguro**. Não limpe os dados do site, pois isso pode apagar a partida.
 

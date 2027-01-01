@@ -1,3 +1,33 @@
+# Valdoura 29.31.0
+
+## Livro do renome
+
+Em **Você → Renome**, toque em **Ver feitos e títulos**. A ficha acompanha dez títulos, de Andarilho até Lenda dos Sete Reinos, aos 2.000 pontos. O histórico mostra os dez últimos ganhos e perdas, incluindo frações.
+
+A cada dia, em cada área, o primeiro feito rende 100% da recompensa ajustada, o segundo 50% e o terceiro 20%. Os demais só voltam a render no dia seguinte. A recompensa diminui à medida que o nome se torna conhecido. Pequenos favores e descobertas deixam de render ao chegar a 160. Perdas de renome têm peso dobrado a partir de 160, triplicado a partir de 500 e quadruplicado a partir de 1.000.
+
+## Da estrada ao trono
+
+O juramento de vassalagem exige 60, a justa da Coroa exige 160, o pedido de uma aldeia exige 320 e o de uma cidade, 700. Para fundar vilas próprias nos terrenos, os marcos são 160, 500 e 1.000.
+
+A coroa pede 1.000 de renome, três das cinco distinções, um feudo, duas casas com 55 de apoio cada, 480 de ouro e nenhuma revolta em curso.
+
+| Distinção | Dias com feitos | Como avançar |
+| --- | ---: | --- |
+| Serviço | 10 | Concluir tarefas ou missões com renome |
+| Comércio | 8 | Abastecer guarnições ou concluir fretes lucrativos |
+| Diplomacia | 6 | Mediar disputas, desmascarar tramas com prova ou aprovar decretos |
+| Guerra | 8 | Vencer batalhas, eliminar bandos, derrotar corsários ou tomar fortalezas |
+| Torneios | 5 | Vencer provas do circuito ou torneios da guarnição |
+
+O primeiro feito de cada área no dia avança sua distinção. Os dias podem ser espaçados. Cada distinção nova dá até 30 de renome extra, uma única vez. É possível chegar à coroa com Serviço, Comércio e Diplomacia.
+
+## Partidas antigas
+
+O renome, as frações, os bens e os reinos já fundados permanecem. Troféus antigos com data contam por dia distinto. As outras distinções começam a registrar os feitos nesta versão. A nova regra vale para futuras fundações. Saldos anteriores acima do teto permanecem, sem novos ganhos enquanto estiverem no teto ou acima dele.
+
+---
+
 # Valdoura 29.30.0
 
 ## O caminho até a coroa
