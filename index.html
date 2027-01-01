@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
-<!-- v29.32.1
+<!-- v29.32.2
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1586,6 +1586,41 @@ body[data-panel] #panel[data-tela="livro22"]{padding:max(9px,calc(var(--st,0px) 
 #app.giro31 #guia33 .rolaGuia33,#app.giro31 #guia33 .rolaGuia33 *{touch-action:none!important}
 @container (max-height:380px){#guia33 header{padding:5px 10px}#guia33 strong{font-size:22px}#guia33 small{font-size:9px}#guia33 main.rolaGuia33{padding:9px 12px 25px}#guia33 aside button{font-size:15px}}
 @container (max-width:610px){#menu #lerGuia33 span,#guia33 header svg,#guia33 header small{display:none}#menu #lerGuia33{padding:8px}#guia33 header{gap:6px;padding:6px}#guia33 strong{font-size:19px}#guia33 .leitura33{display:flex;flex-direction:column}#guia33 aside.rolaGuia33{display:flex;max-height:57px;overflow-x:auto;overflow-y:hidden;padding:4px;flex-shrink:0;touch-action:pan-x}#guia33 aside button{flex-shrink:0;width:auto}#guia33 main.rolaGuia33{flex:1;padding:11px 10px 35px}#guia33 .res33 h2{font-size:20px}}
+
+#guia33 header label{position:relative;max-width:310px}
+#guia33 input{padding-right:41px}
+#guia33 input::-webkit-search-cancel-button{display:none}
+#guia33 header button.limpa35{position:absolute;right:0;top:0;height:42px;width:41px;font:24px Georgia;color:#eed7a4}
+#guia33 .limpa35[hidden]{display:none!important}
+#guia33 header button.coroa35{display:flex;gap:8px;align-items:center;justify-content:center;min-height:43px;flex-shrink:0;padding:6px 13px;border:1px solid #c4a05d;border-radius:9px;background:#3a3426;color:#ffe1a0;font-size:16px}
+#guia33 header button.coroa35[aria-pressed=true]{background:#efcf8f;color:#2b251a}
+#guia33 header button.coroa35 svg{color:inherit;width:23px;height:23px}
+#guia33 .metas35{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 13px 8px}
+#guia33 .metas35 button{display:flex;align-items:flex-start;flex-direction:column;gap:2px;border-radius:7px;padding:6px 9px;background:#102827;border:1px solid #c79b526b;min-height:53px;text-align:left;white-space:normal;touch-action:pan-y}
+#guia33 .metas35 button span{font:600 14px/1.2 var(--s);color:#e0e9dc}
+#guia33 .metas35 button b{font:700 17px/1.12 var(--s);color:#f9d392}
+#guia33 .metas35 button.cumpre35{background:#204e3f;border-color:#75b393}
+#guia33 .metas35 button.cumpre35 b{color:#b8f5cf}
+#guia33 .reinado35 h3,#guia33 .reinado35 h4{margin:0;padding:0 15px 9px;font:700 19px/1.21 var(--t),Georgia,serif;color:#ffe3ad;text-align:left}
+#guia33 .reinado35 section{margin:0 0 5px;padding:12px 0 5px;border-top:1px solid #b6995957}
+#guia33 .reinado35 p{color:#eff1e4}
+#guia33 p.dica35{font-size:14px;color:#c3d9c9}
+#guia33 .reinado35 ul{margin:0 16px 0 29px;padding:0;text-align:left;font:16px/1.4 var(--s);list-style:disc}
+#guia33 .reinado35 li{padding:3px 1px 6px;color:#eef3de}
+#guia33 .reinado35 li b{color:#f3dbaa}
+#guia33 button.volta35{min-height:40px;color:#ffe1a5;text-align:left;touch-action:pan-y;padding:5px 13px;background:#0a2426a6;border-radius:7px}
+#guia33 .reinado35 button.volta35{margin:0 15px 8px}
+#guia33 .res33{margin:0 1px 7px}
+#guia33 main.rolaGuia33{padding:7px 12px 28px}
+#guia33 details:not([open]) summary span{display:none}
+#guia33 summary{padding:10px 34px 9px 12px;min-height:46px}
+#guia33 summary:after{top:6px}
+#guia33 .res33 h2{font-size:21px}
+#guia33 .textos33 details[open] summary{padding-bottom:9px}
+#guia33 .textos33 details[open] summary span{margin-top:2px}
+#guia33 .metas35 button:active,#guia33 button.volta35:active,#guia33 summary:active{background:#40523e}
+@container (max-width:810px){#guia33 header{gap:7px;padding:5px 10px}#guia33 header>div{gap:4px}#guia33 header>div svg{display:none}#guia33 header strong{font-size:21px}#guia33 .metas35{margin-inline:8px;gap:5px}#guia33 .metas35 button{padding:6px}#guia33 header button.coroa35{padding:6px 9px;gap:5px}}
+@container (max-width:660px){#guia33 header>div{display:none}#guia33 .res33 h2{font-size:19px}#guia33 .metas35{grid-template-columns:repeat(2,minmax(0,1fr))}#guia33 header button.coroa35{padding:5px;font-size:14px}#guia33 header button.coroa35 svg{display:none}}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1631,7 +1666,7 @@ self.VD29=(()=>{
 // Rastro local. Não guarda personagem, posição exata, mensagem de erro ou identificador do aparelho.
  const trilha="valdoura-estado30"+(treino?"-treino":""),queda=trilha+"-ultimo",antigo=le(trilha);
  function registra(ch,v){try{localStorage.setItem(ch,JSON.stringify(v))}catch{}}
- let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.32.0"};
+ let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.32.2"};
  let manual=false;
  const tipo=performance.getEntriesByType("navigation")[0]?.type||"início";
  if(antigo&&recente(antigo,43200000)&&!["sair","troca"].includes(antigo.motivo)&&
@@ -1727,7 +1762,7 @@ self.VD29=(()=>{
  return {ios,seguro,marca,comeca,falha,sinal,relatorio,mudar30,get parado(){return fim},get estado(){return estado}}
 })();
 </script>
-<script>self.VALDOURA_SITE={"v":"v29.32.1","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.3a07e56a60.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.b4fe4a72a1.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.56ac3dd8e9.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.32.2","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.724672d475.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};await (self.VD29.liberado=self.VD29.comeca());if(!self.VD29.seguro){
    const link=document.createElement("link");
    link.rel="preload";link.as="script";link.href=S.jogo;document.head.appendChild(link)

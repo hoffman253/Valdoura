@@ -1,3 +1,17 @@
+# Valdoura 29.32.2
+
+## De volta ao mapa anterior
+
+O litoral, o relevo, o enquadramento do atlas e as rotas voltaram à configuração da 29.31.0. Os avanços nas casas e nas ruas, o sono, a furtividade, as regras de renome e os 57 guias da Enciclopédia continuam. A entrada sobre portos acompanha a geografia restaurada. Use Continuar no navegador em que a campanha está salva.
+
+## Enciclopédia e coroa
+
+O atalho Como ser rei fica ao lado da busca. Na pausa, seis metas mostram o progresso real do personagem. Toque em cada uma para saber como avançar. O livro guarda a página e a posição enquanto a sessão continua. As regras de coroação permanecem as mesmas.
+
+## Botas nas ruas
+
+A altura do jogador a pé considera o calçamento, os largos, os pátios e o movimento da sola. A posição gravada, a montaria e a câmera permanecem independentes desse ajuste.
+
 # Valdoura 29.32.1
 
 ## Furtividade nas casas
