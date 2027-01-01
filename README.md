@@ -1,8 +1,20 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.38.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.38.1. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.38.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.38.1** no menu e use **Continuar** no navegador onde a partida está salva.
+
+## Taverna e guilda
+
+- À noite, procure o forasteiro de capuz na taverna. Se ele estiver lá, escolha **Perdi a chave. Tem uma gazua?**. Uma custa 12 moedas e quatro custam 40.
+- Para fazer o caldo, entre na cozinha e se aproxime da panela. Para conferir as provisões, passe da cozinha para a adega. O taberneiro indica o caminho. Toque uma vez para começar o serviço. Se parar antes do fim, não há pagamento.
+- Converse com quem está trabalhando. Algumas perguntas dependem do que a pessoa está fazendo naquele instante. Para tratar de negócios na guilda, procure o mestre.
+
+## Companhia e castelo
+
+- No quartel, peça ao sargento uma apresentação. Acerte o soldo com o próprio soldado. Até três podem fazer parte da guarda pessoal. Também é possível convidar um dos seus soldados em conversa.
+- Nas cidades amigas, a guarda pessoal acompanha você. O restante da companhia aguarda do lado de fora. Abra **Tropa** para marcar o acampamento. Aproxime-se a pé do estandarte para entrar no pavilhão.
+- No grande salão, fale com o mordomo antes das 16h para reservar a ceia. O jantar começa às 17h e termina às 19h30. A entrada fica junto à mesa do mordomo. O dormitório e as outras alas também têm portas próprias.
 
 ## Casas dos sete reinos
 
@@ -20,7 +32,7 @@ Converse com um adulto que já conheça você e more em uma casa de família. Se
 
 **Rua das Amoras.** Saia pelo portão sul da capital de Valdoura, vire à esquerda e siga pelo desvio calçado. Desmonte para pedir licença. Visite a casa de Leonor, o sobrado de Gaspar e o solar de Dona Alda. A câmera muda para primeira pessoa ao entrar e retoma a vista anterior na saída. Para ver a renda e os gastos da família, fale com um morador durante o dia e abra o livro de contas. Para trabalhar ou arrendar um lote, procure a guilda da capital.
 
-Entre na campanha, toque no minimapa e escolha **Estradas**. São 49 lugares. Deslize a lista ou pule para uma categoria com **Ir para…**. Selecione um destino e toque em **Ir até lá**. Para uma distância curta, siga a indicação a pé.
+Entre na campanha, toque no minimapa e escolha **Estradas**. As capitais aparecem desde o início. A lista de estradas cresce à medida que você explora e recebe indicações. Deslize a lista ou pule para uma categoria com **Ir para…**. Selecione um destino e toque em **Ir até lá**. Para uma distância curta, siga a indicação a pé.
 
 **Nas três abadias**, procure o estandarte perto da estrada. Siga o caminho de terra por cerca de 200 metros, desmonte e cruze o portão. O tapete leva ao altar. Na nave, vire à direita na passagem entre os bancos para chegar ao jardim. No claustro, a ala do fundo dá acesso ao trabalho. À direita da fonte ficam o refeitório e o dormitório. Toque em **Caderno** no pátio para marcar uma direção e caminhe até o local. O botão de ação muda conforme o setor.
 
@@ -73,7 +85,7 @@ Depois de caçar, desmonte, aproxime-se e toque em Limpar. Escolha o que levar. 
 
 Na feira, consulte o abastecimento e os preços locais. Veja seu saldo em Você → Posses → Contas. Na forja, a qualidade da peça influencia o preço que o ferreiro oferece.
 
-Para furtar de um móvel, agache-se e chegue perto. Selecione o que quer levar ou use Pegar tudo. Veja os objetos na mochila e procure o receptador na taverna à noite. Ele paga menos pelos objetos furtados na região. Gazuas são vendidas separadamente.
+Para furtar de um móvel, agache-se e chegue perto. Selecione o que quer levar ou use Pegar tudo. Veja os objetos na mochila e procure o receptador na taverna à noite. Ele paga menos pelos objetos furtados na região. A compra de gazuas tem uma opção própria na conversa.
 
 Para participar de uma batalha, procure o capitão do exército durante o dia e escolha **Lutar com vocês**. Toque em **Ordens** durante a luta para pausar e organizar as tropas. Toque dentro do mapa e confirme em **Mover aqui** para enviar uma ala ao destino. Use **Atacar** para voltar ao avanço. Em **Configurações → Jogo**, o limite de soldados em campo soma os dois lados. As reservas entram em ondas.
 

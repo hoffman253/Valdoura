@@ -1,3 +1,12 @@
+# Valdoura 29.38.1 · Conversas e vida nas cidades
+
+- As conversas usam a mesma lista de respostas. Assuntos sobre uma atividade podem dar origem a outra pergunta. O forasteiro da taverna oferece gazuas logo na primeira tela.
+- O mapa mostra as capitais e os pontos de estrada conhecidos. A lista de destinos e o toque nos ícones seguem as mesmas descobertas.
+- O livro mantém o nome do lugar atual e tem cinco seções com histórico de navegação. Acesso a aposentos, contratação de guarda, convites e vários serviços passam pelos responsáveis e pelas entradas dos locais.
+- A guilda ganhou fachada, salão e balcão novos. A taverna tem cozinha e adega contíguas ao salão. A escada ganhou novos degraus, apoios e corrimão. Quinze tarefas curtas usam gestos e ferramentas animados.
+- Os moradores continuam andando quando você olha para eles, fazem visitas e executam tarefas domésticas dentro dos imóveis. As portas acompanham a passagem dos moradores.
+- Em localidades amigas, os soldados fora da guarda pessoal aguardam em acampamento. O grupo volta a marchar quando você se afasta.
+
 # Valdoura 29.38.0 · Casas dos sete reinos
 
 - A cultura e a renda familiar influenciam as fachadas e os interiores de moradias ocupadas. Os lotes, endereços e andares continuam no mesmo lugar.
