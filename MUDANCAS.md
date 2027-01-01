@@ -1,3 +1,10 @@
+# Valdoura 29.36.0 · Rua das Amoras
+
+- Três famílias vivem ao sul da muralha de Valdoura. Abra as portas a pé e visite a casa de Leonor, o sobrado de Gaspar e o solar de Dona Alda.
+- A câmera acompanha o olhar ao entrar e devolve a perspectiva anterior ao sair. As portas têm passagem livre, inclusive a soleira de Leonor.
+- Em casa, converse e consulte as contas. O trabalho e o arrendamento ficam na guilda da capital. Vendas, despesas e o aluguel do sobrado afetam os saldos das famílias.
+- A rua só exibe móveis de perto. Durante a visita, os interiores das casas vizinhas ficam ocultos. A campanha mantém seus espaços de salvamento.
+
 # Valdoura 29.35.0 · Vida nas estradas
 
 - Os 49 destinos de Estradas fazem parte do terreno. As três abadias e os 22 ofícios antigos recebem 24 novos lugares. São quatro de cada tipo entre acampamentos de caça, minas, fazendas, pontes com pedágio, cemitérios com cripta e acampamentos militares.

@@ -1,8 +1,10 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.35.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.36.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.35.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.36.0** no menu e use **Continuar** no navegador onde a partida está salva.
+
+**Rua das Amoras.** Saia pelo portão sul da capital de Valdoura, vire à esquerda e siga pelo desvio calçado. Desmonte para abrir as portas. Visite a casa de Leonor, o sobrado de Gaspar e o solar de Dona Alda. A câmera muda para primeira pessoa ao entrar e retoma a vista anterior na saída. Para ver a renda e os gastos da família, fale com um morador durante o dia e abra o livro de contas. Para trabalhar ou arrendar um lote, procure a guilda da capital.
 
 Entre na campanha, toque no minimapa e escolha **Estradas**. São 49 lugares. Deslize a lista ou pule para uma categoria com **Ir para…**. Selecione um destino e toque em **Ir até lá**. Para uma distância curta, siga a indicação a pé.
 
