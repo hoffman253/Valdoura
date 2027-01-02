@@ -1,3 +1,7 @@
+# Valdoura 29.45.4 · Nuvens sobre o mapa
+
+- As nuvens voltaram a cobrir as áreas desconhecidas. O desenho acompanha o terreno quando você aproxima ou afasta o mapa. A exploração da sua partida continua valendo.
+
 # Valdoura 29.45.3 · A carta dos sete reinos
 
 - Ao afastar o mapa, você continua vendo o curso dos rios, as ilhas e as costas. As regiões por explorar têm cores mais suaves. Uma fortaleza com a bandeira do reino indica cada capital desconhecida até você descobrir sua planta.
