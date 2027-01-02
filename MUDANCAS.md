@@ -1,3 +1,12 @@
+# Valdoura 29.40.0 · A praça e a espada
+
+- O Índice fica na barra do personagem. Busque por assunto, marque as páginas mais usadas com a estrela e volte à busca sem perder o que digitou.
+- Na rua, moradores conversam, procuram abrigo, visitam vizinhos e dão passagem nas portas. Casais podem sair juntos e as crianças voltam da praça para casa.
+- Na cozinha, moradores podem ir até a mesa, parar para comer ou cuidar da limpeza. As patrulhas saem em dupla. Há quem relate o que viu e quem só tenha ouvido falar.
+- No combate, o toque e o arrasto curto passam a usar o mesmo limite. A guarda respeita a direção da tela e o dedo que começou o gesto. Erguer a guarda cancela o próximo golpe que estava na fila.
+- Paredes podem interceptar ataques de perto. Em lutas em campo aberto, inimigos encontram espaço pelos lados e companheiros dão mais atenção ao seu alvo.
+- Corrigidos o gasto de fôlego na esquiva e no chute, o apoio na parede e o limite lateral das escadas. Nas ruas cheias, o afastamento considera os vizinhos próximos. Os interiores usam menos memória temporária no celular.
+
 # Valdoura 29.39.0 · A casa e a rua
 
 - A família tem camas de madeira antes mesmo de anoitecer. O lugar de quem está fora fica reservado. Quem ouve barulho se senta na beira da cama, levanta e pode investigar o ruído.

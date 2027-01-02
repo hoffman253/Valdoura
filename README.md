@@ -1,10 +1,18 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.39.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.40.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.39.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.40.0** no menu e use **Continuar** no navegador onde a partida está salva.
+
+## Personagem e combate
+
+Abra **Índice** na barra do personagem. Digite um assunto, como “corte” ou “construção”. Marque as páginas preferidas com a estrela. As favoritas aparecem no início da busca e ficam guardadas neste navegador. Os serviços presenciais continuam nos locais do mundo.
+
+No combate, toque para atacar ou arraste para escolher a direção do golpe. Segure a guarda e deslize o dedo para tentar aparar pelo lado certo. Se houver vários atacantes, vigie os flancos.
 
 ## Na cidade
+
+- Na feira, repare nas conversas entre vizinhos e nas crianças brincando à tarde. Se começar a chover, procure movimento perto dos toldos. Por volta das 14h15 do dia 5, procure a patrulha perto do quartel de Valdoura.
 
 - Na sexta do dia 5, tente acompanhar Estêvão Afonso na feira de Valdoura por volta de 9h20. Em uma manhã de trabalho, ele leva farinha para Beatriz Sofia. Na padaria, fique de olho no balcão de 9h35 a 9h50. A hora depende do caminho e do turno.
 - Entre na taverna a pé, com um guerreiro da guarda pessoal por perto. Fale com ele para pedir que espere na rua.
