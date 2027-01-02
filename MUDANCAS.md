@@ -1,3 +1,9 @@
+# Valdoura 29.44.1 · Treino em Espigal
+
+- Puxados de madeira agora bloqueiam a passagem até a borda do telhado, inclusive na volta à vila.
+- O sargento observa a prática. Os recrutas em espera deixaram de imitar uma conversa ou beber sem caneca. A animação de combate termina ao passar à plateia.
+- Moradores próximos viram menos o pescoço para seguir quem passa.
+
 # Valdoura 29.44.0 · Mar de Âmbar
 
 - O mapa de celular ganhou rios, enseadas, lagos e 21 pontes. O atlas e as estradas seguem o relevo novo. Os 136 povoados preservam sua identidade. A velocidade da viagem continua igual.
