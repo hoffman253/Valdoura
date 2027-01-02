@@ -1,3 +1,10 @@
+# Valdoura 29.45.0 · Histórias de casa
+
+- A região, o ofício e a família influenciam a planta, o acabamento e os objetos de trabalho na casa. Famílias maiores mantêm espaço extra para camas e passagens. Há também mudanças em lojas, estalagens e salões.
+- Em Espigal, procure Rui e Teresa para entender o problema do trigo, Margarida na feira para descobrir o que houve com a balança e Violante para saber da filha. Volte em outro dia para descobrir como sua escolha afetou a família.
+- Os moradores usam objetos à mesa. O personagem deixou de sortear ações quando fica parado.
+- Novos contornos de rosto e corpo, olhos, sobrancelhas, mãos, movimentos a pé e montados, crina e pelagem. Mais vegetação junto à água e às estradas.
+
 # Valdoura 29.44.1 · Treino em Espigal
 
 - Puxados de madeira agora bloqueiam a passagem até a borda do telhado, inclusive na volta à vila.

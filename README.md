@@ -1,8 +1,8 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.44.1. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.45.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.44.1** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.45.0** no menu e use **Continuar** no navegador onde a partida está salva.
 
 ## Mar de Âmbar
 
