@@ -1,3 +1,11 @@
+# Valdoura 29.42.0 · O peso do selo
+
+- Seis sacos de trigo, duas ordens e uma carroça retida. Procure o rei no salão de Lumiar ou de Carvalhal. Se já governa, fale com o mordomo no seu salão durante o dia.
+- As quatro pontes têm passagem livre, inclusive em viagem rápida. Os reparos são opcionais e remunerados.
+- Na Ponte da Vigia, converse com Lopo e examine a carroça de perto. Ouça quem trabalha em Rede Nova e em Ferrão. Acompanhe a história pelo diário.
+- Três dias depois da sentença, procure a segunda parte da história na aldeia afetada. Os dias contam no jogo.
+- Os fornecedores passam a respeitar a reserva de mercadorias ao preparar remessas.
+
 # Valdoura 29.41.0 · Pelas estradas do reino
 
 - A câmera da viagem rápida acompanha as curvas e dá tempo para olhar em volta. A velocidade continua a mesma. Veja quanto falta pela estrada e a hora prevista de chegada sob o destino.

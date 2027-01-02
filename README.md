@@ -1,8 +1,8 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.41.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.42.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.41.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.42.0** no menu e use **Continuar** no navegador onde a partida está salva.
 
 ## Na estrada
 
@@ -63,7 +63,7 @@ Entre 6h e 20h, ajude no scriptorium de **São Telmo**, na enfermaria de **Santa
 
 - Na **Mina do Olho de Ferro**, siga os trilhos até a bifurcação. À esquerda há ferro, à direita há cobre. Para o bônus, acerte a faixa verde três vezes.
 - Na **Quinta das Espigas**, entre no trigal. No **Rancho dos Corços**, fale com o caçador e procure o varal. No **Campo Santo das Velas**, atravesse os arcos até o altar.
-- Na **Ponte da Vigia**, pague 5 moedas ou ajude no reparo. Na **Vigília das Lanças**, a ronda reduz o risco de emboscada e o cirurgião trata feridas.
+- As pontes são de passagem livre. Para trabalhar, procure os cavaletes na margem. Uma hora de reparo rende 5 moedas. Na **Vigília das Lanças**, a ronda reduz o risco de emboscada e o cirurgião trata feridas.
 - Nas tavernas das cidades, abra **Mesa dos viajantes** e aceite uma encomenda. Escolha entre levar a carga ou trabalhar no posto. A aba **Praça** informa a feira semanal, os casamentos e os cortejos.
 
 **No atlas**, em Filtros, escolha se quer ver os animais. Toque na silhueta de uma espécie para marcar sua clareira. Se vários símbolos disputarem espaço, aproxime o mapa.
