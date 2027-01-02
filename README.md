@@ -1,8 +1,14 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.40.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.41.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.40.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.41.0** no menu e use **Continuar** no navegador onde a partida está salva.
+
+## Na estrada
+
+Na viagem rápida por terra, acompanhe a distância que falta pela estrada, a hora estimada de chegada e a barra de progresso sob o destino. A câmera acompanha as curvas. Arraste para olhar em volta e solte para que ela volte a seguir o caminho.
+
+Na criação de personagem, abra **Corpo → Aparência completa** para experimentar os modelos. Use **Desfazer** para voltar à aparência anterior ou ajuste os traços individualmente.
 
 ## Personagem e combate
 
@@ -28,7 +34,7 @@ No combate, toque para atacar ou arraste para escolher a direção do golpe. Seg
 ## Companhia e castelo
 
 - No quartel, peça ao sargento uma apresentação. Acerte o soldo com o próprio soldado. Até três podem fazer parte da guarda pessoal. Também é possível convidar um dos seus soldados em conversa.
-- Nas cidades amigas, a guarda pessoal acompanha você. O restante da companhia aguarda do lado de fora. Abra **Tropa** para marcar o acampamento. Aproxime-se a pé do estandarte para entrar no pavilhão.
+- Nas cidades amigas, a guarda pessoal entra a pé. Os cavalos e a reserva ficam do lado de fora. Em **Tropa**, marque o acampamento ou escolha **Reunir fora da muralha** para chamar a reserva na saída. Aproxime-se a pé do estandarte para entrar no pavilhão.
 - No grande salão, fale com o mordomo antes das 16h para reservar a ceia. O jantar começa às 17h e termina às 19h30. A entrada fica junto à mesa do mordomo. O dormitório e as outras alas também têm portas próprias.
 
 ## Casas dos sete reinos

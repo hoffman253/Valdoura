@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Valdoura</title>
-<!-- v29.40.0
+<!-- v29.41.0
 Meu feudo medieval
 
 As folhas e cascas das árvores (mato.webp, longe.webp) foram feitas a partir
@@ -1834,6 +1834,8 @@ body[data-panel] #panel[data-aba31=indice47][data-tela=livro22]{--papel:linear-g
 .narrow #panel[data-aba31=indice47][data-tela=livro22]{flex-direction:column}
 .narrow #panel[data-aba31=indice47] .janela{width:100%;height:56px}
 .narrow #panel[data-aba31=indice47] .liv22.guia42{min-height:0}
+#hud #wsub[data-rota48]{width:max-content;max-width:100%;font-variant-numeric:tabular-nums;color:#fff3d5;font-size:13px;line-height:1.5}
+#wsub[data-rota48]::after{content:"";display:block;height:3px;border-radius:3px;box-shadow:0 1px 3px #130e08;background:linear-gradient(to right,#e6bd72 var(--rota48),#26201cd9 var(--rota48))}
 </style></head><body>
 <div id="app">
 <canvas id="c" aria-label="Mapa 3D do feudo"></canvas>
@@ -1879,7 +1881,7 @@ self.VD29=(()=>{
 // Rastro local. Não guarda personagem, posição exata, mensagem de erro ou identificador do aparelho.
  const trilha="valdoura-estado30"+(treino?"-treino":""),queda=trilha+"-ultimo",antigo=le(trilha);
  function registra(ch,v){try{localStorage.setItem(ch,JSON.stringify(v))}catch{}}
- let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.40.0"};
+ let dados={id,t:Date.now(),motivo:"abrindo",setor:"entrada",seguro,versao:"29.41.0"};
  let manual=false;
  const tipo=performance.getEntriesByType("navigation")[0]?.type||"início";
  if(antigo&&recente(antigo,43200000)&&!["sair","troca"].includes(antigo.motivo)&&
@@ -1994,7 +1996,7 @@ function trilha43(o){
  return {ios,seguro,marca,comeca,falha,sinal,relatorio,etapa43,mudar30,get parado(){return fim},get estado(){return estado}}
 })();
 </script>
-<script>self.VALDOURA_SITE={"v":"v29.40.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.c215dd2073.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
+<script>self.VALDOURA_SITE={"v":"v29.41.0","dados":"a/dados.03cd08b214.bin","jogo":"a/jogo.feaca76fbf.js","peso":11680753};self.VALDOURA_FIG={"zona":"a/zona.ac644590a8.webp","gente":"a/gente.a77889a662.webp","reboco":"a/reboco.2d1afa478a.webp","muro":"a/muro.0ae6c735dc.webp","tabua":"a/tabua.f2a1472e0a.webp","telha":"a/telha.8ae57fa903.webp","canudo":"a/canudo.28f9dddff9.webp","palha":"a/palha.5e39c28352.webp","mato":"a/mato.ff81974629.webp","longe":"a/longe.f022cb728a.webp","grama":"a/grama.42ef0371ea.webp","terra":"a/terra.152ee5fe91.webp","pedra":"a/pedra.624812c811.webp","rocha":"a/rocha.6d70f87639.webp","mapa":"a/mapa.373effc2b3.webp","miniaturas":"a/miniaturas.0c51944e5d.webp","plantas":"a/plantas.06ac8d562e.webp","relevo":"a/relevo.cb663e74fa.webp","altosx":"a/altosx.0eee8cb4fa.webp"}</script>
 <script>(async()=>{const S=self.VALDOURA_SITE,L=document.getElementById('load'),diz=t=>{const e=document.getElementById('baixa');if(e&&e.textContent!==t)e.textContent=t};await (self.VD29.liberado=self.VD29.comeca());if(!self.VD29.seguro){
    const link=document.createElement("link");
    link.rel="preload";link.as="script";link.href=S.jogo;document.head.appendChild(link)

@@ -1,3 +1,10 @@
+# Valdoura 29.41.0 · Pelas estradas do reino
+
+- A câmera da viagem rápida acompanha as curvas e dá tempo para olhar em volta. A velocidade continua a mesma. Veja quanto falta pela estrada e a hora prevista de chegada sob o destino.
+- Os soldados de infantaria continuam a pé quando você monta. Nas cidades amigas, a guarda pessoal entra a pé e as montarias esperam junto às tendas. Em Tropa, peça que a reserva se reúna com você fora da muralha ou cancele a chamada.
+- Há doze aparências completas na criação de personagem. Você pode ajustar o rosto e o corpo depois de escolher uma delas. Os moradores adultos ganharam mais variedade de traços. Uma correção nos olhos deixa a íris e a pupila visíveis.
+- As árvores ganharam raízes, galhos e copas mais variadas. As pedras têm veios e ficam imóveis ao vento. No campo, procure flores entre o capim, folhas caindo, borboletas de dia e vaga-lumes à noite.
+
 # Valdoura 29.40.0 · A praça e a espada
 
 - O Índice fica na barra do personagem. Busque por assunto, marque as páginas mais usadas com a estrela e volte à busca sem perder o que digitou.
