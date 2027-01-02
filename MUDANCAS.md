@@ -1,3 +1,23 @@
+# Valdoura 29.44.0 · Mar de Âmbar
+
+- O mapa de celular ganhou rios, enseadas, lagos e 21 pontes. O atlas e as estradas seguem o relevo novo. Os 136 povoados preservam sua identidade. A velocidade da viagem continua igual.
+- Use **Continuar** no mesmo navegador. O jogo adapta a posição da partida antiga ao abrir. Quem estava longe dos povoados ou navegando pode voltar à terra perto de uma cidade. O cavalo e o acampamento também mudam de lugar.
+- A nova abertura mostra a margem de um lago. O ícone traz uma ponte ao sol. No menu, a paisagem vem do jogo.
+- Moradores contam oito histórias com duas respostas cada. Volte em outro dia para saber o que fizeram. As indicações de estrada e de travessia vêm do mapa. Os serviços, as missões e os acordos continuam disponíveis.
+- As casas usam informações da fachada para posicionar entrada e janelas. Famílias pequenas podem morar em uma só sala. Escadas, quartos de famílias maiores e ampliações ainda recebem espaço extra.
+- Poços com abertura e balde suspenso, portadas de madeira e base de pedra. Fardos, pilhas de lenha, caixas e barris no chão agora ocupam espaço na passagem.
+- Novas proporções e acabamento dos rostos e corpos. Tecido, malha e placas ganharam acabamentos próprios. Arreio mais baixo, rédeas mais próximas do pescoço e nova pelagem dos animais.
+- Os moradores deixaram de sortear gestos enquanto esperam. A escolta para junto ao personagem. O gesto de afastar o zoom mantém a primeira pessoa. Para trocar a câmera, use o controle de visão.
+
+# Valdoura 29.43.0 · A margem do livro
+
+- O Livro de Valdoura fica na barra do personagem. Encontre a corte na aba Reino e as oficinas em Trabalho. Posses abre direto no patrimônio, com as contas e o histórico da semana.
+- Reta, arqueada, grossa e falhada têm desenhos diferentes. Os fios acompanham o relevo da testa.
+- A guarda pessoal abre espaço ao encontrar você de frente. Nas curvas, os passos acompanham o caminho percorrido.
+- Procure o rei no salão de Valdoura ou receba a petição no seu salão. Confira a carta de São Telmo, o talão de Rosa e as marcas do moinho. A colheita chega dois dias após a sentença.
+- Em O ferro da colheita, ouça Leonor e Tomás antes de repartir as ferramentas. Veja no diário até quando valem a proteção da estrada e o reforço da moagem.
+- O pão da feira pesa nas contas dos vizinhos. Pergunte a quem confia em você. Os novos contratos militares devolvem ao depósito as peças de lotes incompletos quando o prazo vence.
+
 # Valdoura 29.42.0 · O peso do selo
 
 - Seis sacos de trigo, duas ordens e uma carroça retida. Procure o rei no salão de Lumiar ou de Carvalhal. Se já governa, fale com o mordomo no seu salão durante o dia.

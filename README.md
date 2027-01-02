@@ -1,8 +1,12 @@
 # Valdoura
 
-Jogo medieval de celular em 3D, com mundo aberto. Versão 29.42.0. O número no canto inferior direito do menu indica a versão aberta.
+Jogo medieval de celular em 3D, com mundo aberto. Versão 29.44.0. O número no canto inferior direito do menu indica a versão aberta.
 
-Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.42.0** no menu e use **Continuar** no navegador onde a partida está salva.
+Abra o [jogo](https://hoffman253.github.io/Valdoura/) com internet. Se aparecer **Abrir a versão nova**, toque nesse botão. Confira **v29.44.0** no menu e use **Continuar** no navegador onde a partida está salva.
+
+## Mar de Âmbar
+
+As posições do mapa antigo são adaptadas na primeira abertura. Quem estava no mar ou longe de casa pode reaparecer em terra perto de uma cidade. Guarde uma cópia da partida pelo menu antes de mudar de aparelho.
 
 ## Na estrada
 
@@ -12,7 +16,7 @@ Na criação de personagem, abra **Corpo → Aparência completa** para experime
 
 ## Personagem e combate
 
-Abra **Índice** na barra do personagem. Digite um assunto, como “corte” ou “construção”. Marque as páginas preferidas com a estrela. As favoritas aparecem no início da busca e ficam guardadas neste navegador. Os serviços presenciais continuam nos locais do mundo.
+Abra **Livro** na barra do personagem. Digite um assunto, como “corte” ou “construção”. Marque as páginas preferidas com a estrela. As favoritas aparecem no início da busca e ficam guardadas neste navegador. Os serviços presenciais continuam nos locais do mundo.
 
 No combate, toque para atacar ou arraste para escolher a direção do golpe. Segure a guarda e deslize o dedo para tentar aparar pelo lado certo. Se houver vários atacantes, vigie os flancos.
 
