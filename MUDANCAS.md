@@ -1,3 +1,7 @@
+# Valdoura 29.45.2 · Equilíbrio na taverna
+
+- Os fregueses de pé transferem o peso entre as pernas, dobram os joelhos e usam o braço livre para se equilibrar. O balanço deixou de inclinar o personagem inteiro.
+
 # Valdoura 29.45.1 · Uma noite em Valdoura
 
 - Os moradores fecham os olhos ao dormir. Na taverna, você pode chamar quem cochilou à mesa ou deixar que durma.
