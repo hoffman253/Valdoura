@@ -1,3 +1,7 @@
+# Valdoura 29.45.3 · A carta dos sete reinos
+
+- Ao afastar o mapa, você continua vendo o curso dos rios, as ilhas e as costas. As regiões por explorar têm cores mais suaves. Uma fortaleza com a bandeira do reino indica cada capital desconhecida até você descobrir sua planta.
+
 # Valdoura 29.45.2 · Equilíbrio na taverna
 
 - Os fregueses de pé transferem o peso entre as pernas, dobram os joelhos e usam o braço livre para se equilibrar. O balanço deixou de inclinar o personagem inteiro.
