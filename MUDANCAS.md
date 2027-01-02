@@ -1,3 +1,8 @@
+# Valdoura 29.45.1 · Uma noite em Valdoura
+
+- Os moradores fecham os olhos ao dormir. Na taverna, você pode chamar quem cochilou à mesa ou deixar que durma.
+- O aviso da taverna fechada mostra a hora de abertura. Ajustamos o capuz dos guardas e a visibilidade de pessoas sentadas e deitadas.
+
 # Valdoura 29.45.0 · Histórias de casa
 
 - A região, o ofício e a família influenciam a planta, o acabamento e os objetos de trabalho na casa. Famílias maiores mantêm espaço extra para camas e passagens. Há também mudanças em lojas, estalagens e salões.
